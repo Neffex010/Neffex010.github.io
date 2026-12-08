@@ -158,6 +158,8 @@
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg>
             </span></a>
+          <a href="./cv/Luis-Enrique-Cabrera-Garcia-CV.html" class="btn btn--ghost" target="_blank"
+            rel="noopener noreferrer" aria-label="Ver mi currículum en una pestaña nueva">Ver mi CV</a>
           <a href="#contacto" class="btn btn--ghost">Hablemos<span class="btn__arrow" aria-hidden="true">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
                 stroke-linecap="round" stroke-linejoin="round">
@@ -181,7 +183,7 @@
         <h2 class="section__title" data-scrub>Proyectos destacados</h2>
 
         <div class="projects__grid">
-          <article class="project-card">
+          <article class="project-card" id="project-entrevistalab">
             <div class="project-card__img">
               <img src="./assets/entrevistalab.jpg"
                 alt="Interfaz de EntrevistaLab, simulador de entrevistas técnicas con IA" width="1440" height="900"
@@ -224,6 +226,10 @@
                     <p>Simulador con 15 perfiles en 9 sectores que genera preguntas, evalúa respuestas con IA (1–5) y entrega un informe por etapa.</p>
                   </div>
                   <div>
+                    <h4>Mi aporte</h4>
+                    <p>Construí el flujo por etapas y conecté la generación de preguntas, la evaluación y el informe final.</p>
+                  </div>
+                  <div>
                     <h4>Arquitectura</h4>
                     <p>Frontend estático con llamadas a OpenAI; demo con backend serverless desplegada en Netlify.</p>
                   </div>
@@ -236,7 +242,7 @@
             </div>
           </article>
 
-<article class="project-card">
+          <article class="project-card" id="project-net-tools">
             <div class="project-card__img">
               <img src="./assets/net-tools.jpg" alt="Panel de Net Tools Web para inventario y diagnóstico de redes" width="1280" height="800" loading="lazy" decoding="async">
             </div>
@@ -251,10 +257,20 @@
                 <a href="https://neffex010.github.io/net-tools-web/" class="btn btn--small" target="_blank" rel="noopener noreferrer" title="Abrir la demo de Net Tools Web">Demo<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M21 14v7H3V3h7" /></svg></span></a>
                 <a href="https://github.com/Neffex010/net-tools-web" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" title="Ver el código de Net Tools Web en GitHub">Código<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.24 1.15-3.03-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.23 2.7.11 2.98.72.79.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" /></svg></span></a>
               </div>
+
+              <details class="project-card__case">
+                <summary>Caso de estudio</summary>
+                <div class="project-card__case-body">
+                  <div><h4>Problema</h4><p>Los técnicos necesitan consultar inventario y herramientas de diagnóstico durante el trabajo de campo, incluso sin conexión.</p></div>
+                  <div><h4>Mi aporte</h4><p>Reuní el inventario de puntos y conexiones, las pruebas de enlace, los planos y las etiquetas QR en una aplicación.</p></div>
+                  <div><h4>Decisión técnica</h4><p>La planteé como PWA disponible sin conexión y utilicé Canvas 2D para trabajar con planos desde la web.</p></div>
+                  <div><h4>Alcance</h4><p>Inventario · pruebas de enlace · planos · etiquetas QR · uso sin conexión.</p></div>
+                </div>
+              </details>
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card" id="project-agent">
             <div class="project-card__img">
               <img src="./assets/agente-buscador.jpg"
                 alt="Portada del Agente Investigador que busca y contrasta fuentes sobre temas TIC"
@@ -285,15 +301,25 @@
                     </svg>
                   </span></a>
               </div>
+
+              <details class="project-card__case">
+                <summary>Caso de estudio</summary>
+                <div class="project-card__case-body">
+                  <div><h4>Problema</h4><p>Investigar un tema TIC requiere consultar varias fuentes y organizar la información con referencias revisables.</p></div>
+                  <div><h4>Mi aporte</h4><p>Implementé el flujo que recibe una consulta, realiza búsqueda web y presenta un reporte con fuentes.</p></div>
+                  <div><h4>Arquitectura</h4><p>Backend en Python y Flask, integración con OpenAI y Web Search, desplegado en Vercel.</p></div>
+                  <div><h4>Revisión</h4><p>El reporte incluye referencias para que la persona pueda revisar las fuentes consultadas.</p></div>
+                </div>
+              </details>
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card" id="project-galactic">
             <div class="project-card__img">
               <img src="./assets/galactic-swarm.jpg" alt="Galactic Swarm, videojuego arcade hecho con Canvas 2D" width="1280" height="800" loading="lazy" decoding="async">
             </div>
             <div class="project-card__body">
-              <p class="project-card__kicker">Proyecto personal · Juego Canvas</p>
+              <p class="project-card__kicker">Proyecto académico · Juego Canvas</p>
               <h3 class="project-card__title">Galactic Swarm</h3>
               <p class="project-card__desc">Shooter arcade con colisiones AABB propias y dificultad adaptativa, desarrollado sin librerías externas.</p>
               <div class="project-card__tech" role="group" aria-label="Tecnologías utilizadas">
@@ -303,6 +329,16 @@
                 <a href="https://neffex010.github.io/Galactic-Swarm/" class="btn btn--small" target="_blank" rel="noopener noreferrer" title="Abrir la demo de Galactic Swarm">Demo<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M21 14v7H3V3h7" /></svg></span></a>
                 <a href="https://github.com/Neffex010/Galactic-Swarm" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" title="Ver el código de Galactic Swarm en GitHub">Código<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.24 1.15-3.03-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.23 2.7.11 2.98.72.79.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" /></svg></span></a>
               </div>
+
+              <details class="project-card__case">
+                <summary>Caso de estudio</summary>
+                <div class="project-card__case-body">
+                  <div><h4>Implementación</h4><p>Desarrollé un juego arcade en JavaScript y Canvas 2D, sin librerías externas.</p></div>
+                  <div><h4>Mi aporte</h4><p>Programé detección de colisiones AABB propia y una dificultad que se adapta durante la partida.</p></div>
+                  <div><h4>Decisión técnica</h4><p>Construí las mecánicas principales directamente sobre Canvas 2D para controlar el renderizado y la lógica del juego.</p></div>
+                  <div><h4>Alcance</h4><p>Renderizado Canvas 2D · colisiones AABB · dificultad adaptativa · sin librerías de juego.</p></div>
+                </div>
+              </details>
             </div>
           </article>
 
@@ -313,7 +349,7 @@
           <ul class="projects__more-list">
             <li class="mini-project">
               <div>
-                <h4 class="mini-project__title">Manualidades Lua</h4>
+                <h4 class="mini-project__title" id="project-manualidades">Manualidades Lua</h4>
                 <p class="mini-project__desc">Demo de catálogo de crochet con filtros por categoría y cotización por WhatsApp.</p>
               </div>
               <div class="mini-project__links">
@@ -323,7 +359,7 @@
             </li>
             <li class="mini-project">
               <div>
-                <h4 class="mini-project__title">Generador QR</h4>
+                <h4 class="mini-project__title" id="project-qr">Generador QR</h4>
                 <p class="mini-project__desc">Crea, personaliza, escanea y descarga códigos QR; guarda el historial directamente en el navegador.</p>
               </div>
               <div class="mini-project__links">
@@ -476,83 +512,40 @@
 
         <div class="skills__groups">
           <div class="skill-group">
-            <h3 class="skill-group__title">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="m8 8-4 4 4 4m8-8 4 4-4 4m-2-11-4 14" />
-              </svg>
-              Desarrollo web y software
-            </h3>
+            <h3 class="skill-group__title">Desarrollo web y software</h3>
             <div class="skills__tags">
-              <span class="skill-tag">HTML5</span>
-              <span class="skill-tag">CSS3</span>
-              <span class="skill-tag">JavaScript</span>
-              <span class="skill-tag">C# / .NET</span>
-              <span class="skill-tag">Java</span>
-              <span class="skill-tag">Python</span>
-              <span class="skill-tag">APIs REST</span>
-              <span class="skill-tag">Programación modular y POO</span>
+              <span class="skill-tag">HTML5</span><span class="skill-tag">CSS3</span><span class="skill-tag">JavaScript</span><span class="skill-tag">React</span><span class="skill-tag">Tailwind CSS</span><span class="skill-tag">Vite</span>
             </div>
-          </div>
-
-          <div class="skill-group">
-            <h3 class="skill-group__title">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z" />
-                <path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z" />
-              </svg>
-              Bases de datos e IA aplicada
-            </h3>
-            <div class="skills__tags">
-              <span class="skill-tag">MySQL</span>
-              <span class="skill-tag">PostgreSQL</span>
-              <span class="skill-tag">OpenAI API</span>
-              <span class="skill-tag">Gemini</span>
-              <span class="skill-tag">DeepSeek</span>
-              <span class="skill-tag">Diseño de prompts</span>
-              <span class="skill-tag">Agentes de búsqueda</span>
-            </div>
-          </div>
-
-          <div class="skill-group">
-            <h3 class="skill-group__title">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="5" r="3" />
-                <circle cx="5" cy="19" r="3" />
-                <circle cx="19" cy="19" r="3" />
-                <path d="M10.5 7.6 6.5 16.3m7-8.7 4 8.7M8 19h8" />
-              </svg>
-              Infraestructura y redes
-            </h3>
-            <div class="skills__tags">
-              <span class="skill-tag">Linux</span>
-              <span class="skill-tag">AWS EC2</span>
-              <span class="skill-tag">AWS RDS</span>
-              <span class="skill-tag">Windows Server</span>
-              <span class="skill-tag">VirtualBox · VMware · Hyper-V</span>
-              <span class="skill-tag">IP · Subneteo · Router · Switch</span>
-              <span class="skill-tag">Soporte y mantenimiento de PC</span>
-            </div>
+            <p class="skill-group__evidence"><strong>Proyectos:</strong> <a href="#project-manualidades">Manualidades Lua</a> · <a href="#project-qr">Generador QR</a> · <a href="#project-galactic">Galactic Swarm</a></p>
           </div>
           <div class="skill-group">
-            <h3 class="skill-group__title">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M4 4h16v12H4zM8 20h8m-4-4v4M8 8h3m-3 4h8m-3-4h3" />
-              </svg>
-              Herramientas y flujo de trabajo
-            </h3>
+            <h3 class="skill-group__title">Backend, APIs y bases de datos</h3>
             <div class="skills__tags">
-              <span class="skill-tag">Figma</span>
-              <span class="skill-tag">Postman</span>
-              <span class="skill-tag">Git / GitHub</span>
-              <span class="skill-tag">Despliegue: Pages · Netlify · Vercel</span>
+              <span class="skill-tag">Python</span><span class="skill-tag">Flask</span><span class="skill-tag">APIs REST</span><span class="skill-tag">MySQL</span><span class="skill-tag">PostgreSQL</span>
             </div>
+            <p class="skill-group__evidence"><strong>Proyecto:</strong> <a href="#project-agent">Agente Investigador TIC</a></p>
+            <p class="skill-group__evidence"><strong>Formación:</strong> conocimientos académicos de MySQL y PostgreSQL.</p>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title">Infraestructura y redes</h3>
+            <div class="skills__tags">
+              <span class="skill-tag">Linux</span><span class="skill-tag">AWS EC2</span><span class="skill-tag">AWS RDS</span><span class="skill-tag">Windows Server</span><span class="skill-tag">VirtualBox · VMware · Hyper-V</span><span class="skill-tag">IP · Subneteo · Router · Switch</span><span class="skill-tag">Soporte y mantenimiento de PC</span>
+            </div>
+            <p class="skill-group__evidence"><strong>Experiencia:</strong> servicio social en Sistemas · <a href="#project-net-tools">Net Tools Web</a>.</p>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title">IA aplicada</h3>
+            <div class="skills__tags">
+              <span class="skill-tag">OpenAI API</span><span class="skill-tag">Gemini</span><span class="skill-tag">DeepSeek</span><span class="skill-tag">Diseño de prompts</span><span class="skill-tag">Agentes de búsqueda</span>
+            </div>
+            <p class="skill-group__evidence"><strong>Proyectos:</strong> <a href="#project-entrevistalab">EntrevistaLab</a> · <a href="#project-agent">Agente Investigador TIC</a>.</p>
           </div>
         </div>
-        <p class="skills__note"><strong>Idiomas</strong> Español nativo · Inglés B2</p>
+        <div class="skills__meta">
+          <p class="skills__note"><strong>Herramientas</strong> Git / GitHub · Postman · Figma · GitHub Pages · Netlify · Vercel</p>
+          <p class="skills__note"><strong>Fundamentos académicos</strong> C# / .NET · Java · programación orientada a objetos</p>
+          <p class="skills__note"><strong>Idiomas</strong> Español nativo · Inglés B2</p>
+        </div>
       </div>
     </section>
 

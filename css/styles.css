@@ -1496,6 +1496,38 @@ img.is-broken { opacity: 0; }
   gap: 0.45rem;
 }
 
+.skill-group__evidence {
+  margin-top: 0.65rem;
+  color: var(--c-text-2);
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
+.skill-group__evidence strong {
+  color: var(--c-accent);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.skill-group__evidence a {
+  color: var(--c-text);
+  text-decoration-color: var(--c-accent);
+  text-underline-offset: 0.18em;
+}
+
+.skills__meta {
+  display: grid;
+  gap: 0.45rem;
+  margin-top: 1.2rem;
+}
+
+.skills__meta .skills__note {
+  margin: 0;
+  font-size: 0.78rem;
+}
+
 .skills__note {
   margin-top: 1.5rem;
   color: var(--c-text-2);
