@@ -58,6 +58,13 @@
       color: var(--ink);
     }
 
+    .availability {
+      margin: 0 0 0.3rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
     .contact {
       margin: 0;
       padding: 0;
@@ -203,6 +210,7 @@
 
       h1 { font-size: 17pt; }
       .headline { font-size: 9.5pt; margin: .15rem 0 .3rem; }
+      .availability { font-size: 8.4pt; margin: 0 0 .3rem; }
 
       .contact { font-size: 8.4pt; }
 
@@ -232,6 +240,7 @@
     <header>
       <h1>Luis Enrique Cabrera García</h1>
       <p class="headline">Desarrollador Web Full-Stack e IA</p>
+      <p class="availability">Residencia Profesional / Becario TI | Periodo: Enero – Junio 2027 (500 hrs, L–V) | Pachuca / Remoto</p>
       <ul class="contact">
         <li>Pachuca, Hidalgo, México</li>
         <li><a href="mailto:cabrera.luisenrique008@gmail.com">cabrera.luisenrique008@gmail.com</a></li>
@@ -270,27 +279,29 @@
       <h2>Experiencia</h2>
       <div class="entry">
         <div class="entry__head">
-          <h3 class="entry__title">Catálogo web — Manualidades Lua (demo)</h3>
-          <span class="entry__meta">Colaboración para negocio local · 2026</span>
-        </div>
-        <ul>
-          <li>Diseñé una demo funcional de catálogo para un negocio de crochet, con categorías, filtros y cotización
-            por WhatsApp.</li>
-          <li>Construida con React, Vite y Tailwind CSS, con apoyo de agentes de IA; publicada en Netlify.</li>
-        </ul>
-        <p class="links"><a href="https://manualidades-lua.netlify.app/" target="_blank" rel="noopener">Demo</a> ·
-          <a href="https://github.com/Neffex010/catalogo-manualidades-lua" target="_blank" rel="noopener">Código</a>
-        </p>
-      </div>
-
-      <div class="entry">
-        <div class="entry__head">
           <h3 class="entry__title">Servicio social — Instituto Tecnológico de Pachuca</h3>
           <span class="entry__meta">Departamento de Sistemas · Enero – junio 2026</span>
         </div>
         <ul>
-          <li>Apoyo al Departamento de Sistemas y atención a usuarios de la comunidad institucional.</li>
+          <li>Soporte técnico de primer y segundo nivel a usuarios administrativos y académicos de la comunidad
+            institucional.</li>
+          <li>Diagnóstico de conectividad de red, mantenimiento preventivo/correctivo de equipos de cómputo e
+            inventario de infraestructura TI.</li>
         </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry__head">
+          <h3 class="entry__title">Desarrollador Frontend — Catálogo Web (Manualidades Lua)</h3>
+          <span class="entry__meta">Remoto · 2026</span>
+        </div>
+        <ul>
+          <li>Desarrollé el catálogo con React, Vite y Tailwind CSS, con filtrado dinámico por categorías y flujo de
+            cotización automatizada por WhatsApp, desplegado en Netlify.</li>
+        </ul>
+        <p class="links"><a href="https://manualidades-lua.netlify.app/" target="_blank" rel="noopener">Sitio</a> ·
+          <a href="https://github.com/Neffex010/catalogo-manualidades-lua" target="_blank" rel="noopener">Código</a>
+        </p>
       </div>
 
       <div class="entry">
@@ -298,9 +309,7 @@
           <h3 class="entry__title">Atención al cliente — Comercio local</h3>
           <span class="entry__meta">Pachuca, Hidalgo · 2023 – 2025</span>
         </div>
-        <ul>
-          <li>Atención a clientes en mostrador y apoyo en tareas operativas del negocio.</li>
-        </ul>
+        <p class="entry__sub">Atención en mostrador y tareas operativas del negocio.</p>
       </div>
     </section>
 
@@ -380,7 +389,7 @@
         </div>
         <div>
           <dt>IA aplicada:</dt>
-          <dd>OpenAI API, Gemini, DeepSeek, diseño de prompts, agentes de búsqueda</dd>
+          <dd>OpenAI API, Gemini, DeepSeek, diseño de prompts, agentes de búsqueda, automatización</dd>
         </div>
         <div>
           <dt>Bases de datos:</dt>
@@ -388,7 +397,7 @@
         </div>
         <div>
           <dt>Nube e infraestructura:</dt>
-          <dd>AWS EC2, Linux, Windows Server, VirtualBox, VMware, Hyper-V</dd>
+          <dd>AWS EC2, redes, Linux, Windows Server, VirtualBox, VMware, Hyper-V</dd>
         </div>
         <div>
           <dt>Herramientas:</dt>
