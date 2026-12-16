@@ -193,6 +193,7 @@
         font-size: 9.3pt;
         line-height: 1.26;
         color: #000;
+        font-variant-ligatures: none;
       }
 
       .sheet {
@@ -210,7 +211,7 @@
 
       .contact { font-size: 8.4pt; }
 
-      h2 { font-size: 9pt; margin-bottom: 2pt; padding-bottom: 1.5pt; }
+      h2 { font-size: 9pt; margin-bottom: 2pt; padding-bottom: 1.5pt; letter-spacing: 0.02em; }
       section { margin-top: 5.5pt; }
       .entry { margin-bottom: 3pt; }
       .entry__title { font-size: 10pt; }
@@ -251,26 +252,7 @@
       <p class="lang-switch"><a href="Luis-Enrique-Cabrera-Garcia-CV.html">Versión en español</a></p>
     </header>
 
-    <section>
-      <h2>Education</h2>
-      <div class="entry">
-        <div class="entry__head">
-          <h3 class="entry__title">Instituto Tecnológico de Pachuca</h3>
-          <span class="entry__meta">Pachuca, Hidalgo · Expected graduation 2027</span>
-        </div>
-        <p class="entry__sub">B.Eng. in Information and Communications Technologies</p>
-        <p class="stack">Relevant coursework: web development, databases, networking, object-oriented programming,
-          and cloud infrastructure.</p>
-      </div>
-      <div class="entry">
-        <div class="entry__head">
-          <h3 class="entry__title">CBTIS 8</h3>
-          <span class="entry__meta">Graduated · 2020</span>
-        </div>
-        <p class="entry__sub">Programming Technician</p>
-      </div>
-    </section>
-
+    <!-- Main column (ATS reading order): Experience, Projects, Technical Skills -->
     <section>
       <h2>Experience</h2>
       <div class="entry">
@@ -385,6 +367,27 @@
           <dd>Git/GitHub, Vite, Figma, deployment on GitHub Pages, Netlify, and Vercel</dd>
         </div>
       </dl>
+    </section>
+
+    <!-- Sidebar: Education, Certifications, Languages -->
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry__head">
+          <h3 class="entry__title">Instituto Tecnológico de Pachuca</h3>
+          <span class="entry__meta">Pachuca, Hidalgo · Expected graduation 2027</span>
+        </div>
+        <p class="entry__sub">B.Eng. in Information and Communications Technologies</p>
+        <p class="stack">Relevant coursework: web development, databases, networking, object-oriented programming,
+          and cloud infrastructure.</p>
+      </div>
+      <div class="entry">
+        <div class="entry__head">
+          <h3 class="entry__title">CBTIS 8</h3>
+          <span class="entry__meta">Graduated · 2020</span>
+        </div>
+        <p class="entry__sub">Programming Technician</p>
+      </div>
     </section>
 
     <section>

@@ -197,6 +197,7 @@
         font-size: 9.3pt;
         line-height: 1.26;
         color: #000;
+        font-variant-ligatures: none;
       }
 
       .sheet {
@@ -214,7 +215,7 @@
 
       .contact { font-size: 8.4pt; }
 
-      h2 { font-size: 9pt; margin-bottom: 2pt; padding-bottom: 1.5pt; }
+      h2 { font-size: 9pt; margin-bottom: 2pt; padding-bottom: 1.5pt; letter-spacing: 0.02em; }
       section { margin-top: 5.5pt; }
       .entry { margin-bottom: 3pt; }
       .entry__title { font-size: 10pt; }
@@ -255,26 +256,7 @@
       <p class="lang-switch"><a href="Luis-Enrique-Cabrera-Garcia-CV-EN.html">English version</a></p>
     </header>
 
-    <section>
-      <h2>Educación</h2>
-      <div class="entry">
-        <div class="entry__head">
-          <h3 class="entry__title">Instituto Tecnológico de Pachuca</h3>
-          <span class="entry__meta">Pachuca, Hidalgo · Egreso estimado 2027</span>
-        </div>
-        <p class="entry__sub">Ingeniería en Tecnologías de la Información y Comunicaciones</p>
-        <p class="stack">Cursos relevantes: desarrollo web, bases de datos, redes, programación orientada a objetos e
-          infraestructura en la nube.</p>
-      </div>
-      <div class="entry">
-        <div class="entry__head">
-          <h3 class="entry__title">CBTIS 8</h3>
-          <span class="entry__meta">Titulado · 2020</span>
-        </div>
-        <p class="entry__sub">Técnico en Programación</p>
-      </div>
-    </section>
-
+    <!-- Columna principal (orden de lectura ATS): Experiencia, Proyectos, Habilidades técnicas -->
     <section>
       <h2>Experiencia</h2>
       <div class="entry">
@@ -390,6 +372,27 @@
           <dd>Git/GitHub, Vite, Figma, despliegue en GitHub Pages, Netlify y Vercel</dd>
         </div>
       </dl>
+    </section>
+
+    <!-- Columna lateral: Educación, Certificaciones, Idiomas -->
+    <section>
+      <h2>Educación</h2>
+      <div class="entry">
+        <div class="entry__head">
+          <h3 class="entry__title">Instituto Tecnológico de Pachuca</h3>
+          <span class="entry__meta">Pachuca, Hidalgo · Egreso estimado 2027</span>
+        </div>
+        <p class="entry__sub">Ingeniería en Tecnologías de la Información y Comunicaciones</p>
+        <p class="stack">Cursos relevantes: desarrollo web, bases de datos, redes, programación orientada a objetos e
+          infraestructura en la nube.</p>
+      </div>
+      <div class="entry">
+        <div class="entry__head">
+          <h3 class="entry__title">CBTIS 8</h3>
+          <span class="entry__meta">Titulado · 2020</span>
+        </div>
+        <p class="entry__sub">Técnico en Programación</p>
+      </div>
     </section>
 
     <section>
