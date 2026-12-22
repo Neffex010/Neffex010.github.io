@@ -20,9 +20,10 @@ Portfolio.Contact = class {
   init() {
     if (!this.form || !this.status) return;
     this.form.addEventListener("submit", (event) => {
-      // La validación nativa (required/type=email) corta antes del submit.
-      if (!this.form.reportValidity()) return;
+      // Corta siempre el envío nativo: si la validación falla, el formulario
+      // no debe recargar la página con los campos en la URL.
       event.preventDefault();
+      if (!this.form.reportValidity()) return;
       const data = new FormData(this.form);
       const english = Portfolio.language && Portfolio.language.current === "en";
       const to = "cabrera.luisenrique008@gmail.com";
@@ -33,7 +34,13 @@ Portfolio.Contact = class {
         english ? `Name: ${data.get("nombre")}\nEmail: ${data.get("email")}\n\n${data.get("mensaje")}` : `Nombre: ${data.get("nombre")}\nEmail: ${data.get("email")}\n\n${data.get("mensaje")}`
       );
       try {
-        window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+        // Abre el cliente de correo con un <a> temporal para no navegar la pestaña.
+        const mail = document.createElement("a");
+        mail.href = `mailto:${to}?subject=${subject}&body=${body}`;
+        mail.hidden = true;
+        document.body.appendChild(mail);
+        mail.click();
+        mail.remove();
         this.show(
           english ? "Opening your email app… the message will be sent from there. Your details are only used to reply." : "Abriendo tu cliente de correo… el mensaje se enviará desde ahí. Tus datos solo se usan para responderte.",
           true
