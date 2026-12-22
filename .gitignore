@@ -14,3 +14,6 @@ desktop.ini
 # Logs y temporales
 *.log
 *.tmp
+
+# Auditorías locales
+audits/

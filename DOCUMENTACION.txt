@@ -2,7 +2,7 @@
 PORTFOLIO — LUIS ENRIQUE CABRERA GARCÍA
 GUÍA COMPLETA DE ARQUITECTURA, MANTENIMIENTO Y ESCALAMIENTO
 ====================================================================
-Actualizado: 2026
+Actualizado: diciembre de 2026
 
 --------------------------------------------------------------------
 0) RESUMEN EJECUTIVO
@@ -14,6 +14,7 @@ build y sin servidor. Todo el movimiento se orquesta con VANILLA JS
 Tecnologías: HTML5 + CSS3 + JavaScript moderno (class, const/let).
 Funciona abriendo index.html con doble clic (file://) o en cualquier
 hosting estático (GitHub Pages, Netlify, Vercel).
+Incluye toggle de idioma ES/EN (localStorage) y CV en HTML/PDF.
 
 Reglas de diseño (NO las rompas):
   - Un solo easing: cubic-bezier(0.16, 1, 0.3, 1)  (var: --ease)
@@ -29,55 +30,67 @@ Reglas de diseño (NO las rompas):
 --------------------------------------------------------------------
 portfolio/
 ├─ index.html          Semántica + contenido + scripts en orden
-├─ assets/             Portadas JPG optimizadas: entrevistalab.jpg,
-│                      net-tools.jpg, manualidades-lua.jpg,
-│                      galactic-swarm.jpg, clima.jpg, traductor-ia.jpg,
-│                      agente-buscador.jpg + og-cover.jpg
-│                      (1200x630). Si falta una, el placeholder
-│                      animado "is-broken" la sustituye.
+├─ assets/             Portadas optimizadas: entrevistalab.jpg,
+│                      net-tools.jpg, galactic-swarm.jpg,
+│                      agente-buscador.jpg, og-cover.jpg (1200x630)
+│                      y luis-enrique.jpg (retrato, sin usar).
+│                      Si falta una portada, el placeholder animado
+│                      "is-broken" la sustituye.
 ├─ css/
 │  └─ styles.css       TODO el CSS (tokens, temas y sistemas)
-└─ js/
-   ├─ core.js          Namespace + config + utils + ticker único
-   ├─ theme.js         Tema claro/oscuro
-   ├─ smooth.js        Smooth scroll (lerp + skew)
-   ├─ nav.js           Menú, anclas, scroll-spy, header, año, imgs
-   ├─ contact.js       Formulario mailto + feedback
-   ├─ split.js         Text split + scrub de títulos
-   ├─ reveal.js        Revelados con clip-path + stagger
-   ├─ motion.js        Parallax multi-capa + scale del hero
-   ├─ cursor.js        Cursor personalizado + magnético
-   ├─ tilt.js          Tilt 3D en tarjetas
-   ├─ progress.js      Barra de progreso de scroll
-   ├─ timeline.js      Línea que se dibuja en Trayectoria
-   ├─ intro.js         Entrada del hero (typewriter)
-   └─ app.js           Bootstrap: instancia todo (App.init)
+├─ cv/                 CV en HTML y PDF (ES/EN) + versión Harvard
+│                      (Luis-Enrique-Cabrera-Garcia-CV.html / -EN.html
+│                       y PDFs equivalentes).
+├─ js/
+│  ├─ core.js          Namespace + config + utils + ticker único
+│  ├─ theme.js         Tema claro/oscuro
+│  ├─ smooth.js        Smooth scroll (lerp + skew)
+│  ├─ nav.js           Menú, anclas, scroll-spy, header, año, imgs
+│  ├─ contact.js       Formulario mailto + feedback
+│  ├─ split.js         Text split + scrub de títulos
+│  ├─ reveal.js        Revelados con clip-path + stagger
+│  ├─ motion.js        Parallax multi-capa + scale del hero
+│  ├─ cursor.js        Cursor personalizado + magnético
+│  ├─ tilt.js          Tilt 3D en tarjetas
+│  ├─ progress.js      Barra de progreso de scroll
+│  ├─ timeline.js      Línea que se dibuja en Experiencia y Formación
+│  ├─ intro.js         Entrada del hero (typewriter)
+│  ├─ i18n.js          Toggle de idioma ES/EN con diccionario
+│  └─ app.js           Bootstrap: instancia todo (App.init)
+├─ projects/           Código fuente de proyectos independientes
+│  └─ qr-generator/    Fuente Vite del Generador QR (demo no publicada)
+├─ sitemap.xml         URLs públicas del sitio y de los CV
+├─ robots.txt
+├─ README.md
+└─ DOCUMENTACION.txt   Esta guía
 
 --------------------------------------------------------------------
 2) HTML — SECCIONES (en orden)
 --------------------------------------------------------------------
 1. HEADER / NAV    -> logo, enlaces (Inicio, Proyectos, Sobre mí,
-                      Trayectoria, Habilidades, Contacto), CTA
-                      "Hablemos" (desktop), toggle de tema,
-                      hamburguesa (móvil).
-2. HERO (#inicio)  -> título (se divide palabra por palabra),
-                      subtítulo, rol con typewriter (#hero-role),
-                      CTA "Ver mis proyectos" y "Hablemos".
-3. PROYECTOS       -> 9 proyectos reales en dos niveles:
-                      6 tarjetas principales (incluye Prompt Hub) +
-                      3 proyectos compactos (incluye Generador QR).
-                      Hay un espacio reservado por nivel.
-4. SOBRE MÍ        -> retrato, presentación y enlace al CV.
-5. TRAYECTORIA     -> 4 hitos: timeline vertical en móvil y
-                      rejilla 2x2 en desktop.
-                      1) ITP — Ingeniería en TICs (En curso)
-                      2) Manualidades Lua — Desarrollo freelance
-                      3) AWS Academy — Cloud Foundations (Certificación)
-                      4) CBTIS 8 — Técnico en Programación (Titulado)
-6. HABILIDADES     -> 3 grupos de tags: Front-end, IA y datos,
-                      Infraestructura y herramientas.
-7. CONTACTO        -> formulario mailto (prepara el correo) y enlace
-                      a GitHub.
+                      Experiencia, Formación, Habilidades, Contacto),
+                      toggle de idioma ES/EN, CTA "Hablemos",
+                      toggle de tema y hamburguesa (móvil).
+2. HERO (#inicio)  -> disponibilidad, título (se divide palabra por
+                      palabra), subtítulo, rol con typewriter
+                      (#hero-role), CTA "Ver mis proyectos",
+                      "Ver mi CV" y "Hablemos".
+3. PROYECTOS       -> 4 tarjetas principales con portada y caso de
+                      estudio (EntrevistaLab, Net Tools Web, Agente
+                      Investigador TIC, Galactic Swarm) + 2 proyectos
+                      compactos (Manualidades Lua, Generador QR).
+4. SOBRE MÍ        -> presentación y botones "Ver mi CV" y
+                      "Descargar PDF" (sin foto personal).
+4b. EXPERIENCIA    -> timeline práctica: servicio social en Sistemas,
+                      desarrollo frontend de Manualidades Lua y
+                      atención al cliente.
+5. FORMACIÓN       -> timeline de estudios (ITP, CBTIS 8) y
+                      certificaciones (OpenAI, AWS Academy, Finder).
+6. HABILIDADES     -> 4 grupos: desarrollo web y software; backend,
+                      APIs y bases de datos; infraestructura y redes;
+                      APIs e integración.
+7. CONTACTO        -> disponibilidad, formulario mailto (prepara el
+                      correo) y redes (GitHub, LinkedIn, WhatsApp).
 8. FOOTER          -> copyright dinámico + "Volver arriba".
 
 Nuevas secciones se agregan dentro de <main>, con <section id="...">
@@ -93,10 +106,10 @@ encargan solos siempre que el id exista y exista el enlace.
   3  Utilidades              (.container, .btn, .section, ...)
   4  Header / nav            (estado is-scrolled, sin blur)
   5  Hero                    (+ animación hero-in gateada por body.is-loaded)
-  6  Sobre mí                (foto, perfil y enlace al CV)
-  7  Trayectoria             (timeline vertical en móvil / rejilla 2x2 en desktop)
-  8  Proyectos               (3 tarjetas con portada + filas compactas, tilt)
-  9  Habilidades             (3 grupos de tags)
+  6  Sobre mí                (perfil, CV y descarga PDF)
+  7  Experiencia / Formación (timeline vertical en móvil / rejilla 2x2 en desktop)
+  8  Proyectos               (4 tarjetas con portada + filas compactas, tilt)
+  9  Habilidades             (4 grupos de tags)
   10 Contacto                (form + social)
   11 Footer
   12 Scroll progress
@@ -142,7 +155,7 @@ Bootstrap (app.js -> Portfolio.App.init) crea las instancias en un
 orden pensado para sus dependencias:
   Theme -> SmoothScroll (solo desktop) -> Nav -> Contact -> TextSplit
   -> Reveal -> Motion -> Cursor -> Tilt -> Progress
-  -> Timeline -> Intro.
+  -> Timeline -> Intro -> Language.
 
 Dependencias que se pasan por constructor (inj. de dependencias):
   - smooth  -> Nav (anclas) y Motion (skew del hero). Es null en
@@ -259,11 +272,11 @@ Consejos:
 --------------------------------------------------------------------
 9) HOJA DE RUTA SUGERIDA PARA ESCALAR
 --------------------------------------------------------------------
-  - [Hecho] 9 proyectos reales con enlaces a demos y código.
-  - [Hecho] Tarjeta destacada (.project-card--featured) + SEO/OG.
+  - [Hecho] Proyectos reales con enlaces a demos y código.
+  - [Hecho] Tarjetas destacadas + casos de estudio + SEO/OG.
   - Pendiente: testimonios/referencias de clientes o profesores.
   - Pendiente: preview en video/GIF de cada demo al hover.
-  - Pendiente: versión en inglés (nivel actual B1).
+  - [Hecho] Toggle de idioma ES/EN en el portafolio.
   - Migrar a ES Modules cuando decidas añadir un bundler.
   - Si quieres analytics: añadir un snippet (usuario propio) en la
     sección <head>.

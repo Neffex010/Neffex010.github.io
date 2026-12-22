@@ -1,23 +1,27 @@
-# Portafolio — Luis Enrique Cabrera García
+# Portafolio - Luis Enrique Cabrera García
 
 Sitio personal estático de una sola página para presentar proyectos de desarrollo web,
-integración de IA, soporte técnico e infraestructura.
+soporte técnico, infraestructura y bases de datos.
 
 - **Stack:** HTML5, CSS3 y JavaScript puro (sin frameworks ni build).
 - **Sitio en vivo:** https://neffex010.github.io/
 - **Publicado en:** GitHub Pages (deploy automático desde `main`).
-- **Idioma:** español.
+- **Idiomas:** español con toggle ES/EN (preferencia persistente en `localStorage`).
 
 ## Estructura
 
 ```
 portfolio/
-├─ index.html        Contenido y orden de los scripts
+├─ index.html          Contenido, secciones y orden de los scripts
 ├─ css/
-│  └─ styles.css     Todos los estilos (tokens, temas y componentes)
-├─ js/               Módulos POO en el namespace `Portfolio`
-├─ assets/           Imágenes de los proyectos
-├─ DOCUMENTACION.txt Guía técnica de arquitectura y mantenimiento
+│  └─ styles.css       Todos los estilos (tokens, temas y componentes)
+├─ js/                 Módulos POO en el namespace `Portfolio`
+├─ assets/             Portadas optimizadas de los proyectos
+├─ cv/                 CV en HTML/PDF (ES, EN y Harvard)
+├─ projects/           Código fuente de proyectos independientes
+├─ DOCUMENTACION.txt   Guía técnica de arquitectura y mantenimiento
+├─ sitemap.xml         URLs públicas del sitio y de los CV
+├─ robots.txt
 └─ README.md
 ```
 
@@ -29,6 +33,17 @@ carpeta con cualquier servidor estático:
 ```bash
 npx serve .
 ```
+
+## Contenido y CV
+
+- El portafolio incluye las secciones: Inicio, Proyectos, Sobre mí, Experiencia,
+  Formación y certificaciones, Habilidades y Contacto.
+- Los CV están en `cv/`: `Luis-Enrique-Cabrera-Garcia-CV.html` (ES),
+  `Luis-Enrique-Cabrera-Garcia-CV-EN.html` (EN) y sus PDF equivalentes.
+  El PDF de Harvard es la misma versión imprimible del CV en español.
+- Al cambiar textos visibles, actualiza también el diccionario de `js/i18n.js`.
+- Para regenerar los PDF del CV se puede usar la impresión del navegador o Edge
+  en modo headless (`--headless=new --no-pdf-header-footer --print-to-pdf`).
 
 ## Publicar
 
