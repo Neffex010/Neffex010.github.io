@@ -2108,16 +2108,6 @@ html.js-smooth {
   color: var(--c-text-2);
 }
 
-.contact__availability {
-  margin-top: -0.55rem;
-  margin-bottom: 1.35rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  line-height: 1.55;
-  letter-spacing: 0.03em;
-  color: var(--c-text-2);
-}
-
 .project-card__role {
   margin-top: 0.35rem;
   font-family: var(--font-mono);
