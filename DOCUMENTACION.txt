@@ -82,18 +82,19 @@ portfolio/
                       Propina).
 4. SOBRE MÍ        -> presentación y botones "Ver mi CV" y
                       "Descargar PDF" (sin foto personal).
-4b. EXPERIENCIA    -> timeline práctica: servicio social en Sistemas,
-                      desarrollo frontend de Manualidades Lua,
-                      atención al cliente y participación en eventos
-                      (staff en Robotec 2026 y Hackatec).
-5. FORMACIÓN       -> timeline de estudios (ITP, CBTIS 8) y
-                      certificaciones (OpenAI, AWS Academy, Finder).
+4b. EXPERIENCIA    -> timeline "Experiencia y participación": servicio
+                      social en Sistemas, desarrollo frontend de
+                      Manualidades Lua, atención al cliente y staff en
+                      Robotec 2026 y Hackatec (rejilla 2x2 en desktop).
+5. FORMACIÓN       -> estudios (ITP, CBTIS 8) y certificaciones
+                      (OpenAI, AWS Academy, Finder) en lista compacta;
+                      dos columnas en desktop.
 6. HABILIDADES     -> 4 grupos: desarrollo web y software; backend,
                       APIs y bases de datos; infraestructura y redes;
                       APIs e integración (n8n y OpenAI API; Docker en
                       Herramientas).
-7. CONTACTO        -> formulario mailto (prepara el correo) y redes
-                      (GitHub, LinkedIn, WhatsApp).
+7. CONTACTO        -> redes (GitHub, LinkedIn, WhatsApp) y formulario
+                      mailto plegable (prepara el correo).
 8. FOOTER          -> copyright dinámico + "Volver arriba".
 
 Nuevas secciones se agregan dentro de <main>, con <section id="...">
@@ -110,10 +111,10 @@ encargan solos siempre que el id exista y exista el enlace.
   4  Header / nav            (estado is-scrolled, sin blur)
   5  Hero                    (+ animación hero-in gateada por body.is-loaded)
   6  Sobre mí                (perfil, CV y descarga PDF)
-  7  Experiencia / Formación (timeline vertical en móvil / rejilla 2x2 en desktop)
+  7  Experiencia / Formación (1 columna en móvil / rejilla en desktop)
   8  Proyectos               (4 tarjetas con portada + filas compactas, tilt)
   9  Habilidades             (4 grupos de tags)
-  10 Contacto                (form + social)
+  10 Contacto                (redes + form plegable)
   11 Footer
   12 Scroll progress
   13 Text split + scrub

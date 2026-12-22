@@ -439,8 +439,8 @@
 
         <div class="timeline">
           <div class="timeline__line" aria-hidden="true"></div>
-          <section class="timeline__group" aria-labelledby="timeline-experience">
-            <h3 class="timeline__group-title" id="timeline-experience">Experiencia práctica</h3>
+          <section class="timeline__group timeline__group--exp" aria-labelledby="timeline-experience">
+            <h3 class="timeline__group-title" id="timeline-experience">Experiencia y participación</h3>
             <ol class="timeline__list">
               <li class="timeline__item">
                 <span class="timeline__dot" aria-hidden="true"></span>
@@ -494,11 +494,6 @@
                   <p class="timeline__desc">Atención en mostrador y tareas operativas del negocio.</p>
                 </div>
               </li>
-            </ol>
-          </section>
-          <section class="timeline__group" aria-labelledby="timeline-events">
-            <h3 class="timeline__group-title" id="timeline-events">Participación en eventos</h3>
-            <ol class="timeline__list">
               <li class="timeline__item">
                 <span class="timeline__dot" aria-hidden="true"></span>
                 <div class="timeline__card">
@@ -529,7 +524,7 @@
 
         <div class="timeline">
           <div class="timeline__line" aria-hidden="true"></div>
-          <section class="timeline__group" aria-labelledby="timeline-studies">
+          <section class="timeline__group timeline__group--studies" aria-labelledby="timeline-studies">
             <h3 class="timeline__group-title" id="timeline-studies">Estudios</h3>
             <ol class="timeline__list">
                             <li class="timeline__item">
@@ -566,63 +561,51 @@
                           </li>
             </ol>
           </section>
-          <section class="timeline__group" aria-labelledby="timeline-certifications">
+          <section class="timeline__group timeline__group--certs" aria-labelledby="timeline-certifications">
             <h3 class="timeline__group-title" id="timeline-certifications">Certificaciones</h3>
-            <ol class="timeline__list">
-                            <li class="timeline__item">
-                            <span class="timeline__dot" aria-hidden="true"></span>
-                            <div class="timeline__card">
-                              <p class="timeline__period">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                  <circle cx="12" cy="8" r="6" />
-                                  <path d="m8.2 13-1.2 8 5-2 5 2-1.2-8" />
-                                </svg>
-                                Dic. de 2026 · Vence jun. de 2027
-                              </p>
-                              <h3 class="timeline__title">AI Foundations</h3>
-                              <p class="timeline__place">OpenAI</p>
-                              <p class="timeline__desc">Credencial de fundamentos. ID: 203260183.</p>
-                              <div class="timeline__actions">
-                                <a class="btn btn--small btn--ghost" href="https://oaiacademy.credential.net/434bdf95-1fdb-47d8-b024-9da64d7fc105#acc.LXfQeiYW"
-                                  target="_blank" rel="noopener noreferrer" aria-label="Ver credencial OpenAI AI Foundations">Ver credencial</a>
-                              </div>
-                            </div>
-                          </li>
-                            <li class="timeline__item">
-                            <span class="timeline__dot" aria-hidden="true"></span>
-                            <div class="timeline__card">
-                              <p class="timeline__period">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                  <circle cx="12" cy="8" r="6" />
-                                  <path d="m8.2 13-1.2 8 5-2 5 2-1.2-8" />
-                                </svg>
-                                Insignia de formación
-                              </p>
-                              <h3 class="timeline__title">AWS Academy — Cloud Foundations</h3>
-                              <p class="timeline__place">AWS Academy</p>
-                              <p class="timeline__desc">Curso completado; insignia de formación emitida por AWS.</p>
-                              <div class="timeline__actions">
-                                <a class="btn btn--small btn--ghost" href="https://www.credly.com/badges/41ce684e-a128-4d86-81a2-b97dbd1663a6/linked_in_profile"
-                                  target="_blank" rel="noopener noreferrer" aria-label="Ver insignia AWS Academy Cloud Foundations">Ver insignia AWS</a>
-                              </div>
-                            </div>
-                          </li>
-
-                            <li class="timeline__item">
-                            <span class="timeline__dot" aria-hidden="true"></span>
-                            <div class="timeline__card">
-                              <p class="timeline__period">17 de junio de 2026 · 26 horas</p>
-                              <h3 class="timeline__title">Finder</h3>
-                              <p class="timeline__place">Capacítate para el Empleo · Fundación Carlos Slim</p>
-                              <p class="timeline__desc">Curso completado y aprobado.</p>
-                              <div class="timeline__actions">
-                                <a class="btn btn--small btn--ghost" href="https://capacitateparaelempleo.org/verifica/9dcaa67b-49fc-4219-bc91-9b83ff80f74e/1ec427d5-b4ac-42ba-a4d5-bb040e28113d"
-                                  target="_blank" rel="noopener noreferrer" aria-label="Verificar constancia Finder">Ver constancia</a>
-                              </div>
-                            </div>
-                          </li>
+            <ol class="timeline__list cert-list">
+              <li class="timeline__item cert-item">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <div class="cert-card">
+                  <div class="cert-card__body">
+                    <h3 class="cert-card__title">AI Foundations <span class="cert-card__issuer">OpenAI</span></h3>
+                    <p class="cert-card__meta">
+                      <span class="cert-card__period">Dic. de 2026 · Vence jun. de 2027</span>
+                      <span>Credencial de fundamentos. ID: 203260183.</span>
+                    </p>
+                  </div>
+                  <a class="btn btn--small btn--ghost" href="https://oaiacademy.credential.net/434bdf95-1fdb-47d8-b024-9da64d7fc105#acc.LXfQeiYW"
+                    target="_blank" rel="noopener noreferrer" aria-label="Ver credencial OpenAI AI Foundations">Ver credencial</a>
+                </div>
+              </li>
+              <li class="timeline__item cert-item">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <div class="cert-card">
+                  <div class="cert-card__body">
+                    <h3 class="cert-card__title">AWS Academy — Cloud Foundations <span class="cert-card__issuer">AWS Academy</span></h3>
+                    <p class="cert-card__meta">
+                      <span class="cert-card__period">Insignia de formación</span>
+                      <span>Curso completado; insignia de formación emitida por AWS.</span>
+                    </p>
+                  </div>
+                  <a class="btn btn--small btn--ghost" href="https://www.credly.com/badges/41ce684e-a128-4d86-81a2-b97dbd1663a6/linked_in_profile"
+                    target="_blank" rel="noopener noreferrer" aria-label="Ver insignia AWS Academy Cloud Foundations">Ver insignia AWS</a>
+                </div>
+              </li>
+              <li class="timeline__item cert-item">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <div class="cert-card">
+                  <div class="cert-card__body">
+                    <h3 class="cert-card__title">Finder <span class="cert-card__issuer">Capacítate para el Empleo · Fundación Carlos Slim</span></h3>
+                    <p class="cert-card__meta">
+                      <span class="cert-card__period">17 de junio de 2026 · 26 horas</span>
+                      <span>Curso completado y aprobado.</span>
+                    </p>
+                  </div>
+                  <a class="btn btn--small btn--ghost" href="https://capacitateparaelempleo.org/verifica/9dcaa67b-49fc-4219-bc91-9b83ff80f74e/1ec427d5-b4ac-42ba-a4d5-bb040e28113d"
+                    target="_blank" rel="noopener noreferrer" aria-label="Verificar constancia Finder">Ver constancia</a>
+                </div>
+              </li>
             </ol>
           </section>
         </div>
@@ -685,63 +668,68 @@
         <p class="contact__intro">¿Tienes una vacante o un proyecto en mente? Hablemos.</p>
 
         <div class="contact__grid">
-          <form class="contact__form" id="contact-form" aria-label="Formulario de contacto" novalidate>
-            <div class="form__field">
-              <label for="nombre">Nombre</label>
-              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="name">
-            </div>
+          <div class="social">
+            <a href="mailto:cabrera.luisenrique008@gmail.com" class="social__link"
+              aria-label="Enviar un correo electrónico">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-10 6L2 7" />
+              </svg>
+              <span>Correo</span>
+            </a>
+            <a href="https://wa.me/527717761908" class="social__link" target="_blank"
+              rel="noopener noreferrer" aria-label="Contactar por WhatsApp al +52 771 776 1908">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.4 8.4 0 0 1-12.8 7.2L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5Z" />
+                <path d="M8 10.5h8M8 13.5h5" />
+              </svg>
+              <span>Enviar mensaje</span>
+            </a>
+            <a href="https://github.com/Neffex010" class="social__link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/luis-enrique-cabrera-garcia-a66113326/" class="social__link" target="_blank"
+              rel="noopener noreferrer" aria-label="Ver perfil de LinkedIn">
+              <span>LinkedIn</span>
+            </a>
+          </div>
 
-            <div class="form__field">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" placeholder="tu@email.com" required autocomplete="email">
-            </div>
+          <details class="contact__more">
+            <summary class="btn btn--ghost contact__more-toggle">Preparar correo</summary>
+            <form class="contact__form" id="contact-form" aria-label="Formulario de contacto" novalidate>
+              <div class="form__row">
+                <div class="form__field">
+                  <label for="nombre">Nombre</label>
+                  <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="name">
+                </div>
 
-            <div class="form__field">
-              <label for="mensaje">Mensaje</label>
-              <textarea id="mensaje" name="mensaje" rows="3" placeholder="Escribe tu mensaje…" required></textarea>
-            </div>
+                <div class="form__field">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="tu@email.com" required autocomplete="email">
+                </div>
+              </div>
 
-            <button type="submit" class="btn">Preparar correo<span class="btn__arrow" aria-hidden="true">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M5 12h14M13 6l6 6-6 6" />
-                </svg>
-              </span></button>
-            <p class="form__status" id="form-status" role="status" aria-live="polite" hidden></p>
-          </form>
-        </div>
+              <div class="form__field">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="3" placeholder="Escribe tu mensaje…" required></textarea>
+              </div>
 
-        <div class="social">
-          <a href="mailto:cabrera.luisenrique008@gmail.com" class="social__link"
-            aria-label="Enviar un correo electrónico">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="4" width="20" height="16" rx="2" />
-              <path d="m22 7-10 6L2 7" />
-            </svg>
-            <span>Correo</span>
-          </a>
-          <a href="https://wa.me/527717761908" class="social__link" target="_blank"
-            rel="noopener noreferrer" aria-label="Contactar por WhatsApp al +52 771 776 1908">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 11.5a8.4 8.4 0 0 1-12.8 7.2L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5Z" />
-              <path d="M8 10.5h8M8 13.5h5" />
-            </svg>
-            <span>Enviar mensaje</span>
-          </a>
-          <a href="https://github.com/Neffex010" class="social__link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path
-                d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" />
-            </svg>
-            <span>GitHub</span>
-          </a>
-          <a href="https://www.linkedin.com/in/luis-enrique-cabrera-garcia-a66113326/" class="social__link" target="_blank"
-            rel="noopener noreferrer" aria-label="Ver perfil de LinkedIn">
-            <span>LinkedIn</span>
-          </a>
+              <button type="submit" class="btn">Preparar correo<span class="btn__arrow" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </span></button>
+              <p class="form__status" id="form-status" role="status" aria-live="polite" hidden></p>
+            </form>
+          </details>
         </div>
       </div>
     </section>

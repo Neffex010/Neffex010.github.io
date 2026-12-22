@@ -69,7 +69,7 @@ Portfolio.Language = class {
       "programé el motor del juego, las colisiones AABB y la dificultad adaptativa.": "I programmed the game engine, AABB collisions, and adaptive difficulty.",
       "Construyo sitios web y aplicaciones que resuelven problemas concretos. Uso la IA como una herramienta más: me ayuda en tareas puntuales, pero el desarrollo y las decisiones son míos. También tengo formación en bases de datos, redes, infraestructura y soporte técnico.": "I build websites and applications that solve concrete problems. I use AI as one more tool: it helps with specific tasks, but the development and decisions are mine. I also have a background in databases, networking, infrastructure, and technical support.",
       "Descargar PDF": "Download PDF",
-      "Experiencia práctica": "Practical Experience", "Participación en eventos": "Event Participation", "Apoyo como parte del staff en Robotec 2026 y Hackatec 2025.": "Supported Robotec 2026 and Hackatec 2025 as part of the staff.", "Staff — Robotec y Hackatec": "Staff — Robotec and Hackatec", "2025 – 2026": "2025 - 2026",
+      "Experiencia y participación": "Experience & Participation", "Apoyo como parte del staff en Robotec 2026 y Hackatec 2025.": "Supported Robotec 2026 and Hackatec 2025 as part of the staff.", "Staff — Robotec y Hackatec": "Staff — Robotec and Hackatec", "2025 – 2026": "2025 - 2026",
       "Enero – junio 2026": "January - June 2026",
       "Servicio social — Soporte técnico": "Social Service - Technical Support",
       "Instituto Tecnológico de Pachuca · Departamento de Sistemas": "Instituto Tecnológico de Pachuca · Systems Department",

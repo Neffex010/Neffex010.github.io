@@ -79,6 +79,15 @@ Portfolio.Reveal = class {
 
     items.forEach((el) => observer.observe(el));
 
+    // Contenido plegable (formulario de contacto): al abrir un <details>,
+    // revela sus campos de inmediato en lugar de esperar al observer.
+    this.utils.$$("details").forEach((details) => {
+      details.addEventListener("toggle", () => {
+        if (!details.open) return;
+        this.utils.$$("[data-reveal]:not(.is-in)", details).forEach((el) => this.reveal(el));
+      });
+    });
+
     // RED DE SEGURIDAD: aunque el IO falle, las secciones SIEMPRE
     // aparecen. Barrido por scroll + revelado total a los 3s.
     const sweep = () => {

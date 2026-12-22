@@ -553,8 +553,8 @@ html[data-theme="dark"] .icon--moon { display: block; }
    ------------------------------------------------------------ */
 .hero {
   position: relative;
-  min-height: 100vh;
-  min-height: 100svh;
+  min-height: 640px;
+  min-height: clamp(600px, 80svh, 780px);
   display: grid;
   align-items: center;
   padding-top: var(--header-h);
@@ -960,6 +960,63 @@ html[lang="en"] .sobre-mi__text .section__title::before {
 
 .timeline__actions { margin-top: 0.5rem; }
 
+/* Certificaciones: lista compacta con enlace directo */
+.cert-list { gap: 0.55rem; }
+
+.cert-list .timeline__item { padding-bottom: 0; }
+
+.cert-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  padding: 0.55rem 0.7rem;
+  background: var(--c-bg-alt);
+  border: 1px solid var(--c-line);
+}
+
+.cert-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.cert-card__title {
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.cert-card__issuer {
+  margin-left: 0.3rem;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c-accent-cyber);
+}
+
+.cert-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.45rem;
+  margin-top: 0.15rem;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: var(--c-text-2);
+}
+
+.cert-card__period {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c-accent-cyber);
+}
+
+.cert-card .btn { flex-shrink: 0; }
+
 /* Desktop: 2x2 sin línea vertical. Cada hito es una ficha compacta;
    en móvil se conserva la línea de tiempo vertical. */
 @media (min-width: 900px) {
@@ -992,9 +1049,26 @@ html[lang="en"] .sobre-mi__text .section__title::before {
 
   .timeline__desc { max-width: none; }
 
-  #formacion .timeline__group:last-child .timeline__list {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+  #formacion .timeline {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: 1.25rem;
+    align-items: start;
   }
+
+  #formacion .timeline__group + .timeline__group { margin-top: 0; }
+
+  #formacion .timeline__group--studies .timeline__list {
+    grid-template-columns: 1fr;
+  }
+
+  #formacion .cert-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  #formacion .cert-card { padding: 0.5rem 0.65rem; }
 }
 
 /* ------------------------------------------------------------
@@ -1615,9 +1689,41 @@ img.is-broken { opacity: 0; }
 }
 
 .contact__grid {
-  display: grid;
-  gap: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
 }
+
+.contact__more {
+  width: 100%;
+  max-width: 600px;
+  margin-inline: auto;
+}
+
+.contact__more-toggle {
+  display: flex;
+  width: fit-content;
+  margin-inline: auto;
+  list-style: none;
+}
+
+.contact__more-toggle::-webkit-details-marker { display: none; }
+
+.contact__more-toggle::before {
+  content: "+";
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+.contact__more[open] .contact__more-toggle::before { content: "-"; }
+
+.contact__more[open] .contact__more-toggle {
+  border-color: var(--c-accent);
+  color: var(--c-accent);
+}
+
+.contact__more .contact__form { margin-top: 0.7rem; }
 
 .contact__form {
   max-width: 600px;
@@ -1629,6 +1735,12 @@ img.is-broken { opacity: 0; }
   background: var(--c-surface);
   border: 2px solid var(--c-text);
   box-shadow: var(--shadow-brutal);
+}
+
+.form__row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.62rem;
 }
 
 .form__field {
@@ -1719,7 +1831,6 @@ img.is-broken { opacity: 0; }
   gap: 0.5rem 1.25rem;
 }
 
-.contact__grid + .social { margin-top: 1.1rem; }
 
 .social__link {
   position: relative;
@@ -1775,15 +1886,15 @@ img.is-broken { opacity: 0; }
   }
 }
 
+@media (max-width: 520px) {
+  .form__row { grid-template-columns: 1fr; }
+}
+
 /* En pantallas amplias, el formulario mantiene un ancho cómodo y centrado. */
 @media (min-width: 900px) {
   .contacto.section { padding-block: 1.8rem; }
 
   .contact__intro { margin-bottom: 0.75rem; }
-
-  .contact__grid {
-    grid-template-columns: 1fr;
-  }
 
   .contact__form {
     max-width: 600px;
@@ -1792,8 +1903,6 @@ img.is-broken { opacity: 0; }
   }
 
   .contact__form .btn { margin-top: 0.1rem; }
-
-  .contact__grid + .social { margin-top: 0.65rem; }
 }
 
 /* ------------------------------------------------------------
