@@ -73,15 +73,15 @@ portfolio/
                       toggle de tema y hamburguesa (móvil).
 2. HERO (#inicio)  -> disponibilidad, título (se divide palabra por
                       palabra), subtítulo, rol con typewriter
-                      (#hero-role), CTA "Ver mis proyectos",
-                      "Ver mi CV" y "Hablemos".
+                      (#hero-role), CTA "Ver mis proyectos" y
+                      "Hablemos".
 3. PROYECTOS       -> 4 tarjetas principales con portada y caso de
                       estudio (EntrevistaLab, Net Tools Web, Agente
                       Investigador TIC, Galactic Swarm) + proyectos
                       compactos en "Otros proyectos" (Generador QR,
                       Propina).
-4. SOBRE MÍ        -> presentación y botones "Ver mi CV" y
-                      "Descargar PDF" (sin foto personal).
+4. SOBRE MÍ        -> presentación y botón "Descargar PDF"
+                      (sin foto personal).
 4b. EXPERIENCIA    -> timeline "Experiencia y participación": servicio
                       social en Sistemas, desarrollo frontend de
                       Manualidades Lua, atención al cliente y staff en
