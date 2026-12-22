@@ -99,6 +99,7 @@
         <li><a class="nav__link" href="#inicio">Inicio</a></li>
         <li><a class="nav__link" href="#proyectos">Proyectos</a></li>
         <li><a class="nav__link" href="#sobre-mi">Sobre mí</a></li>
+        <li><a class="nav__link" href="#experiencia">Experiencia</a></li>
         <li><a class="nav__link" href="#formacion">Formación</a></li>
         <li><a class="nav__link" href="#habilidades">Habilidades</a></li>
         <li><a class="nav__link" href="#contacto">Contacto</a></li>
@@ -167,6 +168,7 @@
               </svg>
             </span></a>
         </div>
+        <p class="hero__availability">Disponible para residencia profesional / becario TI · enero – junio 2027 (500 hrs, L–V) · Pachuca o remoto.</p>
       </div>
 
       <a href="#proyectos" class="hero__scroll" aria-label="Bajar a Proyectos">
@@ -193,6 +195,7 @@
               <p class="project-card__kicker">Proyecto académico</p>
               <h3 class="project-card__title">EntrevistaLab - Simulador de entrevistas técnicas</h3>
               <p class="project-card__desc">Simula entrevistas técnicas: genera preguntas por puesto, da retroalimentación por respuesta y exporta un informe en PDF.</p>
+              <p class="project-card__role"><strong>Mi rol:</strong> frontend, integración con OpenAI API y flujo de evaluación por etapas.</p>
               <div class="project-card__tech" role="group" aria-label="Tecnologías utilizadas">
                 <span>JavaScript</span><span>OpenAI API</span><span>Netlify</span>
               </div>
@@ -250,6 +253,7 @@
               <p class="project-card__kicker">Proyecto personal · Redes y software</p>
               <h3 class="project-card__title">Net Tools Web — Herramientas para técnicos de redes</h3>
               <p class="project-card__desc">PWA para inventario de redes, pruebas de enlace y planos; funciona sin conexión.</p>
+              <p class="project-card__role"><strong>Mi rol:</strong> PWA offline, inventario de red y planos con Canvas 2D.</p>
               <div class="project-card__tech" role="group" aria-label="Tecnologías utilizadas">
                 <span>JavaScript</span><span>PWA</span><span>Canvas 2D</span><span>Offline</span>
               </div>
@@ -280,6 +284,7 @@
               <p class="project-card__kicker">Proyecto académico</p>
               <h3 class="project-card__title">Agente Investigador TIC</h3>
               <p class="project-card__desc">Investiga temas TIC en fuentes web, contrasta hallazgos y genera reportes con referencias.</p>
+              <p class="project-card__role"><strong>Mi rol:</strong> backend en Flask, búsqueda web y reportes con referencias.</p>
               <div class="project-card__tech" role="group" aria-label="Tecnologías utilizadas">
                 <span>Python</span><span>Flask</span><span>OpenAI API</span><span>Web Search</span><span>Vercel</span>
               </div>
@@ -322,6 +327,7 @@
               <p class="project-card__kicker">Proyecto académico · Juego Canvas</p>
               <h3 class="project-card__title">Galactic Swarm</h3>
               <p class="project-card__desc">Shooter arcade con colisiones AABB propias y dificultad adaptativa, desarrollado sin librerías externas.</p>
+              <p class="project-card__role"><strong>Mi rol:</strong> motor de juego, colisiones AABB y dificultad adaptativa.</p>
               <div class="project-card__tech" role="group" aria-label="Tecnologías utilizadas">
                 <span>JavaScript</span><span>Canvas 2D</span><span>Colisiones AABB</span>
               </div>
@@ -350,7 +356,7 @@
             <li class="mini-project">
               <div>
                 <h4 class="mini-project__title" id="project-manualidades">Manualidades Lua</h4>
-                <p class="mini-project__desc">Demo de catálogo de crochet con filtros por categoría y cotización por WhatsApp.</p>
+                <p class="mini-project__desc">Catálogo para negocio local de crochet (2026) con React, Vite y Tailwind: filtros por categoría y cotización por WhatsApp.</p>
               </div>
               <div class="mini-project__links">
                 <a class="mini-project__link" href="https://manualidades-lua.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir la demo de Manualidades Lua">Demo</a>
@@ -363,14 +369,6 @@
                 <p class="mini-project__desc">Crea, personaliza, escanea y descarga códigos QR; guarda el historial directamente en el navegador.</p>
               </div>
               <div class="mini-project__links">
-                <a class="mini-project__link" href="https://neffex010.github.io/qr-generator/" target="_blank"
-                  rel="noopener noreferrer" aria-label="Abrir la demo del Generador QR">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M14 3h7v7M10 14 21 3M21 14v7H3V3h7" />
-                  </svg>
-                  Demo
-                </a>
                 <a class="mini-project__link"
                   href="https://github.com/Neffex010/Neffex010.github.io/tree/main/projects/qr-generator"
                   target="_blank" rel="noopener noreferrer" aria-label="Ver el código del Generador QR">
@@ -408,8 +406,82 @@
                   </svg>
                 </span>
               </a>
+              <a href="./cv/Luis-Enrique-Cabrera-Garcia-CV.pdf" class="btn btn--small btn--ghost" target="_blank"
+                rel="noopener noreferrer" aria-label="Descargar mi currículum en PDF">
+                Descargar PDF
+              </a>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         4b. EXPERIENCIA
+    ============================================= -->
+    <section id="experiencia" class="section experiencia">
+      <div class="container">
+        <h2 class="section__title" data-scrub>Experiencia</h2>
+
+        <div class="timeline">
+          <div class="timeline__line" aria-hidden="true"></div>
+          <section class="timeline__group" aria-labelledby="timeline-experience">
+            <h3 class="timeline__group-title" id="timeline-experience">Experiencia práctica</h3>
+            <ol class="timeline__list">
+              <li class="timeline__item">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <div class="timeline__card">
+                  <p class="timeline__period">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="7" width="18" height="14" rx="2" />
+                      <path d="M8 7V4h8v3M3 12h18" />
+                    </svg>
+                    Enero – junio 2026
+                  </p>
+                  <h3 class="timeline__title">Servicio social — Soporte técnico</h3>
+                  <p class="timeline__place">Instituto Tecnológico de Pachuca · Departamento de Sistemas</p>
+                  <p class="timeline__desc">Soporte técnico de primer y segundo nivel a usuarios administrativos y académicos; diagnóstico de conectividad, mantenimiento preventivo y correctivo de equipos e inventario de infraestructura TI.</p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <div class="timeline__card">
+                  <p class="timeline__period">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="7" width="18" height="14" rx="2" />
+                      <path d="M8 7V4h8v3M3 12h18" />
+                    </svg>
+                    Remoto · 2026
+                  </p>
+                  <h3 class="timeline__title">Desarrollador frontend — Manualidades Lua</h3>
+                  <p class="timeline__place">Proyecto para negocio local</p>
+                  <p class="timeline__desc">Catálogo de crochet con React, Vite y Tailwind CSS; filtros por categoría y cotización por WhatsApp con el producto seleccionado. Desplegado en Netlify.</p>
+                  <div class="timeline__actions">
+                    <a class="btn btn--small btn--ghost" href="https://manualidades-lua.netlify.app/" target="_blank"
+                      rel="noopener noreferrer" aria-label="Abrir la demo de Manualidades Lua">Ver sitio</a>
+                  </div>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <div class="timeline__card">
+                  <p class="timeline__period">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="7" width="18" height="14" rx="2" />
+                      <path d="M8 7V4h8v3M3 12h18" />
+                    </svg>
+                    2023 – 2025
+                  </p>
+                  <h3 class="timeline__title">Atención al cliente</h3>
+                  <p class="timeline__place">Comercio local · Pachuca, Hidalgo</p>
+                  <p class="timeline__desc">Atención en mostrador y tareas operativas del negocio.</p>
+                </div>
+              </li>
+            </ol>
+          </section>
         </div>
       </div>
     </section>
@@ -577,6 +649,7 @@
       <div class="container">
         <h2 class="section__title" data-scrub>Contacto</h2>
         <p class="contact__intro">¿Tienes una vacante o un proyecto en mente? Con gusto platicamos.</p>
+        <p class="contact__availability">Disponible para residencia profesional / becario TI · enero – junio 2027 (500 hrs, L–V) · Pachuca o remoto.</p>
 
         <div class="contact__grid">
           <form class="contact__form" id="contact-form" aria-label="Formulario de contacto" novalidate>
@@ -624,7 +697,7 @@
             </svg>
             <span>Enviar mensaje</span>
           </a>
-          <a href="https://github.com/Neffex010" class="social__link" target="_blank" rel="noopener" aria-label="GitHub">
+          <a href="https://github.com/Neffex010" class="social__link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
               stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path
