@@ -37,7 +37,7 @@ npx serve .
 ## Contenido y CV
 
 - El portafolio incluye las secciones: Inicio, Proyectos, Sobre mí, Experiencia,
-  Formación y certificaciones, Habilidades y Contacto.
+  Formación y certificaciones, Habilidades y herramientas, y Contacto.
 - Los CV están en `cv/`: `Luis-Enrique-Cabrera-Garcia-CV.html` (ES),
   `Luis-Enrique-Cabrera-Garcia-CV-EN.html` (EN) y sus PDF equivalentes.
   El PDF de Harvard es la misma versión imprimible del CV en español.

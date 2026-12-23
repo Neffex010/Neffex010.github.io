@@ -89,10 +89,11 @@ portfolio/
 5. FORMACIÓN       -> estudios (ITP, CBTIS 8) y certificaciones
                       (OpenAI, AWS Academy, Finder) en lista compacta;
                       dos columnas en desktop.
-6. HABILIDADES     -> 4 grupos: desarrollo web y software; backend,
-                      APIs y bases de datos; infraestructura y redes;
-                      APIs e integración (n8n y OpenAI API; Docker en
-                      Herramientas).
+6. HABILIDADES     -> 6 grupos: desarrollo web y software; backend,
+                      APIs y bases de datos; integración y automatización;
+                      infraestructura y redes; herramientas y despliegue
+                      (Docker como uso personal); fundamentos académicos
+                      e idiomas.
 7. CONTACTO        -> redes (GitHub, LinkedIn, WhatsApp) y formulario
                       mailto plegable (prepara el correo).
 8. FOOTER          -> copyright dinámico + "Volver arriba".
@@ -113,7 +114,7 @@ encargan solos siempre que el id exista y exista el enlace.
   6  Sobre mí                (perfil, CV y descarga PDF)
   7  Experiencia / Formación (1 columna en móvil / rejilla en desktop)
   8  Proyectos               (4 tarjetas con portada + filas compactas, tilt)
-  9  Habilidades             (4 grupos de tags)
+  9  Habilidades             (6 grupos de tags)
   10 Contacto                (redes + form plegable)
   11 Footer
   12 Scroll progress

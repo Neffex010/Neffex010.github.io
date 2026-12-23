@@ -82,14 +82,15 @@ Portfolio.Language = class {
       "Comercio local · Pachuca, Hidalgo": "Local retail · Pachuca, Hidalgo",
       "Atención en mostrador y tareas operativas del negocio.": "Counter service and day-to-day operational support for the business.",
       "Credencial de fundamentos. ID: 203260183.": "Foundations credential. ID: 203260183.",
-      "APIs e integración": "APIs & Integration",
+      "Integración y automatización": "Integration & Automation",
       "Integración de APIs": "API Integration",
       "Automatización": "Automation", "Automatización:": "Automation:", "flujos con n8n y OpenAI API; consumo e integración de APIs.": "n8n and OpenAI API workflows; API consumption and integration.",
       "¿Tienes una vacante o un proyecto en mente? Hablemos.": "Have a vacancy or a project in mind? Let's talk.",
       "Interfaz de EntrevistaLab, simulador de entrevistas técnicas": "EntrevistaLab interface, technical interview simulator",
       "Descargar mi currículum en PDF": "Download my resume as PDF",
       "Ver insignia AWS Academy Cloud Foundations": "View AWS Academy Cloud Foundations badge",
-      "tu@email.com": "you@email.com"
+      "tu@email.com": "you@email.com",
+      "Habilidades y herramientas": "Skills & Tools", "Herramientas y despliegue": "Tools & Deployment", "Fundamentos académicos e idiomas": "Academic Foundations & Languages", "Docker (uso personal)": "Docker (personal use)", "Programación orientada a objetos": "Object-oriented programming", "Español nativo": "Native Spanish", "Inglés B2": "English B2", "demos y portafolio desplegados en GitHub Pages, Netlify y Vercel.": "demos and portfolio deployed on GitHub Pages, Netlify, and Vercel.", "CBTIS 8 e Instituto Tecnológico de Pachuca.": "CBTIS 8 and Instituto Tecnológico de Pachuca."
     }));
     this.attributes = ["aria-label", "title", "placeholder", "alt"];
     this.originalNodes = new Map();
