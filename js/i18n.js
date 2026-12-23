@@ -68,7 +68,7 @@ Portfolio.Language = class {
       "backend en Python y Flask; integré la búsqueda web y la generación del reporte.": "Python and Flask backend; I integrated web search and report generation.",
       "programé el motor del juego, las colisiones AABB y la dificultad adaptativa.": "I programmed the game engine, AABB collisions, and adaptive difficulty.",
       "Construyo sitios web y aplicaciones que resuelven problemas concretos. Uso la IA como una herramienta más: me ayuda en tareas puntuales, pero el desarrollo y las decisiones son míos. También tengo formación en bases de datos, redes, infraestructura y soporte técnico.": "I build websites and applications that solve concrete problems. I use AI as one more tool: it helps with specific tasks, but the development and decisions are mine. I also have a background in databases, networking, infrastructure, and technical support.",
-      "Descargar PDF": "Download PDF",
+      "Ver mi CV": "View my resume (Spanish)", "Ver mi currículum en una pestaña nueva": "Open my resume in a new tab (Spanish)",
       "Experiencia y participación": "Experience & Participation", "Apoyo como parte del staff en Robotec 2026 y Hackatec 2025.": "Supported Robotec 2026 and Hackatec 2025 as part of the staff.", "Staff — Robotec y Hackatec": "Staff — Robotec and Hackatec", "2025 – 2026": "2025 - 2026",
       "Enero – junio 2026": "January - June 2026",
       "Servicio social — Soporte técnico": "Social Service - Technical Support",
@@ -87,7 +87,6 @@ Portfolio.Language = class {
       "Automatización": "Automation", "Automatización:": "Automation:", "flujos con n8n y OpenAI API; consumo e integración de APIs.": "n8n and OpenAI API workflows; API consumption and integration.",
       "¿Tienes una vacante o un proyecto en mente? Hablemos.": "Have a vacancy or a project in mind? Let's talk.",
       "Interfaz de EntrevistaLab, simulador de entrevistas técnicas": "EntrevistaLab interface, technical interview simulator",
-      "Descargar mi currículum en PDF": "Download my resume as PDF",
       "Ver insignia AWS Academy Cloud Foundations": "View AWS Academy Cloud Foundations badge",
       "tu@email.com": "you@email.com",
       "Habilidades y herramientas": "Skills & Tools", "Herramientas y despliegue": "Tools & Deployment", "Fundamentos académicos e idiomas": "Academic Foundations & Languages", "Docker (uso personal)": "Docker (personal use)", "Programación orientada a objetos": "Object-oriented programming", "Español nativo": "Native Spanish", "Inglés B2": "English B2", "demos y portafolio desplegados en GitHub Pages, Netlify y Vercel.": "demos and portfolio deployed on GitHub Pages, Netlify, and Vercel.", "CBTIS 8 e Instituto Tecnológico de Pachuca.": "CBTIS 8 and Instituto Tecnológico de Pachuca."

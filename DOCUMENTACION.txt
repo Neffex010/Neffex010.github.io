@@ -80,7 +80,7 @@ portfolio/
                       Investigador TIC, Galactic Swarm) + proyectos
                       compactos en "Otros proyectos" (Generador QR,
                       Propina).
-4. SOBRE MÍ        -> presentación y botón "Descargar PDF"
+4. SOBRE MÍ        -> presentación y botón "Ver mi CV" (HTML)
                       (sin foto personal).
 4b. EXPERIENCIA    -> timeline "Experiencia y participación": servicio
                       social en Sistemas, desarrollo frontend de
@@ -111,7 +111,7 @@ encargan solos siempre que el id exista y exista el enlace.
   3  Utilidades              (.container, .btn, .section, ...)
   4  Header / nav            (estado is-scrolled, sin blur)
   5  Hero                    (+ animación hero-in gateada por body.is-loaded)
-  6  Sobre mí                (perfil, CV y descarga PDF)
+  6  Sobre mí                (perfil y botón "Ver mi CV")
   7  Experiencia / Formación (1 columna en móvil / rejilla en desktop)
   8  Proyectos               (4 tarjetas con portada + filas compactas, tilt)
   9  Habilidades             (6 grupos de tags)
