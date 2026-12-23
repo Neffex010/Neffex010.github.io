@@ -1325,6 +1325,33 @@ img.is-broken { opacity: 0; }
 
 .project-card__links .btn { flex: 0 0 auto; }
 
+/* Icono chevron compartido por los <details> */
+.chevron {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+  transition: transform 0.3s var(--ease);
+}
+
+details[open] > summary .chevron { transform: rotate(180deg); }
+
+/* Apertura/cierre suave de <details> (mejora progresiva: donde no
+   hay soporte, el navegador abre y cierra de forma nativa). */
+@supports selector(::details-content) {
+  :root { interpolate-size: allow-keywords; }
+
+  details::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition: block-size 0.35s var(--ease), content-visibility 0.35s allow-discrete;
+    transition-behavior: allow-discrete;
+  }
+
+  details[open]::details-content {
+    block-size: auto;
+  }
+}
+
 /* Caso de estudio desplegable dentro de la tarjeta */
 .project-card__case {
   margin-top: 0.35rem;
@@ -1333,6 +1360,9 @@ img.is-broken { opacity: 0; }
 }
 
 .project-card__case summary {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
   cursor: pointer;
   list-style: none;
   font-family: var(--font-mono);
@@ -1341,13 +1371,19 @@ img.is-broken { opacity: 0; }
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--c-accent);
+  transition: color 0.25s var(--ease);
 }
 
 .project-card__case summary::-webkit-details-marker { display: none; }
 
-.project-card__case summary::before { content: "+ "; }
+.has-hover .project-card__case summary:hover { color: var(--c-text); }
 
-.project-card__case[open] summary::before { content: "− "; }
+.has-hover .project-card__case summary:hover .chevron { transform: translateY(1px); }
+
+.project-card__case[open] summary .chevron,
+.has-hover .project-card__case[open] summary:hover .chevron {
+  transform: rotate(180deg);
+}
 
 .project-card__case summary:focus-visible {
   outline: 2px solid var(--c-accent);
@@ -1714,18 +1750,11 @@ img.is-broken { opacity: 0; }
   display: flex;
   width: fit-content;
   margin-inline: auto;
+  cursor: pointer;
   list-style: none;
 }
 
 .contact__more-toggle::-webkit-details-marker { display: none; }
-
-.contact__more-toggle::before {
-  content: "+";
-  font-family: var(--font-mono);
-  font-weight: 600;
-}
-
-.contact__more[open] .contact__more-toggle::before { content: "-"; }
 
 .contact__more[open] .contact__more-toggle {
   border-color: var(--c-accent);
@@ -2201,6 +2230,8 @@ html.js-smooth {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+
+  details::details-content { transition-duration: 0.01ms !important; }
 
   /* Sin paralaje/scale/estelas inline */
   [data-parallax] { transform: none !important; }
