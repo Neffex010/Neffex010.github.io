@@ -57,7 +57,7 @@ Portfolio.Language = class {
       "Estudiante de Ingeniería en TIC. Desarrollo aplicaciones web y herramientas para problemas reales.": "ICT Engineering student. I build web applications and tools for real-world problems.",
       "Disponible para residencia profesional / becario TI · enero – junio 2027 (500 hrs, L–V) · Pachuca o remoto.": "Available for a professional residency / IT internship · January - June 2027 (500 hrs, Mon-Fri) · Pachuca or remote.",
       "Proyecto académico": "Academic project",
-      "EntrevistaLab - Simulador de entrevistas técnicas": "EntrevistaLab - Technical Interview Simulator",
+      "EntrevistaLab — Simulador de entrevistas técnicas": "EntrevistaLab — Technical Interview Simulator",
       "Genera preguntas por puesto, evalúa cada respuesta y exporta un informe PDF.": "Generates role-specific questions, evaluates each answer, and exports a PDF report.",
       "Mi rol:": "My role:",
       "frontend, integración con OpenAI API y evaluación por etapas.": "frontend, OpenAI API integration, and stage-based evaluation.",
