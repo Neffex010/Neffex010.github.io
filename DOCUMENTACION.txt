@@ -57,9 +57,10 @@ portfolio/
 │  ├─ intro.js         Entrada del hero (divide título + is-loaded)
 │  ├─ i18n.js          Toggle de idioma ES/EN con diccionario
 │  └─ app.js           Bootstrap: instancia todo (App.init)
+├─ qr-generator/       Build publicado del Generador QR (Pages: /qr-generator/)
 ├─ projects/           Código fuente de proyectos independientes
-│  └─ qr-generator/    Fuente Vite del Generador QR (demo no publicada)
-├─ sitemap.xml         URLs públicas del sitio y de los CV
+│  └─ qr-generator/    Fuente Vite del Generador QR (su build va a qr-generator/)
+├─ sitemap.xml         URLs públicas del sitio, los CV y la demo QR
 ├─ robots.txt
 ├─ README.md
 └─ DOCUMENTACION.txt   Esta guía

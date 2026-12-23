@@ -19,8 +19,10 @@ portfolio/
 ├─ assets/             Portadas optimizadas de los proyectos
 ├─ cv/                 CV en HTML/PDF (ES, EN y Harvard)
 ├─ projects/           Código fuente de proyectos independientes
+│  └─ qr-generator/    Fuente Vite del Generador QR
+├─ qr-generator/       Build publicado del Generador QR (Pages: /qr-generator/)
 ├─ DOCUMENTACION.txt   Guía técnica de arquitectura y mantenimiento
-├─ sitemap.xml         URLs públicas del sitio y de los CV
+├─ sitemap.xml         URLs públicas del sitio, los CV y la demo QR
 ├─ robots.txt
 └─ README.md
 ```
