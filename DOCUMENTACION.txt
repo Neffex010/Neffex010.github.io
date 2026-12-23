@@ -54,7 +54,7 @@ portfolio/
 │  ├─ tilt.js          Tilt 3D en tarjetas
 │  ├─ progress.js      Barra de progreso de scroll
 │  ├─ timeline.js      Línea que se dibuja en Experiencia y Formación
-│  ├─ intro.js         Entrada del hero (typewriter)
+│  ├─ intro.js         Entrada del hero (divide título + is-loaded)
 │  ├─ i18n.js          Toggle de idioma ES/EN con diccionario
 │  └─ app.js           Bootstrap: instancia todo (App.init)
 ├─ projects/           Código fuente de proyectos independientes
@@ -72,28 +72,31 @@ portfolio/
                       toggle de idioma ES/EN, CTA "Hablemos",
                       toggle de tema y hamburguesa (móvil).
 2. HERO (#inicio)  -> disponibilidad, título (se divide palabra por
-                      palabra), subtítulo, rol con typewriter
-                      (#hero-role), CTA "Ver mis proyectos" y
+                      palabra), subtítulo, CTA "Ver mis proyectos" y
                       "Hablemos".
 3. PROYECTOS       -> 4 tarjetas principales con portada y caso de
-                      estudio (EntrevistaLab, Net Tools Web, Agente
-                      Investigador TIC, Galactic Swarm) + proyectos
+                      estudio plegable (Problema y Mi aporte):
+                      EntrevistaLab, Net Tools Web, Agente
+                      Investigador TIC y Galactic Swarm + proyectos
                       compactos en "Otros proyectos" (Generador QR,
                       Propina).
 4. SOBRE MÍ        -> presentación y botón "Ver mi CV" (HTML)
                       (sin foto personal).
 4b. EXPERIENCIA    -> timeline "Experiencia y participación": servicio
                       social en Sistemas, desarrollo frontend de
-                      Manualidades Lua, atención al cliente y staff en
-                      Robotec 2026 y Hackatec (rejilla 2x2 en desktop).
+                      Manualidades Lua y staff en Robotec 2026 y
+                      Hackatec (rejilla en desktop; la última ficha
+                      ocupa toda la fila).
 5. FORMACIÓN       -> estudios (ITP, CBTIS 8) y certificaciones
                       (OpenAI, AWS Academy, Finder) en lista compacta;
                       dos columnas en desktop.
-6. HABILIDADES     -> 6 grupos: desarrollo web y software; backend,
-                      APIs y bases de datos; integración y automatización;
-                      infraestructura y redes; herramientas y despliegue
-                      (Docker como uso personal); fundamentos académicos
-                      e idiomas.
+6. HABILIDADES     -> 6 grupos de tags: desarrollo web y software;
+                      backend, APIs y bases de datos; integración y
+                      automatización; infraestructura y redes;
+                      herramientas y despliegue; fundamentos académicos
+                      e idiomas. Lo académico y el uso personal se
+                      aclaran en el tag: "MySQL (formación)",
+                      "n8n (formación)", "Docker (uso personal)".
 7. CONTACTO        -> redes (GitHub, LinkedIn, WhatsApp) y formulario
                       mailto plegable (prepara el correo).
 8. FOOTER          -> copyright dinámico + "Volver arriba".
@@ -177,8 +180,8 @@ Cómo fluye CADA ORQUESTACIÓN (no hay que tocar nada para que sigan):
   - TextSplit: divide palabras (<span.split-word><inner>); los títulos
     con data-scrub se "encienden" palabra por palabra según scroll
     (solo si el navegador soporta background-clip: text).
-  - Intro: añade body.is-loaded (el CSS dispara la animación del hero),
-    divide el título y arranca el typewriter.
+  - Intro: añade body.is-loaded (el CSS dispara la animación del hero)
+    y divide el título palabra por palabra.
   - Cursor: dot + ring sobre el navegador; targets magnéticos.
   - Tilt: solo si la tarjeta ya terminó su reveal.
 
@@ -187,8 +190,7 @@ Cómo fluye CADA ORQUESTACIÓN (no hay que tocar nada para que sigan):
 --------------------------------------------------------------------
 Cada gate respeta prefers-reduced-motion:
   - Reduced motion => : No smooth, no reveals (todo visible), no
-    parallax, no cursor, no scrub,
-    no typewriter (texto estático) y transiciones CSS a 0.01ms.
+    parallax, no cursor, no scrub y transiciones CSS a 0.01ms.
   - Móvil => no smooth, no parallax, no cursor, no tilt.
   - El HTML mantiene aria-labels (títulos divididos conservan el texto
     original en aria-label), aria-pressed en el toggle, roles en los

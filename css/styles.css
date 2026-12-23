@@ -740,28 +740,6 @@ html[data-theme="dark"] .icon--moon { display: block; }
   .hero__scroll { display: none; }
 }
 
-.hero__role {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  min-width: 12rem;
-  padding: 0.34rem 0.9rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--c-accent);
-  border: 2px solid var(--c-text);
-  border-radius: 0;
-}
-
-.hero__role::before {
-  content: "> ";
-  color: var(--c-accent-cyber);
-}
-
 /* Enterrada al cargar */
 @keyframes hero-in {
   from { opacity: 0; transform: translateY(2.5rem); }
@@ -1042,6 +1020,9 @@ html[lang="en"] .sobre-mi__text .section__title::before {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.65rem 0.9rem;
   }
+
+  /* Última ficha impar (3 experiencias): ocupa toda la fila */
+  #experiencia .timeline__item:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
   .timeline__group + .timeline__group { margin-top: 0.85rem; }
 
@@ -1543,7 +1524,6 @@ details[open] > summary .chevron { transform: rotate(180deg); }
   /* Menos ruido visual en móvil */
   .section__title::before,
   .hero__subtitle::before,
-  .hero__role::before,
   .projects__more-title::before,
   .skill-group__title::before,
   .timeline__group-title::before {
@@ -1566,10 +1546,6 @@ details[open] > summary .chevron { transform: rotate(180deg); }
   .skill-group__title,
   .timeline__group-title {
     letter-spacing: 0.18em;
-  }
-
-  .hero__role {
-    letter-spacing: 0.12em;
   }
 
   .hero__title {
@@ -1633,54 +1609,6 @@ details[open] > summary .chevron { transform: rotate(180deg); }
   justify-content: flex-start;
   margin-bottom: 0;
   gap: 0.32rem;
-}
-
-.skill-group__evidence {
-  margin-top: 0.38rem;
-  color: var(--c-text-2);
-  font-size: 0.72rem;
-  line-height: 1.4;
-}
-
-.skill-group__evidence strong {
-  color: var(--c-accent);
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.skill-group__evidence a {
-  color: var(--c-text);
-  text-decoration-color: var(--c-accent);
-  text-underline-offset: 0.18em;
-}
-
-.skills__meta {
-  display: grid;
-  gap: 0.3rem;
-  margin-top: 0.75rem;
-}
-
-.skills__meta .skills__note {
-  margin: 0;
-  font-size: 0.73rem;
-}
-
-.skills__note {
-  margin-top: 1.5rem;
-  color: var(--c-text-2);
-  font-size: 0.85rem;
-  text-align: center;
-}
-
-.skills__note strong {
-  margin-right: 0.35rem;
-  color: var(--c-accent);
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 
 @media (min-width: 900px) {
@@ -2283,17 +2211,4 @@ html.js-smooth {
   line-height: 1.45;
   letter-spacing: 0.03em;
   color: var(--c-text-2);
-}
-
-.project-card__role {
-  margin-top: 0.15rem;
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
-  line-height: 1.38;
-  color: var(--c-text-2);
-}
-
-.project-card__role strong {
-  font-weight: 600;
-  color: var(--c-accent-cyber);
 }
