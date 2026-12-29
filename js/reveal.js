@@ -18,9 +18,8 @@ Portfolio.Reveal = class {
 
   getCandidates() {
     return this.utils.$$(
-      ".section__title, .section__text, " +
-        ".timeline__item, .project-card, .mini-project, .skill-tag, .form__field, " +
-        ".contact__form .btn, .social__link, .footer__top"
+      ".section__title, .timeline__item, .project-card, .mini-project, " +
+        ".skill-tag, .social__link, .footer__top"
     );
   }
 

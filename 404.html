@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Zona no generada | Luis Enrique Cabrera García</title>
+  <meta name="description" content="Error 404: la página solicitada no existe o cambió de coordenadas.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      var theme = "";
+      try {
+        var stored = localStorage.getItem("theme");
+        if (stored === "dark" || stored === "light") theme = stored;
+      } catch (e) { /* almacenamiento bloqueado */ }
+      if (!theme) {
+        theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.style.colorScheme = theme;
+      if (window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+        document.documentElement.classList.add("has-hover");
+      }
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="/assets/mc-grass-block.svg">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/css/styles.css">
+  <style>
+    .not-found {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Sin deriva del brillo ambiental en una página corta */
+    body.not-found::before { animation: none; }
+    /* Evita doble trama: 404 usa su propia rejilla local */
+    body.not-found::after { opacity: 0.12; }
+
+    /* Misma retícula editorial del hero */
+    .not-found__grid {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: max(1.25rem, calc((100% - var(--container-width)) / 2));
+      right: max(1.25rem, calc((100% - var(--container-width)) / 2));
+      z-index: 0;
+      pointer-events: none;
+      background-image: linear-gradient(to right, color-mix(in srgb, var(--c-accent) 10%, transparent) 1px, transparent 1px);
+      background-size: calc(100% / 6) 100%;
+      -webkit-mask-image: linear-gradient(to bottom, transparent, #000 14%, #000 86%, transparent);
+      mask-image: linear-gradient(to bottom, transparent, #000 14%, #000 86%, transparent);
+      opacity: 0.45;
+    }
+
+    .not-found__bar,
+    .not-found__main,
+    .not-found__foot { position: relative; z-index: 1; }
+
+    .not-found__bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: 0.9rem;
+      padding-bottom: 0.9rem;
+    }
+
+    .not-found__tools {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .not-found__back {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--c-text-2);
+      padding: 0.55rem 0.4rem;
+      transition: color var(--t);
+    }
+
+    .has-hover .not-found__back:hover { color: var(--c-accent); }
+
+    .not-found__main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      align-items: center;
+      gap: clamp(1.5rem, 5vw, 4rem);
+      padding-top: clamp(1rem, 4vh, 3rem);
+      padding-bottom: clamp(1.25rem, 4vh, 2.5rem);
+    }
+
+    .not-found__copy {
+      position: relative;
+      z-index: 1;
+      min-width: 0;
+    }
+
+    .not-found__kicker {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--c-accent);
+    }
+
+    .not-found__ghost {
+      margin: 0.55rem 0 0.35rem;
+      font-size: clamp(6rem, 18vw, 12.5rem);
+      font-weight: 700;
+      line-height: 0.82;
+      letter-spacing: -0.06em;
+      color: var(--c-accent);
+      text-shadow: 6px 6px 0 var(--c-shadow);
+      user-select: none;
+    }
+
+    .not-found__title {
+      font-size: clamp(1.9rem, 4vw, 3.2rem);
+      font-weight: 700;
+      line-height: 0.98;
+      letter-spacing: -0.04em;
+      margin-bottom: 0.9rem;
+    }
+
+    .not-found__text {
+      max-width: 48ch;
+      font-size: clamp(1rem, 1.3vw, 1.08rem);
+      color: var(--c-text-2);
+      margin-bottom: 0.75rem;
+    }
+
+    .not-found__hint {
+      max-width: 52ch;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      line-height: 1.65;
+      color: var(--c-text-2);
+    }
+
+    .not-found__hint::before {
+      content: "> ";
+      color: var(--c-accent);
+    }
+
+    .not-found__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+
+    .not-found__art {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .not-found__stage {
+      position: relative;
+      width: min(100%, 350px);
+    }
+
+    .not-found__img {
+      display: block;
+      width: 100%;
+      height: auto;
+      image-rendering: pixelated;
+      filter: drop-shadow(11px 11px 0 var(--c-shadow));
+      animation: nf-float 6s var(--ease) infinite;
+      will-change: transform;
+    }
+
+    .not-found__img--dark { display: none; }
+    html[data-theme="dark"] .not-found__img--light { display: none; }
+    html[data-theme="dark"] .not-found__img--dark { display: block; }
+
+    .not-found__spark {
+      position: absolute;
+      display: block;
+      animation: nf-spark 5.4s steps(2, end) infinite;
+    }
+
+    .not-found__spark--a {
+      top: 16%;
+      left: -3%;
+      width: 8px;
+      height: 8px;
+      background: var(--c-accent);
+    }
+
+    .not-found__spark--b {
+      top: 47%;
+      right: -3%;
+      width: 7px;
+      height: 7px;
+      background: var(--c-shadow);
+      animation-duration: 4.6s;
+      animation-delay: -2.1s;
+    }
+
+    .not-found__spark--c {
+      bottom: 19%;
+      left: -1%;
+      width: 8px;
+      height: 8px;
+      border: 2px solid var(--c-shadow);
+      animation-duration: 6.2s;
+      animation-delay: -3.3s;
+    }
+
+    @keyframes nf-float {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-8px); }
+    }
+
+    @keyframes nf-spark {
+      0%, 100% { transform: translateY(0) scale(0.75); opacity: 0.35; }
+      35%      { transform: translateY(-6px) scale(1); opacity: 1; }
+      55%      { transform: translateY(-10px) scale(1); opacity: 0.9; }
+      75%      { transform: translateY(-4px) scale(0.85); opacity: 0.55; }
+    }
+
+    .not-found__foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: 1rem;
+      padding-bottom: 1.35rem;
+      border-top: 1px solid var(--c-line);
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.08em;
+      color: var(--c-text-2);
+    }
+
+    .not-found__foot-tag { color: var(--c-accent); }
+
+    @media (max-width: 767px) {
+      .not-found__back { display: none; }
+      .not-found__main {
+        grid-template-columns: 1fr;
+        align-content: start;
+        gap: 1.25rem;
+        padding-top: clamp(0.5rem, 2vh, 1.25rem);
+      }
+      .not-found__ghost { font-size: clamp(5.2rem, 28vw, 8.5rem); }
+      .not-found__stage { width: min(64vw, 240px); }
+      .not-found__foot { flex-wrap: wrap; gap: 0.35rem 1rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .not-found__img,
+      .not-found__spark { animation: none; }
+    }
+  </style>
+</head>
+
+<body class="not-found">
+  <header class="not-found__bar container">
+    <a href="/" class="nav__logo">Luis Enrique</a>
+    <div class="not-found__tools">
+      <a class="not-found__back" href="/" data-404="back">← Volver al inicio</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar tema" aria-pressed="false"
+        title="Cambiar tema">
+        <svg class="icon icon--sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="5" />
+          <line x1="12" y1="1" x2="12" y2="3" />
+          <line x1="12" y1="21" x2="12" y2="23" />
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+          <line x1="1" y1="12" x2="3" y2="12" />
+          <line x1="21" y1="12" x2="23" y2="12" />
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+        </svg>
+        <svg class="icon icon--moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="not-found__grid" aria-hidden="true"></div>
+
+  <main class="not-found__main container">
+    <div class="not-found__copy">
+      <p class="not-found__kicker">[ <span data-404="kicker">ERROR 404 · ZONA NO GENERADA</span> ]</p>
+      <p class="not-found__ghost" aria-hidden="true">404</p>
+      <h1 class="not-found__title" data-404="heading">Esta zona aún no se genera.</h1>
+      <p class="not-found__text" data-404="text">La página que buscas no existe o cambió de coordenadas. Vuelve al inicio para seguir explorando el portafolio.</p>
+      <p class="not-found__hint" data-404="hint">Puedes volver al inicio o saltar directo a proyectos, habilidades y contacto.</p>
+      <div class="not-found__actions">
+        <a href="/" class="btn"><span data-404="home">Volver al inicio</span><span class="btn__arrow"
+            aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg></span></a>
+        <a href="/#proyectos" class="btn btn--ghost" data-404="projects">Ver proyectos</a>
+      </div>
+    </div>
+
+    <div class="not-found__art" aria-hidden="true">
+      <div class="not-found__stage">
+        <span class="not-found__spark not-found__spark--a"></span>
+        <span class="not-found__spark not-found__spark--b"></span>
+        <span class="not-found__spark not-found__spark--c"></span>
+        <img class="not-found__img not-found__img--light" src="/assets/mc-island.svg" alt="" width="320" height="396"
+          decoding="async">
+        <img class="not-found__img not-found__img--dark" src="/assets/mc-island-dark.svg" alt="" width="320" height="396"
+          decoding="async">
+      </div>
+    </div>
+  </main>
+
+  <footer class="not-found__foot container">
+    <p>© <span id="year"></span> Luis Enrique Cabrera García</p>
+    <p class="not-found__foot-tag">[ 404 · CHUNK NOT FOUND ]</p>
+  </footer>
+
+  <script>
+    (function () {
+      var copy = {
+        es: {
+          title: "404 — Zona no generada | Luis Enrique Cabrera García",
+          kicker: "ERROR 404 · ZONA NO GENERADA",
+          heading: "Esta zona aún no se genera.",
+          text: "La página que buscas no existe o cambió de coordenadas. Vuelve al inicio para seguir explorando el portafolio.",
+          hint: "Puedes volver al inicio o saltar directo a proyectos, habilidades y contacto.",
+          home: "Volver al inicio",
+          back: "← Volver al inicio",
+          projects: "Ver proyectos",
+          theme: "Cambiar tema"
+        },
+        en: {
+          title: "404 — Chunk not generated | Luis Enrique Cabrera García",
+          kicker: "ERROR 404 · CHUNK NOT GENERATED",
+          heading: "This chunk hasn’t been generated yet.",
+          text: "The page you’re looking for doesn’t exist or moved coordinates. Head back home to keep exploring the portfolio.",
+          hint: "Go back home or jump straight to projects, skills, and contact.",
+          home: "Back home",
+          back: "← Back home",
+          projects: "View projects",
+          theme: "Toggle theme"
+        }
+      };
+
+      var lang = "es";
+      try {
+        if (localStorage.getItem("portfolio-language") === "en") lang = "en";
+      } catch (e) { /* almacenamiento bloqueado */ }
+      var c = copy[lang];
+      document.documentElement.lang = lang;
+      document.title = c.title;
+      document.querySelectorAll("[data-404]").forEach(function (el) {
+        var key = el.getAttribute("data-404");
+        if (c[key]) el.textContent = c[key];
+      });
+
+      var root = document.documentElement;
+      var toggle = document.getElementById("theme-toggle");
+      var themeMeta = document.querySelector('meta[name="theme-color"]');
+      function applyTheme(next, animate) {
+        var run = function () {
+          root.dataset.theme = next;
+          root.style.colorScheme = next;
+          if (themeMeta) themeMeta.setAttribute("content", next === "dark" ? "#151c24" : "#ffffff");
+          syncToggle();
+        };
+        if (animate && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && typeof document.startViewTransition === "function") {
+          document.startViewTransition(run);
+        } else {
+          run();
+        }
+      }
+      function syncToggle() {
+        toggle.setAttribute("aria-label", c.theme);
+        toggle.setAttribute("title", c.theme);
+        toggle.setAttribute("aria-pressed", String(root.dataset.theme === "dark"));
+      }
+      toggle.addEventListener("click", function () {
+        var next = root.dataset.theme === "dark" ? "light" : "dark";
+        applyTheme(next, true);
+        try { localStorage.setItem("theme", next); } catch (e) { /* sin persistencia */ }
+      });
+      syncToggle();
+      if (themeMeta) themeMeta.setAttribute("content", root.dataset.theme === "dark" ? "#151c24" : "#ffffff");
+
+      var year = document.getElementById("year");
+      if (year) year.textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+
+</html>

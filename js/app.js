@@ -4,8 +4,9 @@
    Orden de carga en index.html (scripts clásicos, sin módulos
    ES para funcionar también vía file://):
 
-   core → theme → smooth → nav → contact → split → reveal →
-   motion → cursor → tilt → progress → timeline → intro → app
+   core → theme → smooth → nav → split → reveal →
+   motion → cursor → tilt → voxel → progress → timeline → intro →
+   i18n → palette → app
 
    Cada clase define un único init(); esta clase solo las
    instancia en el orden correcto según sus dependencias.
@@ -20,18 +21,13 @@ Portfolio.App = class {
     const theme = new Portfolio.Theme();
     theme.init();
 
-    // Smooth scroll solo en desktop con puntero fino (mismo gate).
-    const smooth =
-      !reducedMotion && desktop.matches && fine.matches
-        ? new Portfolio.SmoothScroll()
-        : null;
-    if (smooth) smooth.init();
+    // Scroll nativo (menos fricción y menos animación ligada al scroll).
+    const smooth = null;
+    Portfolio.smooth = smooth;
 
     const nav = new Portfolio.Nav({ smooth });
     nav.init();
-
-    const contact = new Portfolio.Contact();
-    contact.init();
+    Portfolio.nav = nav;
 
     // TextSplit es compartido por Reveal (títulos de sección) e
     // Intro (título del hero).
@@ -53,6 +49,9 @@ Portfolio.App = class {
     const tilt = new Portfolio.Tilt();
     tilt.init();
 
+    const voxel = new Portfolio.Voxel();
+    voxel.init();
+
     const progress = new Portfolio.ScrollProgress();
     progress.init();
 
@@ -61,6 +60,10 @@ Portfolio.App = class {
 
     const intro = new Portfolio.Intro({ textSplit });
     intro.init();
+
+    const palette = new Portfolio.Palette();
+    palette.init();
+    Portfolio.palette = palette;
   }
 };
 

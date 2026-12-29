@@ -9,6 +9,20 @@ Portfolio.Theme = class {
     this.root = document.documentElement;
     this.toggle = this.utils.$("#theme-toggle");
     this.schemeMq = window.matchMedia("(prefers-color-scheme: dark)");
+    this.metaTheme = this.utils.$('meta[name="theme-color"]:not([media])')
+      || this.ensureMetaTheme();
+  }
+
+  ensureMetaTheme() {
+    let meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) {
+      meta.removeAttribute("media");
+      return meta;
+    }
+    meta = document.createElement("meta");
+    meta.name = "theme-color";
+    document.head.appendChild(meta);
+    return meta;
   }
 
   readStored() {
@@ -32,12 +46,29 @@ Portfolio.Theme = class {
     return this.schemeMq.matches ? "dark" : "light";
   }
 
-  applyTheme(t) {
-    this.root.dataset.theme = t;
-    this.root.style.colorScheme = t;
-    if (this.toggle) {
-      this.toggle.setAttribute("aria-pressed", String(t === "dark"));
+  applyTheme(t, options = {}) {
+    const { animate = false } = options;
+    const reduce = Portfolio.config && Portfolio.config.reducedMotion;
+    const apply = () => {
+      this.root.dataset.theme = t;
+      this.root.style.colorScheme = t;
+      if (this.metaTheme) {
+        this.metaTheme.setAttribute("content", t === "dark" ? "#151c24" : "#ffffff");
+      }
+      if (this.toggle) {
+        this.toggle.setAttribute("aria-pressed", String(t === "dark"));
+      }
+    };
+
+    if (
+      animate &&
+      !reduce &&
+      typeof document.startViewTransition === "function"
+    ) {
+      document.startViewTransition(apply);
+      return;
     }
+    apply();
   }
 
   init() {
@@ -46,7 +77,7 @@ Portfolio.Theme = class {
     if (this.toggle) {
       this.toggle.addEventListener("click", () => {
         const next = this.root.dataset.theme === "dark" ? "light" : "dark";
-        this.applyTheme(next);
+        this.applyTheme(next, { animate: true });
         this.writeStored(next);
       });
     }

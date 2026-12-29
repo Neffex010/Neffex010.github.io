@@ -13,6 +13,7 @@ soporte técnico, infraestructura y bases de datos.
 ```
 portfolio/
 ├─ index.html          Contenido, secciones y orden de los scripts
+├─ 404.html            Página 404 brutalista con la isla voxel
 ├─ css/
 │  └─ styles.css       Todos los estilos (tokens, temas y componentes)
 ├─ js/                 Módulos POO en el namespace `Portfolio`
