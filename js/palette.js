@@ -123,7 +123,7 @@ Portfolio.Palette = class {
       type: "action",
       label: L.cv,
       keywords: "cv curriculum resume vitae",
-      href: "./cv/Luis-Enrique-Cabrera-Garcia-CV.html",
+      href: en ? "./cv/Luis-Enrique-Cabrera-Garcia-CV-EN.html" : "./cv/Luis-Enrique-Cabrera-Garcia-CV.html",
       external: true,
     });
     items.push({

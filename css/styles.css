@@ -16,20 +16,21 @@
      1. Tokens + temas
      2. Base / tipografía
      3. Utilidades
-     4. Header / nav (estado is-scrolled, sin blur)
+     4. Header / nav (estado is-scrolled, popover Sobre mí, sin blur)
      5. Hero
-     6. Sobre mí
-     7. Formación (timeline)
-     8. Proyectos
-     9. Habilidades
-     10. Contacto
-     11. Footer
-     12. Scroll progress
-     13. Text split + scrub
-     14. Relevamiento (clip-path reveals)
-     15. Cursor personalizado + magnético
-     16. Smooth scroll (class js-smooth)
-     17. Accesibilidad / reduced motion / responsive gating
+     6. Experiencia / Formación (timeline)
+     7. Proyectos
+     8. Habilidades
+     9. Contacto
+     10. Footer
+     11. Scroll progress
+     12. Text split + scrub
+     13. Revelados (clip-path reveals)
+     14. Cursor personalizado + magnético
+     15. Smooth scroll (class js-smooth, inactivo)
+     16. Accesibilidad / reduced motion / responsive gating
+     17. Voxel Hero (isla, fondo reactivo al scroll)
+     18. Command Palette (Ctrl+K)
    ============================================================ */
 
 /* ------------------------------------------------------------
@@ -2155,7 +2156,10 @@ html[data-theme="dark"] .voxel-sky__cloud { opacity: 0.32; }
   padding:1rem 0; background:none; border:0; color:inherit; font:inherit; cursor:pointer; text-align:left;
 }
 .nav__palette-link kbd{ font:600 .62rem/1 var(--font-mono); padding:.25rem .4rem; border:1px solid var(--c-line); color:var(--c-text-2); }
-@media (max-width:899px){ .nav__palette-item{ display:list-item; border-top:1px solid var(--c-line); } }
+@media (max-width:899px){
+  .nav__palette-item{ display:list-item; border-top:1px solid var(--c-line); }
+  .nav__palette-link{ padding:0.95rem 1.5rem; font-size:1.05rem; }
+}
 
 html.is-palette-open{ overflow:hidden; padding-right:var(--palette-gutter,0px); }
 .palette{

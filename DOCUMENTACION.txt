@@ -14,7 +14,9 @@ build y sin servidor. Todo el movimiento se orquesta con VANILLA JS
 Tecnologías: HTML5 + CSS3 + JavaScript moderno (class, const/let).
 Funciona abriendo index.html con doble clic (file://) o en cualquier
 hosting estático (GitHub Pages, Netlify, Vercel).
-Incluye toggle de idioma ES/EN (localStorage) y CV en HTML/PDF.
+Incluye dirección visual "Voxel Hero" (isla pixel-art, favicon y
+fondo reactivo al scroll), toggle de idioma ES/EN (localStorage),
+tema claro/oscuro, buscador (Ctrl+K) y CV en HTML/PDF.
 
 Reglas de diseño (NO las rompas):
   - Un solo easing: cubic-bezier(0.16, 1, 0.3, 1)  (var: --ease)
@@ -22,18 +24,22 @@ Reglas de diseño (NO las rompas):
   - Cero glassmorphism (sin backdrop-filter)
   - Cero librerías externas (sin GSAP, sin jQuery, sin Bootstrap)
   - Respetar prefers-reduced-motion SIEMPRE
-  - Móvil (<768px o puntero táctil): sin smooth scroll, sin parallax,
-    sin cursor personalizado, sin tilt
+  - Móvil (<900px o puntero táctil): sin parallax de puntero, sin
+    cursor personalizado, sin tilt; el fondo voxel queda sutil
+  - No saturar: el contenido es breve y sin texto de relleno
 
 --------------------------------------------------------------------
 1) ESTRUCTURA DE ARCHIVOS
 --------------------------------------------------------------------
 portfolio/
 ├─ index.html          Semántica + contenido + scripts en orden
-├─ assets/             Portadas optimizadas: entrevistalab.jpg,
-│                      net-tools.jpg, galactic-swarm.jpg,
-│                      agente-buscador.jpg, og-cover.jpg (1200x630)
-│                      y luis-enrique.jpg (retrato, sin usar).
+├─ 404.html            Página 404 brutalista con la isla voxel
+├─ assets/             Portadas optimizadas (.webp/.jpg): entrevistalab,
+│                      net-tools, agente-buscador, galactic-swarm,
+│                      og-cover.jpg (1200x630) y luis-enrique.jpg
+│                      (retrato, sin usar). Piezas voxel: mc-island*.svg,
+│                      mc-grass-block.svg, mc-bg-blocks*.svg,
+│                      mc-bg-cloud*.svg, mc-bg-islet*.svg.
 │                      Si falta una portada, el placeholder animado
 │                      "is-broken" la sustituye.
 ├─ css/
@@ -44,18 +50,21 @@ portfolio/
 ├─ js/
 │  ├─ core.js          Namespace + config + utils + ticker único
 │  ├─ theme.js         Tema claro/oscuro
-│  ├─ smooth.js        Smooth scroll (lerp + skew)
-│  ├─ nav.js           Menú, anclas, scroll-spy, header, año, imgs
-│  ├─ contact.js       Formulario mailto + feedback
+│  ├─ smooth.js        Smooth scroll legacy (inactivo: app.js lo deja en null)
+│  ├─ nav.js           Menú, anclas, scroll-spy, header, popover Sobre mí,
+│  │                   año del footer e imágenes rotas
 │  ├─ split.js         Text split + scrub de títulos
 │  ├─ reveal.js        Revelados con clip-path + stagger
 │  ├─ motion.js        Parallax multi-capa + scale del hero
 │  ├─ cursor.js        Cursor personalizado + magnético
 │  ├─ tilt.js          Tilt 3D en tarjetas
-│  ├─ progress.js      Barra de progreso de scroll
+│  ├─ voxel.js         Isla voxel (puntero/hop/partículas) + fondo
+│  │                   reactivo al scroll y nubes
+│  ├─ progress.js      Barra de progreso de scroll (estilo XP)
 │  ├─ timeline.js      Línea que se dibuja en Experiencia y Formación
 │  ├─ intro.js         Entrada del hero (divide título + is-loaded)
-│  ├─ i18n.js          Toggle de idioma ES/EN con diccionario
+│  ├─ i18n.js          Toggle de idioma ES/EN con diccionario y CV por idioma
+│  ├─ palette.js       Buscador Command Palette (Ctrl+K) + acceso móvil
 │  └─ app.js           Bootstrap: instancia todo (App.init)
 ├─ sitemap.xml         URLs públicas del sitio y los CV
 ├─ robots.txt
@@ -65,64 +74,72 @@ portfolio/
 --------------------------------------------------------------------
 2) HTML — SECCIONES (en orden)
 --------------------------------------------------------------------
-1. HEADER / NAV    -> logo, enlaces (Inicio, Proyectos, Sobre mí,
-                      Experiencia, Formación, Habilidades, Contacto),
-                      toggle de idioma ES/EN, CTA "Hablemos",
-                      toggle de tema y hamburguesa (móvil).
-2. HERO (#inicio)  -> disponibilidad, título (se divide palabra por
+0. FONDO VOXEL       -> .voxel-sky (2 nubes) + .voxel-field (7 piezas
+                      con data-depth) decorativos, aria-hidden.
+   HEADER / NAV      -> logo, enlaces (Proyectos, Experiencia, Formación,
+                      Habilidades, Contacto) y botón "Sobre mí" con
+                      popover (bio breve + "Ver mi CV" según idioma).
+                      Acciones: buscador (lupa), idioma ES/EN, tema y
+                      hamburguesa (móvil). En móvil el menú incluye
+                      "Buscar". Sin CTA en la nav.
+1. HERO (#inicio)    -> disponibilidad, título (se divide palabra por
                       palabra), subtítulo, CTA "Ver mis proyectos" y
-                      "Hablemos".
-3. PROYECTOS       -> 4 tarjetas principales con portada y caso de
+                      "Hablemos", isla voxel decorativa + sombra.
+2. PROYECTOS         -> 4 tarjetas principales con portada y caso de
                       estudio plegable (Problema y Mi aporte):
                       EntrevistaLab, Net Tools Web, Agente
                       Investigador TIC y Galactic Swarm + proyectos
                       compactos en "Otros proyectos" (Propina).
-4. SOBRE MÍ        -> presentación y botón "Ver mi CV" (HTML)
-                      (sin foto personal).
-4b. EXPERIENCIA    -> timeline "Experiencia y participación": servicio
-                      social en Sistemas, desarrollo frontend de
-                      Manualidades Lua y staff en Robotec 2026 y
-                      Hackatec (rejilla en desktop; la última ficha
-                      ocupa toda la fila).
-5. FORMACIÓN       -> estudios (ITP, CBTIS 8) y certificaciones
+3. EXPERIENCIA       -> timeline "Experiencia": servicio social en
+                      Sistemas, desarrollo frontend de Manualidades Lua
+                      y staff en Robotec 2026 y Hackatec (rejilla en
+                      desktop; la última ficha ocupa toda la fila).
+4. FORMACIÓN        -> estudios (ITP, CBTIS 8) y certificaciones
                       (OpenAI, AWS Academy, Finder) en lista compacta;
                       dos columnas en desktop.
-6. HABILIDADES     -> 6 grupos de tags: desarrollo web y software;
-                      backend, APIs y bases de datos; integración y
-                      automatización; infraestructura y redes;
-                      herramientas y despliegue; fundamentos académicos
-                      e idiomas. Lo académico y el uso personal se
-                      aclaran en el tag: "MySQL (formación)",
-                      "n8n (formación)", "Docker (uso personal)".
-7. CONTACTO        -> redes (GitHub, LinkedIn, WhatsApp) y formulario
-                      mailto plegable (prepara el correo).
-8. FOOTER          -> copyright dinámico + "Volver arriba".
+5. HABILIDADES       -> 5 grupos de tags: desarrollo web y software;
+                      backend, APIs y bases de datos; infraestructura
+                      y redes; herramientas y despliegue; fundamentos
+                      académicos e idiomas. Lo académico y el uso
+                      personal se aclaran en el tag: "MySQL (formación)",
+                      "PostgreSQL (formación)", "n8n (formación)",
+                      "Docker (uso personal)".
+6. CONTACTO          -> redes (Correo, WhatsApp, GitHub, LinkedIn).
+                      No hay formulario.
+7. FOOTER            -> copyright dinámico + "Volver arriba".
 
 Nuevas secciones se agregan dentro de <main>, con <section id="...">
 y un <li><a href="#..."> en la nav. El scroll-spy y los reveals se
 encargan solos siempre que el id exista y exista el enlace.
+El buscador se construye en js/palette.js: si añades una sección o
+proyecto, agrégalo también en buildItems() para que sea localizable.
+
+Página 404: 404.html es independiente (estilos propios y la isla
+voxel); no carga los módulos de index.html.
 
 --------------------------------------------------------------------
 3) CSS — CÓMO SE ORGANIZA STYLES.CSS
 --------------------------------------------------------------------
-Índice de bloques (comentarios /// en el propio archivo):
+Bloques del archivo (comentarios numerados en styles.css):
   1  Tokens + temas          (variables :root y [data-theme="dark"])
   2  Base / tipografía       (reset, body, scrollbar, selección)
   3  Utilidades              (.container, .btn, .section, ...)
-  4  Header / nav            (estado is-scrolled, sin blur)
+  4  Header / nav            (estado is-scrolled, popover Sobre mí,
+                              menú móvil desplegable; sin blur)
   5  Hero                    (+ animación hero-in gateada por body.is-loaded)
-  6  Sobre mí                (perfil y botón "Ver mi CV")
-  7  Experiencia / Formación (1 columna en móvil / rejilla en desktop)
+  7  Experiencia / Formación (timeline, rejilla en desktop)
   8  Proyectos               (4 tarjetas con portada + filas compactas, tilt)
-  9  Habilidades             (6 grupos de tags)
-  10 Contacto                (redes + form plegable)
+  9  Habilidades             (5 grupos de tags)
+  10 Contacto                (redes)
   11 Footer
-  12 Scroll progress
+  12 Scroll progress         (barra superior estilo XP)
   13 Text split + scrub
-  14 Relevamiento (clip-path reveals)
+  14 Revelados (clip-path reveals)
   15 Cursor personalizado + magnético
-  16 Smooth scroll (class js-smooth)
-  17 Accesibilidad / reduced motion / responsive
+  16 Smooth scroll (class js-smooth; inactivo por defecto)
+  17 Accesibilidad / reduced motion / responsive (breakpoints 767/899/900)
+  18 Voxel Hero              (isla, favicon visual, fondo reactivo al scroll)
+  19 Command Palette         (Ctrl+K, sin blur)
 
 Tokens de color (edítalos aquí para cambiar toda la identidad):
   --c-bg, --c-bg-alt, --c-surface, --c-text, --c-text-2,
@@ -130,8 +147,13 @@ Tokens de color (edítalos aquí para cambiar toda la identidad):
   Hay versiones para claro (por defecto) y oscuro (html[data-theme="dark"]).
 
 Fuentes: Inter Tight (display) + JetBrains Mono (etiquetas) vía Google Fonts.
-Fondo ambiental: resplandores radiales animados (body::before) +
-rejilla de puntos (body::after). No es glassmorphism.
+Fondo: resplandores radiales (body::before) + rejilla (body::after) y
+piezas voxel (SVG) con paralaje por scroll. Nada de glassmorphism.
+
+Breakpoints clave:
+  - ≤767px: móvil (isla del hero pasa al flujo normal; ajustes táctiles).
+  - ≤899px: menú hamburguesa, fondo voxel reducido y sin parallax de puntero.
+  - ≥900px: nav de escritorio con popover "Sobre mí" (hover + clic).
 
 --------------------------------------------------------------------
 4) JS — ARQUITECTURA (la parte IMPORTANTE)
@@ -144,7 +166,7 @@ core.js:
     config.desktop  = matchMedia("(min-width: 768px)"),
     config.fine     = matchMedia("(hover: hover) and (pointer: fine)").
   - Portfolio.ticker: ÚNICO requestAnimationFrame. Los sistemas que
-    necesitan movement añaden su fn con ticker.add(fn). Se pausa
+    necesitan movimiento añaden su fn con ticker.add(fn). Se pausa
     cuando la pestaña queda en background (visibilitychange).
   - Portfolio.willChangeObserver: pone will-change: transform solo
     cuando un elemento está cerca del viewport.
@@ -158,25 +180,42 @@ Patrón de cada módulo:
 
 Bootstrap (app.js -> Portfolio.App.init) crea las instancias en un
 orden pensado para sus dependencias:
-  Theme -> SmoothScroll (solo desktop) -> Nav -> Contact -> TextSplit
-  -> Reveal -> Motion -> Cursor -> Tilt -> Progress
-  -> Timeline -> Intro -> Language.
+  Theme -> smooth (null) -> Nav -> TextSplit -> Language -> Reveal
+  -> Motion -> Cursor -> Tilt -> Voxel -> ScrollProgress
+  -> Timeline -> Intro -> Palette.
+Nav y Palette quedan expuestos como Portfolio.nav / Portfolio.palette.
 
 Dependencias que se pasan por constructor (inj. de dependencias):
   - smooth  -> Nav (anclas) y Motion (skew del hero). Es null en
-               móvil; los consumidores ya lo manejan (this.smooth ?).
-  - textSplit -> Reveal (divide títulos de sección) e Intro (hero).
+               app.js (se usa scroll nativo); los consumidores ya lo
+               manejan (this.smooth ?).
+  - textSplit -> Nav/Language (títulos), Reveal (títulos de sección)
+               e Intro (hero).
 
-Cómo fluye CADA ORQUESTACIÓN (no hay que tocar nada para que sigan):
-  - Smooth: rueda -> state.target; frame() hace lerp y window.scrollTo();
-    expone .skew (usado por el scale del hero).
+Cómo funciona cada pieza:
+  - Nav: anclas nativas + scrollToHash; scroll-spy con IntersectionObserver;
+    header compacto al scrollear; popover "Sobre mí" con apertura por
+    hover/clic en desktop y desplegable en el menú móvil (cierre con
+    Escape, clic fuera, salida del puntero o scroll; foco devuelto al
+    botón). El overlay móvil tiene scroll propio si no cabe.
+  - Language: captura nodos de texto y atributos (aria-label, title,
+    placeholder) y aplica el diccionario ES/EN; guarda preferencia en
+    localStorage; el enlace "Ver mi CV" cambia a la versión EN cuando
+    el idioma es inglés.
   - Reveal: IntersectionObserver añade [data-reveal] -> .is-in; al
-    terminar la transición se quita [data-reveal] para no chocar con
-    los hovers. Doble red de seguridad: barrido por scroll + todo
-    visible a los 3 segundos.
+    terminar la transición se quita [data-reveal]. Doble red de
+    seguridad: barrido por scroll + todo visible a los 3 segundos.
   - TextSplit: divide palabras (<span.split-word><inner>); los títulos
     con data-scrub se "encienden" palabra por palabra según scroll
     (solo si el navegador soporta background-clip: text).
+  - Voxel: micro-paralaje de la isla con el puntero (desktop, sin
+    reduced-motion), "hop" al hover/focus de los CTAs, partículas
+    sobrias al clic y setupBackgroundScroll con data-depth: traslada
+    las 7 piezas, añade sway por velocidad y mueve las 2 nubes fijas
+    según el progreso de scroll. Todo con translate/opacity.
+  - Palette: dialog nativo con búsqueda filtrada de secciones,
+    proyectos y acciones (tema, idioma, CV, correo, GitHub, LinkedIn);
+    atajo Ctrl+K / Cmd+K, navegación con flechas/Enter, cierre con Esc.
   - Intro: añade body.is-loaded (el CSS dispara la animación del hero)
     y divide el título palabra por palabra.
   - Cursor: dot + ring sobre el navegador; targets magnéticos.
@@ -186,12 +225,15 @@ Cómo fluye CADA ORQUESTACIÓN (no hay que tocar nada para que sigan):
 5) ACCESIBILIDAD Y REDUCED MOTION
 --------------------------------------------------------------------
 Cada gate respeta prefers-reduced-motion:
-  - Reduced motion => : No smooth, no reveals (todo visible), no
-    parallax, no cursor, no scrub y transiciones CSS a 0.01ms.
-  - Móvil => no smooth, no parallax, no cursor, no tilt.
+  - Reduced motion => no smooth, no reveals (todo visible), no
+    parallax (puntero y fondo voxel), no cursor, no scrub y
+    transiciones CSS a 0.01ms.
+  - Móvil => no cursor, no tilt, sin parallax de puntero; fondo voxel
+    reducido.
   - El HTML mantiene aria-labels (títulos divididos conservan el texto
-    original en aria-label), aria-pressed en el toggle, roles en los
-    estados del formulario.
+    original en aria-label), aria-expanded en el popover "Sobre mí"
+    y en la hamburguesa, aria-pressed en el toggle de tema, roles y
+    foco gestionado en el popover y en el dialog del buscador.
 
 --------------------------------------------------------------------
 6) CÓMO CAMBIAR COSAS COMUNES (recetas rápidas)
@@ -206,28 +248,32 @@ Cambiar velocidades/easing global:
 Añadir un PROYECTO con portada:
   1) index.html -> sección Proyectos -> .projects__grid -> copiar un
      <article class="project-card">
-  2) Cambiar img (JPG 1440x900 o 1280x800 en assets/), título y descripción.
+  2) Cambiar img (WEBP/JPG 1440x900 o 1280x800 en assets/), título y
+     descripción.
   3) Poner "Demo"/"Código" reales. Si no hay demo pública, dejar solo
      "Código" + <p class="project-card__note">Demo no publicada</p>.
   4) Solo debe haber un .project-card--featured: en desktop ocupa el
      ancho completo y se muestra en horizontal (portada + ficha).
+  5) Añadirlo también en js/palette.js -> buildItems() (projects).
 
 Añadir un PROYECTO compacto (sin portada):
   1) index.html -> .projects__more-list -> copiar un
      <li class="mini-project">
   2) Título, descripción de una línea y enlaces Demo/Código con
      aria-label (hay varios "Demo" en la página).
+  3) Añadirlo en js/palette.js -> buildItems() (projects).
 
 Añadir una HABILIDAD:
   - index.html -> .skills__groups -> .skills__tags -> copiar un <span class="skill-tag">
 
 Añadir un hito en la TIMELINE:
-  - index.html -> #formacion -> copiar un <li class="timeline__item">.
+  - index.html -> #experiencia o #formacion -> copiar un <li class="timeline__item">.
 
 Añadir una SECCIÓN completa:
   1) index.html: <section id="nueva">
   2) Nav: <li><a href="#nueva">
   3) Estilos en styles.css (usa el patrón de otra sección).
+  4) Buscador: añadirla en js/palette.js -> buildItems() (sections).
   El scroll-spy y los reveals lo detectan automáticamente.
 
 Añadir un MÓDULO JS (nuevo efecto):
@@ -239,6 +285,11 @@ Añadir un MÓDULO JS (nuevo efecto):
 Quitar un efecto (sin romper nada):
   - Comentar su init() en app.js (Fx: cursor.init()) y quitar su
     <script> opcional. Sin CSS dañino ya que casi todo es progresivo.
+
+Idioma (ES/EN):
+  - Cualquier texto visible nuevo debe tener su par en el diccionario
+    de js/i18n.js (clave = texto exacto en español).
+  - El buscador (palette.js) tiene sus propios strings en strings(lang).
 
 --------------------------------------------------------------------
 7) GOTCHAS Y REGLAS QUE EVITAN BUGS
@@ -252,11 +303,18 @@ Quitar un efecto (sin romper nada):
 - No animar propiedades de layout (width/height/top): solo transform/
   opacity/clip-path/filter. Layout thrashing se evita leyendo rects
   antes de escribir.
+- El paralaje del fondo voxel escribe la variable CSS de translate en
+  las piezas: no añadir animaciones CSS que usen transform sobre esas
+  mismas piezas o pelearán entre sí.
 - Imágenes faltantes: clase .is-broken muestra un placeholder con
   aurora y número (01/02/03) en lugar de icono roto. Sube tus
   imágenes reales en assets/ para que se vea mejor.
 - No dupliques body.js-anim / body.is-loaded: son "switch" globales
   que usa el CSS para progressive enhancement.
+- Menú móvil (≤899px): es un overlay fijo; si añades enlaces, el
+  overlay ya tiene max-height y scroll propio.
+- Popover "Sobre mí": no depende solo del hover (falla en táctil);
+  conserva el toggle por clic/teclado y aria-expanded.
 
 --------------------------------------------------------------------
 8) DEPLOY / HOSTING
@@ -268,19 +326,22 @@ Al ser 100% estático y con rutas relativas, sirve en:
 Consejos:
   - Si la página vive en subcarpeta (ej. /repo/), las rutas relativas
     (css/, js/, assets/) ya funcionan; NO uses "/css/..." absolutas.
-  - Sube las imágenes reales para quitar los placeholders.
-  - El formulario de contacto usa mailto: (abre el cliente de correo).
-    Para un formulario 100% server-less puedes usar Formspree y
-    cambiar action="https://formspree.io/f/TU_ID" (debe ir HTTPS).
+  - Publicación: push a main dispara GitHub Pages (la rama sirve la raíz).
+  - El contacto es directo por correo (mailto:) y WhatsApp; no hay
+    formulario ni backend.
+  - El CV se enlaza por idioma desde el popover y el buscador; si
+    renombras archivos en cv/, actualiza js/i18n.js y js/palette.js.
 
 --------------------------------------------------------------------
 9) HOJA DE RUTA SUGERIDA PARA ESCALAR
 --------------------------------------------------------------------
   - [Hecho] Proyectos reales con enlaces a demos y código.
   - [Hecho] Tarjetas destacadas + casos de estudio + SEO/OG.
+  - [Hecho] Toggle de idioma ES/EN en el portafolio.
+  - [Hecho] Dirección visual Voxel Hero + fondo reactivo al scroll.
+  - [Hecho] Buscador Command Palette (Ctrl+K) y popover "Sobre mí".
   - Pendiente: testimonios/referencias de clientes o profesores.
   - Pendiente: preview en video/GIF de cada demo al hover.
-  - [Hecho] Toggle de idioma ES/EN en el portafolio.
   - Migrar a ES Modules cuando decidas añadir un bundler.
   - Si quieres analytics: añadir un snippet (usuario propio) en la
     sección <head>.
