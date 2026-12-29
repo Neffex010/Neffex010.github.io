@@ -57,10 +57,7 @@ portfolio/
 │  ├─ intro.js         Entrada del hero (divide título + is-loaded)
 │  ├─ i18n.js          Toggle de idioma ES/EN con diccionario
 │  └─ app.js           Bootstrap: instancia todo (App.init)
-├─ qr-generator/       Build publicado del Generador QR (Pages: /qr-generator/)
-├─ projects/           Código fuente de proyectos independientes
-│  └─ qr-generator/    Fuente Vite del Generador QR (su build va a qr-generator/)
-├─ sitemap.xml         URLs públicas del sitio, los CV y la demo QR
+├─ sitemap.xml         URLs públicas del sitio y los CV
 ├─ robots.txt
 ├─ README.md
 └─ DOCUMENTACION.txt   Esta guía
@@ -79,8 +76,7 @@ portfolio/
                       estudio plegable (Problema y Mi aporte):
                       EntrevistaLab, Net Tools Web, Agente
                       Investigador TIC y Galactic Swarm + proyectos
-                      compactos en "Otros proyectos" (Generador QR,
-                      Propina).
+                      compactos en "Otros proyectos" (Propina).
 4. SOBRE MÍ        -> presentación y botón "Ver mi CV" (HTML)
                       (sin foto personal).
 4b. EXPERIENCIA    -> timeline "Experiencia y participación": servicio
