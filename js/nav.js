@@ -16,10 +16,114 @@ Portfolio.Nav = class {
     this.yearEl = $("#year");
     this.navLinks = $$(".nav__link");
     this.spySections = $$("main section[id]");
+    this.about = $(".nav__about");
+    this.aboutToggle = $("#about-toggle");
+    this.aboutPanel = $("#about-panel");
+    this.desktopNav = window.matchMedia("(min-width: 900px)");
+    this.hoverFine = window.matchMedia("(hover: hover) and (pointer: fine)");
+    this._aboutTimer = 0;
+    this._aboutByHover = false;
     this._updateHeader = this.utils.rafThrottle(() => this.updateHeader());
   }
 
+  openAbout(byHover = false) {
+    if (!this.about || !this.aboutToggle) return;
+    window.clearTimeout(this._aboutTimer);
+    this._aboutByHover = byHover;
+    this.about.classList.add("is-open");
+    this.aboutToggle.setAttribute("aria-expanded", "true");
+  }
+
+  closeAbout(returnFocus = false) {
+    if (!this.about || !this.aboutToggle) return;
+    window.clearTimeout(this._aboutTimer);
+    const wasOpen = this.about.classList.contains("is-open");
+    this._aboutByHover = false;
+    this.about.classList.remove("is-open");
+    this.aboutToggle.setAttribute("aria-expanded", "false");
+    if (returnFocus && wasOpen) this.aboutToggle.focus();
+  }
+
+  toggleAbout() {
+    if (!this.about) return;
+    if (this.about.classList.contains("is-open")) this.closeAbout();
+    else this.openAbout();
+  }
+
+  setupAbout() {
+    if (!this.about || !this.aboutToggle) return;
+    const { about, aboutToggle, aboutPanel } = this;
+    const canHover = () => this.desktopNav.matches && this.hoverFine.matches;
+
+    aboutToggle.addEventListener("click", () => {
+      // Si el panel ya se abrió por hover, el primer clic no lo cierra.
+      if (this._aboutByHover && canHover()) {
+        this._aboutByHover = false;
+        return;
+      }
+      this.toggleAbout();
+    });
+
+    about.addEventListener("pointerenter", (event) => {
+      if (event.pointerType !== "mouse" || !canHover()) return;
+      if (!about.classList.contains("is-open")) this.openAbout(true);
+    });
+
+    about.addEventListener("pointerleave", (event) => {
+      if (event.pointerType !== "mouse" || !canHover()) return;
+      window.clearTimeout(this._aboutTimer);
+      this._aboutTimer = window.setTimeout(() => this.closeAbout(), 180);
+    });
+
+    document.addEventListener("pointerdown", (event) => {
+      if (about.classList.contains("is-open") && !about.contains(event.target)) {
+        this.closeAbout();
+      }
+    });
+
+    document.addEventListener("click", (event) => {
+      if (about.classList.contains("is-open") && !about.contains(event.target)) {
+        this.closeAbout();
+      }
+    });
+
+    document.addEventListener("focusin", (event) => {
+      if (about.classList.contains("is-open") && !about.contains(event.target)) {
+        this.closeAbout();
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && about.classList.contains("is-open")) {
+        this.closeAbout(true);
+      }
+    });
+
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (about.classList.contains("is-open")) this.closeAbout();
+      },
+      { passive: true }
+    );
+
+    if (aboutPanel) {
+      aboutPanel.addEventListener("click", (event) => {
+        if (!event.target.closest("a")) return;
+        this.closeAbout();
+        if (this.navMenu && this.navMenu.classList.contains("is-open")) {
+          this.closeMenu();
+        }
+      });
+    }
+
+    if (this.desktopNav.addEventListener) {
+      this.desktopNav.addEventListener("change", () => this.closeAbout());
+    }
+  }
+
   closeMenu() {
+    this.closeAbout();
     if (this.navMenu) this.navMenu.classList.remove("is-open");
     if (this.navToggle) {
       this.navToggle.setAttribute("aria-expanded", "false");
@@ -161,6 +265,7 @@ Portfolio.Nav = class {
     this.setupAnchors();
     this.setupHistory();
     this.setupMenu();
+    this.setupAbout();
     this.setupScrollSpy();
     this.setupBrokenImages();
     window.addEventListener("scroll", this._updateHeader, { passive: true });
