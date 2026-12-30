@@ -882,13 +882,17 @@ body.is-loaded .hero__content {
 }
 
 .cert-card__issuer {
-  margin-left: 0.3rem;
   font-family: var(--font-mono);
   font-size: 0.6rem;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--c-accent-cyber);
+}
+
+.cert-card__issuer::after {
+  content: "·";
+  margin-left: 0.45rem;
 }
 
 .cert-card__meta {
@@ -1932,7 +1936,7 @@ body.has-cursor .footer__top.is-unmagnetizing {
    DISPONIBILIDAD Y ROLES VISIBLES
    ------------------------------------------------------------ */
 .hero__availability {
-  max-width: 62ch;
+  max-width: 84ch;
   margin-top: 0.4rem;
   font-family: var(--font-mono);
   font-size: 0.69rem;

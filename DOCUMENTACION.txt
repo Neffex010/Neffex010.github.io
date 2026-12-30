@@ -96,7 +96,7 @@ portfolio/
 4. FORMACIÓN        -> estudios (ITP, CBTIS 8) y certificaciones
                       (OpenAI, AWS Academy, Finder) en lista compacta;
                       dos columnas en desktop.
-5. HABILIDADES       -> 6 grupos de tags (rejilla 3/3 en desktop):
+5. HABILIDADES       -> 6 grupos de tags (rejilla de 2 columnas en desktop):
                       desarrollo web y software; backend, APIs y bases
                       de datos; infraestructura y redes; herramientas y
                       despliegue; fundamentos académicos; e idiomas

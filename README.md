@@ -37,7 +37,7 @@ npx serve .
 ## Contenido y CV
 
 - El portafolio incluye las secciones: Inicio (hero), Proyectos, Experiencia,
-  Formación y certificaciones, Habilidades y herramientas, y Contacto.
+  Formación y certificaciones, Habilidades, y Contacto.
 - «Sobre mí» vive en la navegación como popover con una bio breve y el botón
   «Ver mi CV»; abre la versión ES o EN según el idioma activo.
 - Los CV están en `cv/`: `Luis-Enrique-Cabrera-Garcia-CV.html` (ES),

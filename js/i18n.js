@@ -23,7 +23,7 @@ Portfolio.Language = class {
       "Ver insignia AWS": "View AWS badge", "Ver constancia": "View certificate", "Ver constancia (Finder)": "View certificate (Finder)",
       "Dic. de 2026 · Vence jun. de 2027": "Dec 2026 · Expires Jun 2027", "Ver credencial": "View credential", "Ver credencial (OpenAI AI Foundations)": "View credential (OpenAI AI Foundations)",
       "Fundamentos de programación, datos y desarrollo de aplicaciones.": "Foundations in programming, data, and application development.",
-      "Desarrollo web y software": "Web & Software Development", "Infraestructura y redes": "Infrastructure & Networking", "IP · Subneteo · Router · Switch": "IP · Subnetting · Router · Switch", "Soporte y mantenimiento de PC": "Computer support & maintenance", 
+      "Desarrollo web y software": "Web & Software Development", "Infraestructura y redes": "Infrastructure & Networking", "IP · Subneteo · Router · Switch": "IP · Subnetting · Router · Switch", 
       "Backend, APIs y bases de datos": "Backend, APIs & Databases", "Fundamentos académicos": "Academic foundations", 
       
       "Estudios": "Education", "Certificaciones": "Certifications",
@@ -35,7 +35,7 @@ Portfolio.Language = class {
       "Saltar al contenido": "Skip to content",
       "Experiencia": "Experience",
       
-      "Disponible para residencia profesional o becario TI · enero – junio 2027 (500 hrs, L–V) · Pachuca o remoto.": "Available for a professional residency or IT internship · January – June 2027 (500 hrs, Mon–Fri) · Pachuca or remote.",
+      "Residencia o becario TI · ene – jun 2027 (500 hrs, L–V) · Pachuca o remoto.": "Residency or IT internship · Jan – Jun 2027 (500 hrs, Mon–Fri) · Pachuca or remote.",
       
       "EntrevistaLab — Simulador de entrevistas técnicas": "EntrevistaLab — Technical Interview Simulator",
       "Genera preguntas por puesto, evalúa cada respuesta y exporta un informe PDF.": "Generates role-specific questions, evaluates each answer, and exports a PDF report.",
@@ -52,7 +52,7 @@ Portfolio.Language = class {
       "¿Tienes una vacante o un proyecto en mente? Escríbeme por correo o WhatsApp.": "Have a vacancy or a project in mind? Email me or message me on WhatsApp.",
       "Interfaz de EntrevistaLab, simulador de entrevistas técnicas": "EntrevistaLab interface, technical interview simulator",
       "Ver insignia AWS (AWS Academy Cloud Foundations)": "View AWS badge (AWS Academy Cloud Foundations)",
-      "Habilidades y herramientas": "Skills & Tools", "Herramientas y despliegue": "Tools & Deployment", "Docker (uso personal)": "Docker (personal use)", "Español nativo": "Native Spanish", "Inglés B2": "English B2",
+      "Herramientas y despliegue": "Tools & Deployment", "Docker (uso personal)": "Docker (personal use)", "Español nativo": "Native Spanish", "Inglés B2": "English B2",
       "MySQL (formación)": "MySQL (coursework)", "PostgreSQL (formación)": "PostgreSQL (coursework)", "n8n (formación)": "n8n (coursework)", "Programar un juego completo en el navegador sin motores ni librerías externas que resuelvan el bucle, las colisiones o la dificultad.": "Building a complete browser game without external engines or libraries handling the loop, collisions, or difficulty.", "Programé el motor del juego, la detección de colisiones AABB propia y una dificultad que se adapta durante la partida.": "I programmed the game engine, custom AABB collision detection, and difficulty that adapts during play.", 
 "Estudiante de Ingeniería en TIC. Construyo aplicaciones web, redes e IA aplicada.": "ICT Engineering student. I build web applications, networking, and applied AI.", "Estudio Ingeniería en TIC en el Instituto Tecnológico de Pachuca (egreso 2027). Trabajo frontend, backend y redes; integro IA cuando aporta valor.": "I study ICT Engineering at Instituto Tecnológico de Pachuca (class of 2027). I work across frontend, backend, and networking; I integrate AI where it adds value.", "IA aplicada · Web": "Applied AI · Web", "Redes · PWA": "Networking · PWA", "Investigación · IA": "Research · AI", "Juego · Canvas": "Game · Canvas", "Título técnico": "Technical degree", "Otro proyecto": "Another project", "Idiomas": "Languages", "Ver el código de EntrevistaLab en GitHub": "View the EntrevistaLab source code on GitHub", 
     }));
