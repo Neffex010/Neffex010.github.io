@@ -274,7 +274,7 @@ html[data-theme="dark"] body::after {
 .btn:focus-visible .btn__arrow { transform: translateX(5px); }
 
 .section {
-  padding: clamp(1.35rem, 2vw, 1.8rem) 0;
+  padding: clamp(0.9rem, 1.3vw, 1.2rem) 0;
 }
 
 .section__title {
@@ -631,7 +631,7 @@ html[data-theme="dark"] .icon--moon { display: block; }
   display: grid;
   align-items: center;
   padding-top: var(--header-h);
-  padding-bottom: clamp(2rem, 5vw, 3.5rem);
+  padding-bottom: clamp(1.4rem, 3.2vw, 2.4rem);
   overflow: hidden;
 }
 
@@ -705,7 +705,7 @@ html[data-theme="dark"] .icon--moon { display: block; }
   .hero {
     min-height: auto;
     padding-top: calc(var(--header-h) + 1.4rem);
-    padding-bottom: 2rem;
+    padding-bottom: 1.35rem;
   }
 
   .hero__content { padding-top: 0.25rem; }
@@ -1525,7 +1525,7 @@ img.is-broken { opacity: 0; }
 
 /* En pantallas amplias, contacto mantiene un respiro compacto. */
 @media (min-width: 900px) {
-  .contacto.section { padding-block: 1.8rem; }
+  .contacto.section { padding-block: 1.2rem; }
 
   .contact__intro { margin-bottom: 0.75rem; }
 }
