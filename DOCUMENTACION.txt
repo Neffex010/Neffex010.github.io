@@ -84,11 +84,11 @@ portfolio/
 1. HERO (#inicio)    -> título (se divide palabra por
                       palabra), subtítulo, CTA "Ver mis proyectos" y
                       "Hablemos", isla voxel decorativa + sombra.
-2. PROYECTOS         -> 4 tarjetas principales con portada y caso de
-                      estudio plegable (Problema y Mi aporte):
-                      EntrevistaLab, Net Tools Web, Agente
-                      Investigador TIC y Galactic Swarm + proyectos
-                      compactos en "Otro proyecto" (Propina).
+2. PROYECTOS         -> 4 tarjetas principales con portada,
+                      descripción, tags y Demo/Código: EntrevistaLab,
+                      Net Tools Web, Agente Investigador TIC y Galactic
+                      Swarm + proyectos compactos en "Otro proyecto"
+                      (Propina).
 3. EXPERIENCIA       -> timeline "Experiencia": servicio social en
                       Sistemas, desarrollo frontend de Manualidades Lua
                       y staff en Robotec 2026 y Hackatec (rejilla en
