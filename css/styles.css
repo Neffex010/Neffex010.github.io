@@ -4,8 +4,8 @@
    Lenguaje de movimiento:
    - Easing único: cubic-bezier(0.16, 1, 0.3, 1)
    - Solo se anima transform / opacity / clip-path / filter
-   - Efectos: smooth scroll (lerp), text split + scrub, clip
-     reveals, parallax multi-capa, cursor magnético ("VER")
+   - Efectos: text split + scrub, clip reveals, parallax multi-capa,
+     fondo voxel reactivo al scroll, cursor magnético ("VER")
 
    Reglas duras: cero glassmorphism (sin backdrop-filter),
    cero librerías. Los únicos "gradientes" permitidos son las
@@ -27,10 +27,9 @@
      13. Text split + scrub
      14. Revelados (clip-path reveals)
      15. Cursor personalizado + magnético
-     16. Smooth scroll (class js-smooth, inactivo)
-     17. Accesibilidad / reduced motion / responsive gating
-     18. Voxel Hero (isla, fondo reactivo al scroll)
-     19. Command Palette (Ctrl+K)
+     16. Accesibilidad / reduced motion / responsive gating
+     17. Voxel Hero (isla, fondo reactivo al scroll)
+     18. Command Palette (Ctrl+K)
    ============================================================ */
 
 /* ------------------------------------------------------------
@@ -256,17 +255,6 @@ html[data-theme="dark"] body::after {
 }
 
 .btn--small { padding: 0.42rem 0.9rem; font-size: 0.82rem; }
-
-.btn.is-disabled {
-  pointer-events: none;
-  opacity: 0.5;
-}
-
-.btn.is-disabled:hover,
-.btn.is-disabled:active { transform: none; }
-
-.btn.is-disabled .btn__arrow,
-.btn.is-disabled:hover .btn__arrow { transform: none; }
 
 .btn__arrow {
   display: inline-flex;
@@ -1031,15 +1019,6 @@ body.is-loaded .hero__content {
   color: var(--c-accent-cyber);
 }
 
-.project-card__note {
-  margin-top: 0.85rem;
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--c-text-2);
-}
-
 .project-card {
   position: relative;
   display: flex;
@@ -1324,7 +1303,6 @@ details[open] > summary .chevron { transform: rotate(180deg); }
   .project-card__desc { font-size: 0.82rem; line-height: 1.38; }
   .project-card__tech { gap: 0.25rem; margin-top: 0.08rem; }
   .project-card__links { gap: 0.45rem; margin-top: 0.3rem; }
-  .project-card__note { margin-top: 0.35rem; }
 }
 
 /* Proyectos secundarios: tarjetas compactas en una cuadrícula propia. */
@@ -1417,18 +1395,6 @@ details[open] > summary .chevron { transform: rotate(180deg); }
 .has-hover .mini-project__link:hover {
   color: var(--c-accent);
   border-bottom-color: var(--c-accent);
-}
-
-.mini-project--placeholder {
-  opacity: 0.72;
-  border-style: dashed;
-  border-color: var(--c-line);
-  padding-inline: 0.25rem;
-}
-
-.mini-project--placeholder .mini-project__link[aria-disabled="true"] {
-  pointer-events: none;
-  border-bottom-color: transparent;
 }
 
 @media (max-width: 640px) {
@@ -1865,18 +1831,7 @@ body.has-cursor .footer__top.is-unmagnetizing {
 }
 
 /* ============================================================
-   16. SMOOTH SCROLL (class js-smooth, puesta por JS)
-   ------------------------------------------------------------
-   JS tweenea window.scrollTo en rAF; la clase fuerza
-   scroll-behavior:auto para que no peleen ambos sistemas.
-   ============================================================ */
-html.js-smooth {
-  scroll-behavior: auto !important;
-  overscroll-behavior: none;
-}
-
-/* ============================================================
-   17. ACCESIBILIDAD / REDUCED MOTION / RESPONSIVE
+   16. ACCESIBILIDAD / REDUCED MOTION / RESPONSIVE
    ============================================================ */
 .skip-link {
   position: fixed;
@@ -1988,7 +1943,7 @@ html.js-smooth {
 }
 
 /* ============================================================
-   18. VOXEL HERO - guiños Minecraft sobre el diseño brutalista
+   17. VOXEL HERO - guiños Minecraft sobre el diseño brutalista
    ------------------------------------------------------------ */
 .hero__voxel {
   position: absolute;
@@ -2133,7 +2088,7 @@ html[data-theme="dark"] .voxel-sky__cloud { opacity: 0.32; }
 }
 
 /* ============================================================
-   19. COMMAND PALETTE (Ctrl+K) - brutalista, sin blur
+   18. COMMAND PALETTE (Ctrl+K) - brutalista, sin blur
    ------------------------------------------------------------ */
 .palette-trigger{
   display:inline-flex; align-items:center; justify-content:center;

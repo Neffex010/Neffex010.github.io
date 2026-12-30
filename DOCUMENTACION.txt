@@ -50,7 +50,6 @@ portfolio/
 ├─ js/
 │  ├─ core.js          Namespace + config + utils + ticker único
 │  ├─ theme.js         Tema claro/oscuro
-│  ├─ smooth.js        Smooth scroll legacy (inactivo: app.js lo deja en null)
 │  ├─ nav.js           Menú, anclas, scroll-spy, header, popover Sobre mí,
 │  │                   año del footer e imágenes rotas
 │  ├─ split.js         Text split + scrub de títulos
@@ -139,10 +138,9 @@ Bloques del archivo (comentarios numerados en styles.css):
   13 Text split + scrub
   14 Revelados (clip-path reveals)
   15 Cursor personalizado + magnético
-  16 Smooth scroll (class js-smooth; inactivo por defecto)
-  17 Accesibilidad / reduced motion / responsive (breakpoints 767/899/900)
-  18 Voxel Hero              (isla, favicon visual, fondo reactivo al scroll)
-  19 Command Palette         (Ctrl+K, sin blur)
+  16 Accesibilidad / reduced motion / responsive (breakpoints 767/899/900)
+  17 Voxel Hero              (isla, favicon visual, fondo reactivo al scroll)
+  18 Command Palette         (Ctrl+K, sin blur)
 
 Tokens de color (edítalos aquí para cambiar toda la identidad):
   --c-bg, --c-bg-alt, --c-surface, --c-text, --c-text-2,
@@ -183,16 +181,13 @@ Patrón de cada módulo:
 
 Bootstrap (app.js -> Portfolio.App.init) crea las instancias en un
 orden pensado para sus dependencias:
-  Theme -> smooth (null) -> Nav -> TextSplit -> Language -> Reveal
-  -> Motion -> Cursor -> Tilt -> Voxel -> ScrollProgress
-  -> Timeline -> Intro -> Palette.
+  Theme -> Nav -> TextSplit -> Language -> Reveal -> Motion
+  -> Cursor -> Tilt -> Voxel -> ScrollProgress -> Timeline
+  -> Intro -> Palette.
 Nav y Palette quedan expuestos como Portfolio.nav / Portfolio.palette.
 
 Dependencias que se pasan por constructor (inj. de dependencias):
-  - smooth  -> Nav (anclas) y Motion (skew del hero). Es null en
-               app.js (se usa scroll nativo); los consumidores ya lo
-               manejan (this.smooth ?).
-  - textSplit -> Nav/Language (títulos), Reveal (títulos de sección)
+  - textSplit -> Language (títulos), Reveal (títulos de sección)
                e Intro (hero).
 
 Cómo funciona cada pieza:
@@ -217,9 +212,9 @@ Cómo funciona cada pieza:
     las 7 piezas, añade sway por velocidad y mueve las 2 nubes fijas
     según el progreso de scroll. Todo con translate/opacity.
   - Palette: dialog nativo con búsqueda filtrada de secciones,
-    proyectos y acciones (tema, idioma, CV, correo, WhatsApp, GitHub,
-    LinkedIn); atajo Ctrl+K / Cmd+K, "/" o lupa del header, navegación
-    con flechas/Enter, cierre con Esc.
+    proyectos (incluido Propina) y acciones (tema, idioma, CV, correo,
+    WhatsApp, GitHub, LinkedIn); atajo Ctrl+K / Cmd+K, "/" o lupa del
+    header, navegación con flechas/Enter, cierre con Esc.
   - Intro: añade body.is-loaded (el CSS dispara la animación del hero)
     y divide el título palabra por palabra.
   - Cursor: dot + ring sobre el navegador; targets magnéticos.
@@ -229,9 +224,9 @@ Cómo funciona cada pieza:
 5) ACCESIBILIDAD Y REDUCED MOTION
 --------------------------------------------------------------------
 Cada gate respeta prefers-reduced-motion:
-  - Reduced motion => no smooth, no reveals (todo visible), no
-    parallax (puntero y fondo voxel), no cursor, no scrub y
-    transiciones CSS a 0.01ms.
+  - Reduced motion => no reveals (todo visible), no parallax
+    (puntero y fondo voxel), no cursor, no scrub y transiciones CSS
+    a 0.01ms.
   - Móvil => no cursor, no tilt, sin parallax de puntero; fondo voxel
     reducido.
   - El HTML mantiene aria-labels (títulos divididos conservan el texto
@@ -255,9 +250,9 @@ Añadir un PROYECTO con portada:
   2) Cambiar img (WEBP/JPG 1440x900 o 1280x800 en assets/), título y
      descripción.
   3) Poner "Demo"/"Código" reales. Si no hay demo pública, dejar solo
-     "Código" + <p class="project-card__note">Demo no publicada</p>.
-  4) Solo debe haber un .project-card--featured: en desktop ocupa el
-     ancho completo y se muestra en horizontal (portada + ficha).
+     "Código".
+  4) La rejilla .projects__grid es de 2 columnas desde 620px; con 4
+     tarjetas queda equilibrada. Añade de 2 en 2 o ajusta styles.css.
   5) Añadirlo también en js/palette.js -> buildItems() (projects).
 
 Añadir un PROYECTO compacto (sin portada):

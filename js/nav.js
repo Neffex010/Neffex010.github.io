@@ -1,13 +1,12 @@
 /* ============================================================
-   NAV — menú, anclas suaves, scroll-spy, header compacto,
+   NAV - menú, anclas, scroll-spy, header compacto,
    año del footer e imágenes rotas
    ============================================================ */
 "use strict";
 
 Portfolio.Nav = class {
-  constructor({ smooth = null } = {}) {
+  constructor() {
     this.utils = Portfolio.utils;
-    this.smooth = smooth;
     const { $, $$ } = this.utils;
     this.body = document.body;
     this.header = $(".header");
@@ -139,11 +138,10 @@ Portfolio.Nav = class {
     const offset = this.header ? this.header.offsetHeight : 64;
     const top =
       target.getBoundingClientRect().top + window.pageYOffset - offset;
-    if (this.smooth) this.smooth.goto(top);
-    else window.scrollTo({ top, behavior: "smooth" });
+    window.scrollTo({ top, behavior: "smooth" });
   }
 
-  /* Anclas: usan el motor de smooth, o scroll nativo. */
+  /* Anclas: scroll nativo con compensación de header. */
   setupAnchors() {
     this.utils.$$('a[href^="#"]').forEach((link) => {
       link.addEventListener("click", (event) => {

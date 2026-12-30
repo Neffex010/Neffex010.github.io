@@ -133,9 +133,9 @@ Portfolio.Language = class {
     this.originalMeta.forEach(({ el, value }, key) => {
       if (key === "og:locale") el.content = this.current === "en" ? "en_US" : value;
       else if (key === "title") el.textContent = this.current === "en" ? "Luis Enrique Cabrera García — ICT Engineering & Software Development" : value;
-      else if (key === "description") el.content = this.current === "en" ? "Portfolio of Luis Enrique Cabrera García, ICT Engineering student. Software and web projects, databases, networking, and infrastructure, with applied AI in selected projects." : value;
+      else if (key === "description") el.content = this.current === "en" ? "Portfolio of Luis Enrique Cabrera García, ICT Engineering student. Software and web projects, applied AI, networking, and infrastructure." : value;
       else if (key === "og:title" || key === "twitter:title") el.content = this.current === "en" ? "Luis Enrique Cabrera García — ICT Engineering & Software Development" : value;
-      else if (key === "og:description" || key === "twitter:description") el.content = this.current === "en" ? "ICT Engineering student. I build software and web applications, with a background in data, networking, and infrastructure; I apply AI where useful." : value;
+      else if (key === "og:description" || key === "twitter:description") el.content = this.current === "en" ? "ICT Engineering student. I build web applications, networking, and applied AI, with a foundation in data and infrastructure." : value;
     });
     if (this.button) {
       this.button.textContent = this.current === "es" ? "EN" : "ES";

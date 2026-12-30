@@ -2,7 +2,7 @@
    CORE — namespace, config, utils y ticker único
    ------------------------------------------------------------
    - window.Portfolio: espacio de nombres compartido por todos
-     los módulos (tema, nav, smooth, reveals, etc.).
+     los módulos (tema, nav, reveals, etc.).
    - Portfolio.config: reducedMotion + media queries desktop/fine.
    - Portfolio.utils: $, $$, clamp, rafThrottle y detección de
      background-clip:text para el scrub de títulos.

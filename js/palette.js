@@ -94,6 +94,7 @@ Portfolio.Palette = class {
       ["#project-net-tools", "Net Tools Web — Herramientas para técnicos de redes", "Net Tools Web — Network technician tools", "redes red network pwa inventario offline canvas"],
       ["#project-agent", "Agente Investigador TIC", "IT Research Agent", "agente investigador research ia ai python flask fuentes"],
       ["#project-galactic", "Galactic Swarm", "Galactic Swarm", "juego game canvas arcade shooter videojuego"],
+      ["#project-propina", "Propina — Calculadora de propinas", "Propina — Tip calculator", "propina tips calculadora pwa recibos split offline"],
     ];
     projects.forEach(([hash, es, enLabel, keywords]) => {
       items.push({
@@ -311,7 +312,6 @@ Portfolio.Palette = class {
   open() {
     if (this.dialog.open) return;
     this.previousFocus = document.activeElement;
-    if (Portfolio.nav && Portfolio.nav.smooth) Portfolio.nav.smooth.adopt();
     this.syncLabels();
     this.input.value = "";
     this.render();
