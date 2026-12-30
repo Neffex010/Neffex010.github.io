@@ -7,7 +7,7 @@
    - Textos propios en ES/EN segun document.documentElement.lang,
      sin tocar i18n.js ni los textos visibles del sitio.
    - Se puede abrir con Ctrl+K, Cmd+K, "/" o el boton de lupa
-     (en movil, la entrada "Buscar" del menu).
+     del header (tambien visible en movil).
    ============================================================ */
 "use strict";
 
@@ -15,7 +15,6 @@ Portfolio.Palette = class {
   constructor() {
     this.utils = Portfolio.utils;
     this.trigger = null;
-    this.menuItem = null;
     this.dialog = null;
     this.input = null;
     this.list = null;
@@ -37,7 +36,6 @@ Portfolio.Palette = class {
       placeholder: isEn
         ? "Search sections, projects, or actions…"
         : "Buscar secciones, proyectos o acciones…",
-      menu: isEn ? "Search" : "Buscar",
       results: isEn ? "Results" : "Resultados",
       kinds: {
         section: isEn ? "Section" : "Sección",
@@ -131,6 +129,13 @@ Portfolio.Palette = class {
       label: L.email,
       keywords: "correo email mail contacto contactar",
       href: "mailto:cabrera.luisenrique008@gmail.com",
+    });
+    items.push({
+      type: "action",
+      label: "WhatsApp",
+      keywords: "whatsapp wa mensaje message telefono phone contacto contactar",
+      href: "https://wa.me/527717761908",
+      external: true,
     });
     items.push({
       type: "action",
@@ -288,11 +293,6 @@ Portfolio.Palette = class {
       this.trigger.setAttribute("aria-label", L.trigger);
       this.trigger.setAttribute("title", L.trigger);
     }
-    if (this.menuItem) {
-      this.menuItem.setAttribute("aria-label", L.trigger);
-      const text = this.menuItem.querySelector(".nav__palette-text");
-      if (text) text.textContent = L.menu;
-    }
     if (!this.dialog) return;
     this.dialog.setAttribute("aria-label", L.title);
     this.input.setAttribute("aria-label", L.inputLabel);
@@ -354,30 +354,6 @@ Portfolio.Palette = class {
   /* ---------- Construccion del DOM ---------- */
   build() {
     this.trigger = document.querySelector("#palette-trigger");
-
-    /* Entrada "Buscar" dentro del menu movil (se inyecta, no pasa por i18n) */
-    const menu = document.querySelector("#nav-menu");
-    if (menu) {
-      const li = document.createElement("li");
-      li.className = "nav__palette-item";
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "nav__palette-link";
-      const text = document.createElement("span");
-      text.className = "nav__palette-text";
-      const kbd = document.createElement("kbd");
-      kbd.textContent = "Ctrl K";
-      kbd.setAttribute("aria-hidden", "true");
-      btn.append(text, kbd);
-      btn.addEventListener("click", () => {
-        const nav = Portfolio.nav;
-        if (nav && typeof nav.closeMenu === "function") nav.closeMenu();
-        this.open();
-      });
-      li.appendChild(btn);
-      menu.appendChild(li);
-      this.menuItem = btn;
-    }
 
     const dialog = document.createElement("dialog");
     dialog.className = "palette";

@@ -18,19 +18,19 @@
      3. Utilidades
      4. Header / nav (estado is-scrolled, popover Sobre mí, sin blur)
      5. Hero
-     6. Experiencia / Formación (timeline)
-     7. Proyectos
-     8. Habilidades
-     9. Contacto
-     10. Footer
-     11. Scroll progress
-     12. Text split + scrub
-     13. Revelados (clip-path reveals)
-     14. Cursor personalizado + magnético
-     15. Smooth scroll (class js-smooth, inactivo)
-     16. Accesibilidad / reduced motion / responsive gating
-     17. Voxel Hero (isla, fondo reactivo al scroll)
-     18. Command Palette (Ctrl+K)
+     7. Formación / Experiencia (timeline)
+     8. Proyectos
+     9. Habilidades
+     10. Contacto
+     11. Footer
+     12. Scroll progress
+     13. Text split + scrub
+     14. Revelados (clip-path reveals)
+     15. Cursor personalizado + magnético
+     16. Smooth scroll (class js-smooth, inactivo)
+     17. Accesibilidad / reduced motion / responsive gating
+     18. Voxel Hero (isla, fondo reactivo al scroll)
+     19. Command Palette (Ctrl+K)
    ============================================================ */
 
 /* ------------------------------------------------------------
@@ -414,13 +414,43 @@ body.is-scrolled .header {
 }
 
 .nav__about-mark {
-  display: none;
+  display: inline-block;
+  position: relative;
+  flex-shrink: 0;
+  width: 12px;
+  height: 12px;
+  transition: transform 0.25s var(--ease);
+}
+
+.nav__about-mark::before,
+.nav__about-mark::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  background: var(--c-accent);
+}
+
+.nav__about-mark::before {
+  width: 12px;
+  height: 1.5px;
+  transform: translate(-50%, -50%);
+}
+
+.nav__about-mark::after {
+  width: 1.5px;
+  height: 12px;
+  transform: translate(-50%, -50%);
+}
+
+.nav__about.is-open .nav__about-mark {
+  transform: rotate(45deg);
 }
 
 .about-pop {
   position: absolute;
   top: calc(100% + 0.5rem);
-  left: 0;
+  right: 0;
   z-index: 600;
   width: min(330px, calc(100vw - 2rem));
   padding: 1rem 1.05rem 1.05rem;
@@ -576,40 +606,6 @@ html[data-theme="dark"] .icon--moon { display: block; }
     justify-content: space-between;
     width: 100%;
     text-align: left;
-  }
-
-  .nav__about-mark {
-    display: inline-block;
-    position: relative;
-    flex-shrink: 0;
-    width: 12px;
-    height: 12px;
-    transition: transform 0.25s var(--ease);
-  }
-
-  .nav__about-mark::before,
-  .nav__about-mark::after {
-    content: "";
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    background: var(--c-accent);
-  }
-
-  .nav__about-mark::before {
-    width: 12px;
-    height: 1.5px;
-    transform: translate(-50%, -50%);
-  }
-
-  .nav__about-mark::after {
-    width: 1.5px;
-    height: 12px;
-    transform: translate(-50%, -50%);
-  }
-
-  .nav__about.is-open .nav__about-mark {
-    transform: rotate(45deg);
   }
 
   .about-pop {
@@ -2149,17 +2145,6 @@ html[data-theme="dark"] .voxel-sky__cloud { opacity: 0.32; }
 .palette-trigger svg{ width:18px; height:18px; }
 .has-hover .palette-trigger:hover{ transform:translate(-2px,-2px); background:var(--c-accent); color:var(--c-on-accent); }
 .palette-trigger:active{ transform:translate(2px,2px); box-shadow:1px 1px 0 var(--c-shadow); }
-
-.nav__palette-item{ display:none; }
-.nav__palette-link{
-  width:100%; display:flex; align-items:center; justify-content:space-between; gap:1rem;
-  padding:1rem 0; background:none; border:0; color:inherit; font:inherit; cursor:pointer; text-align:left;
-}
-.nav__palette-link kbd{ font:600 .62rem/1 var(--font-mono); padding:.25rem .4rem; border:1px solid var(--c-line); color:var(--c-text-2); }
-@media (max-width:899px){
-  .nav__palette-item{ display:list-item; border-top:1px solid var(--c-line); }
-  .nav__palette-link{ padding:0.95rem 1.5rem; font-size:1.05rem; }
-}
 
 html.is-palette-open{ overflow:hidden; padding-right:var(--palette-gutter,0px); }
 .palette{

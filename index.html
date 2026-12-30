@@ -124,11 +124,15 @@
 
       <ul class="nav__menu" id="nav-menu">
         <li><a class="nav__link" href="#proyectos">Proyectos</a></li>
+        <li><a class="nav__link" href="#experiencia">Experiencia</a></li>
+        <li><a class="nav__link" href="#formacion">Formación</a></li>
+        <li><a class="nav__link" href="#habilidades">Habilidades</a></li>
+        <li><a class="nav__link" href="#contacto">Contacto</a></li>
         <li class="nav__about">
           <button class="nav__link nav__about-toggle" id="about-toggle" type="button" aria-expanded="false"
             aria-controls="about-panel">Sobre mí<span class="nav__about-mark" aria-hidden="true"></span></button>
           <div class="about-pop" id="about-panel" role="region" aria-labelledby="about-toggle">
-            <p class="about-pop__bio">Ingeniería en TIC (ITP). Desarrollo software y aplicaciones web; me muevo entre frontend, redes e infraestructura, e integro IA cuando aporta.</p>
+            <p class="about-pop__bio">Estudio Ingeniería en TIC en el Instituto Tecnológico de Pachuca (egreso 2027). Trabajo frontend, backend y redes; integro IA cuando aporta.</p>
             <a class="btn btn--small about-pop__link" href="./cv/Luis-Enrique-Cabrera-Garcia-CV.html" target="_blank"
               rel="noopener noreferrer" aria-label="Ver mi currículum en una pestaña nueva">Ver mi CV<span class="btn__arrow"
                 aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -137,10 +141,6 @@
                 </svg></span></a>
           </div>
         </li>
-        <li><a class="nav__link" href="#experiencia">Experiencia</a></li>
-        <li><a class="nav__link" href="#formacion">Formación</a></li>
-        <li><a class="nav__link" href="#habilidades">Habilidades</a></li>
-        <li><a class="nav__link" href="#contacto">Contacto</a></li>
       </ul>
 
       <div class="nav__actions">
@@ -191,7 +191,7 @@
     <section id="inicio" class="hero">
       <div class="container hero__content">
         <h1 class="hero__title">Luis Enrique Cabrera García</h1>
-        <p class="hero__subtitle">Estudiante de Ingeniería en TIC. Desarrollo aplicaciones web y herramientas para problemas reales.</p>
+        <p class="hero__subtitle">Estudiante de Ingeniería en TIC. Construyo aplicaciones web, redes e IA aplicada.</p>
         <div class="hero__actions">
           <a href="#proyectos" class="btn">Ver mis proyectos<span class="btn__arrow" aria-hidden="true">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
@@ -238,7 +238,7 @@
               </picture>
             </div>
             <div class="project-card__body">
-              <p class="project-card__kicker">Proyecto académico</p>
+              <p class="project-card__kicker">IA aplicada · Web</p>
               <h3 class="project-card__title">EntrevistaLab — Simulador de entrevistas técnicas</h3>
               <p class="project-card__desc">Genera preguntas por puesto, evalúa cada respuesta y exporta un informe PDF.</p>
               <div class="project-card__tech" role="group" aria-label="Tecnologías utilizadas">
@@ -246,7 +246,7 @@
               </div>
               <div class="project-card__links">
                 <a href="https://neffex010.github.io/SimuladorEntrevistas/" class="btn btn--small" target="_blank"
-                  rel="noopener noreferrer" title="Abrir la demo de EntrevistaLab">Demo<span class="btn__icon"
+                  rel="noopener noreferrer" title="Abrir la demo de EntrevistaLab" aria-label="Abrir la demo de EntrevistaLab">Demo<span class="btn__icon"
                     aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                       stroke-linecap="round" stroke-linejoin="round">
@@ -254,7 +254,7 @@
                     </svg>
                   </span></a>
                 <a href="https://github.com/Neffex010/SimuladorEntrevistas" class="btn btn--small btn--ghost"
-                  target="_blank" rel="noopener noreferrer" title="Ver el código en GitHub">Código<span class="btn__icon"
+                  target="_blank" rel="noopener noreferrer" title="Ver el código de EntrevistaLab en GitHub" aria-label="Ver el código de EntrevistaLab en GitHub">Código<span class="btn__icon"
                     aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="currentColor">
                       <path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.24 1.15-3.03-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.23 2.7.11 2.98.72.79 1.15 1.8 1.15 3.03 0 4.32-2.63 5.28-5.13 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" />
@@ -286,15 +286,15 @@
               </picture>
             </div>
             <div class="project-card__body">
-              <p class="project-card__kicker">Proyecto personal · Redes y software</p>
+              <p class="project-card__kicker">Redes · PWA</p>
               <h3 class="project-card__title">Net Tools Web — Herramientas para técnicos de redes</h3>
               <p class="project-card__desc">PWA para inventario de redes, pruebas de enlace y planos; funciona sin conexión.</p>
               <div class="project-card__tech" role="group" aria-label="Tecnologías utilizadas">
                 <span>JavaScript</span><span>PWA</span><span>Canvas 2D</span><span>Offline</span>
               </div>
               <div class="project-card__links">
-                <a href="https://neffex010.github.io/net-tools-web/" class="btn btn--small" target="_blank" rel="noopener noreferrer" title="Abrir la demo de Net Tools Web">Demo<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M21 14v7H3V3h7" /></svg></span></a>
-                <a href="https://github.com/Neffex010/net-tools-web" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" title="Ver el código de Net Tools Web en GitHub">Código<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.24 1.15-3.03-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.23 2.7.11 2.98.72.79.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" /></svg></span></a>
+                <a href="https://neffex010.github.io/net-tools-web/" class="btn btn--small" target="_blank" rel="noopener noreferrer" title="Abrir la demo de Net Tools Web" aria-label="Abrir la demo de Net Tools Web">Demo<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M21 14v7H3V3h7" /></svg></span></a>
+                <a href="https://github.com/Neffex010/net-tools-web" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" title="Ver el código de Net Tools Web en GitHub" aria-label="Ver el código de Net Tools Web en GitHub">Código<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.24 1.15-3.03-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.23 2.7.11 2.98.72.79.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" /></svg></span></a>
               </div>
 
               <details class="project-card__case">
@@ -317,7 +317,7 @@
               </picture>
             </div>
             <div class="project-card__body">
-              <p class="project-card__kicker">Proyecto académico</p>
+              <p class="project-card__kicker">Investigación · IA</p>
               <h3 class="project-card__title">Agente Investigador TIC</h3>
               <p class="project-card__desc">Investiga temas TIC en fuentes web, contrasta hallazgos y genera reportes con referencias.</p>
               <div class="project-card__tech" role="group" aria-label="Tecnologías utilizadas">
@@ -325,7 +325,7 @@
               </div>
               <div class="project-card__links">
                 <a href="https://agente-investigador-tic-gules.vercel.app/" class="btn btn--small" target="_blank"
-                  rel="noopener noreferrer" title="Abrir la demo del Agente Investigador TIC">Demo<span
+                  rel="noopener noreferrer" title="Abrir la demo del Agente Investigador TIC" aria-label="Abrir la demo del Agente Investigador TIC">Demo<span
                     class="btn__icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                       stroke-linecap="round" stroke-linejoin="round">
@@ -334,7 +334,7 @@
                   </span></a>
                 <a href="https://github.com/Neffex010/agente-investigador-tic"
                   class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer"
-                  title="Ver el código del Agente Investigador TIC en GitHub">Código<span class="btn__icon"
+                  title="Ver el código del Agente Investigador TIC en GitHub" aria-label="Ver el código del Agente Investigador TIC en GitHub">Código<span class="btn__icon"
                     aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="currentColor">
                       <path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.24 1.15-3.03-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.23 2.7.11 2.98.72.79 1.15 1.8 1.15 3.03 0 4.32-2.63 5.28-5.13 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" />
@@ -360,15 +360,15 @@
               </picture>
             </div>
             <div class="project-card__body">
-              <p class="project-card__kicker">Proyecto académico · Canvas</p>
+              <p class="project-card__kicker">Juego · Canvas</p>
               <h3 class="project-card__title">Galactic Swarm</h3>
               <p class="project-card__desc">Shooter arcade sin librerías externas, con renderizado propio en Canvas 2D.</p>
               <div class="project-card__tech" role="group" aria-label="Tecnologías utilizadas">
                 <span>JavaScript</span><span>Canvas 2D</span><span>Colisiones AABB</span>
               </div>
               <div class="project-card__links">
-                <a href="https://neffex010.github.io/Galactic-Swarm/" class="btn btn--small" target="_blank" rel="noopener noreferrer" title="Abrir la demo de Galactic Swarm">Demo<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M21 14v7H3V3h7" /></svg></span></a>
-                <a href="https://github.com/Neffex010/Galactic-Swarm" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" title="Ver el código de Galactic Swarm en GitHub">Código<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.24 1.15-3.03-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.23 2.7.11 2.98.72.79.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" /></svg></span></a>
+                <a href="https://neffex010.github.io/Galactic-Swarm/" class="btn btn--small" target="_blank" rel="noopener noreferrer" title="Abrir la demo de Galactic Swarm" aria-label="Abrir la demo de Galactic Swarm">Demo<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M21 14v7H3V3h7" /></svg></span></a>
+                <a href="https://github.com/Neffex010/Galactic-Swarm" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" title="Ver el código de Galactic Swarm en GitHub" aria-label="Ver el código de Galactic Swarm en GitHub">Código<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.24 1.15-3.03-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.23 2.7.11 2.98.72.79.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" /></svg></span></a>
               </div>
 
               <details class="project-card__case">
@@ -384,7 +384,7 @@
         </div>
 
         <div class="projects__more">
-          <h3 class="projects__more-title">Otros proyectos</h3>
+          <h3 class="projects__more-title">Otro proyecto</h3>
           <ul class="projects__more-list">
             <li class="mini-project">
               <div>
@@ -456,7 +456,6 @@
                   <p class="timeline__period">2025 – 2026
                   </p>
                   <h3 class="timeline__title">Staff — Robotec y Hackatec</h3>
-                  <p class="timeline__desc">Apoyo como parte del staff en Robotec 2026 y Hackatec 2025.</p>
                 </div>
               </li>
             </ol>
@@ -482,7 +481,7 @@
                             <div class="timeline__card">
                               <p class="timeline__period">Egreso estimado · 2027
                               </p>
-                              <h3 class="timeline__title">Ingeniería en Tecnologías de la Información y Comunicaciones</h3>
+                              <h4 class="timeline__title">Ingeniería en Tecnologías de la Información y Comunicaciones</h4>
                               <p class="timeline__place">Instituto Tecnológico de Pachuca</p>
                             </div>
                           </li>
@@ -490,9 +489,9 @@
                             <li class="timeline__item">
                             <span class="timeline__dot" aria-hidden="true"></span>
                             <div class="timeline__card">
-                              <p class="timeline__period">Titulado
+                              <p class="timeline__period">Título técnico
                               </p>
-                              <h3 class="timeline__title">Técnico en Programación</h3>
+                              <h4 class="timeline__title">Técnico en Programación</h4>
                               <p class="timeline__place">CBTIS 8</p>
                               <p class="timeline__desc">Fundamentos de programación, datos y desarrollo de aplicaciones.</p>
                             </div>
@@ -506,7 +505,7 @@
                 <span class="timeline__dot" aria-hidden="true"></span>
                 <div class="cert-card">
                   <div class="cert-card__body">
-                    <h3 class="cert-card__title">AI Foundations <span class="cert-card__issuer">OpenAI</span></h3>
+                    <h4 class="cert-card__title">AI Foundations <span class="cert-card__issuer">OpenAI</span></h4>
                     <p class="cert-card__meta">
                       <span class="cert-card__period">Dic. de 2026 · Vence jun. de 2027</span>
                     </p>
@@ -519,7 +518,7 @@
                 <span class="timeline__dot" aria-hidden="true"></span>
                 <div class="cert-card">
                   <div class="cert-card__body">
-                    <h3 class="cert-card__title">AWS Academy — Cloud Foundations <span class="cert-card__issuer">AWS Academy</span></h3>
+                    <h4 class="cert-card__title">AWS Academy — Cloud Foundations <span class="cert-card__issuer">Amazon Web Services</span></h4>
                     <p class="cert-card__meta">
                       <span class="cert-card__period">Insignia de formación</span>
                     </p>
@@ -532,7 +531,7 @@
                 <span class="timeline__dot" aria-hidden="true"></span>
                 <div class="cert-card">
                   <div class="cert-card__body">
-                    <h3 class="cert-card__title">Finder <span class="cert-card__issuer">Capacítate para el Empleo · Fundación Carlos Slim</span></h3>
+                    <h4 class="cert-card__title">Finder <span class="cert-card__issuer">Capacítate para el Empleo · Fundación Carlos Slim</span></h4>
                     <p class="cert-card__meta">
                       <span class="cert-card__period">17 de junio de 2026 · 26 horas</span>
                     </p>
@@ -580,9 +579,15 @@
             </div>
           </div>
           <div class="skill-group">
-            <h3 class="skill-group__title">Fundamentos académicos e idiomas</h3>
+            <h3 class="skill-group__title">Fundamentos académicos</h3>
             <div class="skills__tags">
-              <span class="skill-tag">C# / .NET</span><span class="skill-tag">Java</span><span class="skill-tag">Español nativo</span><span class="skill-tag">Inglés B2</span>
+              <span class="skill-tag">C# / .NET</span><span class="skill-tag">Java</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title">Idiomas</h3>
+            <div class="skills__tags">
+              <span class="skill-tag">Español nativo</span><span class="skill-tag">Inglés B2</span>
             </div>
           </div>
         </div>
@@ -615,7 +620,7 @@
                 <path d="M21 11.5a8.4 8.4 0 0 1-12.8 7.2L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5Z" />
                 <path d="M8 10.5h8M8 13.5h5" />
               </svg>
-              <span>Enviar mensaje</span>
+              <span>WhatsApp</span>
             </a>
             <a href="https://github.com/Neffex010" class="social__link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"

@@ -64,7 +64,7 @@ portfolio/
 │  ├─ timeline.js      Línea que se dibuja en Experiencia y Formación
 │  ├─ intro.js         Entrada del hero (divide título + is-loaded)
 │  ├─ i18n.js          Toggle de idioma ES/EN con diccionario y CV por idioma
-│  ├─ palette.js       Buscador Command Palette (Ctrl+K) + acceso móvil
+│  ├─ palette.js       Buscador Command Palette (Ctrl+K, lupa o "/")
 │  └─ app.js           Bootstrap: instancia todo (App.init)
 ├─ sitemap.xml         URLs públicas del sitio y los CV
 ├─ robots.txt
@@ -77,11 +77,13 @@ portfolio/
 0. FONDO VOXEL       -> .voxel-sky (2 nubes) + .voxel-field (7 piezas
                       con data-depth) decorativos, aria-hidden.
    HEADER / NAV      -> logo, enlaces (Proyectos, Experiencia, Formación,
-                      Habilidades, Contacto) y botón "Sobre mí" con
-                      popover (bio breve + "Ver mi CV" según idioma).
-                      Acciones: buscador (lupa), idioma ES/EN, tema y
-                      hamburguesa (móvil). En móvil el menú incluye
-                      "Buscar". Sin CTA en la nav.
+                      Habilidades, Contacto) y al final el botón "Sobre mí"
+                      (+) con popover alineado a la derecha (bio breve +
+                      "Ver mi CV" según idioma). Se cierra con Escape,
+                      clic fuera, salida del puntero o scroll.
+                      Acciones: buscador (lupa, visible también en móvil),
+                      idioma ES/EN, tema y hamburguesa (móvil).
+                      Sin CTA en la nav. En móvil el menú no duplica "Buscar".
 1. HERO (#inicio)    -> disponibilidad, título (se divide palabra por
                       palabra), subtítulo, CTA "Ver mis proyectos" y
                       "Hablemos", isla voxel decorativa + sombra.
@@ -89,7 +91,7 @@ portfolio/
                       estudio plegable (Problema y Mi aporte):
                       EntrevistaLab, Net Tools Web, Agente
                       Investigador TIC y Galactic Swarm + proyectos
-                      compactos en "Otros proyectos" (Propina).
+                      compactos en "Otro proyecto" (Propina).
 3. EXPERIENCIA       -> timeline "Experiencia": servicio social en
                       Sistemas, desarrollo frontend de Manualidades Lua
                       y staff en Robotec 2026 y Hackatec (rejilla en
@@ -97,10 +99,11 @@ portfolio/
 4. FORMACIÓN        -> estudios (ITP, CBTIS 8) y certificaciones
                       (OpenAI, AWS Academy, Finder) en lista compacta;
                       dos columnas en desktop.
-5. HABILIDADES       -> 5 grupos de tags: desarrollo web y software;
-                      backend, APIs y bases de datos; infraestructura
-                      y redes; herramientas y despliegue; fundamentos
-                      académicos e idiomas. Lo académico y el uso
+5. HABILIDADES       -> 6 grupos de tags (rejilla 3/3 en desktop):
+                      desarrollo web y software; backend, APIs y bases
+                      de datos; infraestructura y redes; herramientas y
+                      despliegue; fundamentos académicos; e idiomas
+                      (Español nativo, Inglés B2). Lo académico y el uso
                       personal se aclaran en el tag: "MySQL (formación)",
                       "PostgreSQL (formación)", "n8n (formación)",
                       "Docker (uso personal)".
@@ -129,7 +132,7 @@ Bloques del archivo (comentarios numerados en styles.css):
   5  Hero                    (+ animación hero-in gateada por body.is-loaded)
   7  Experiencia / Formación (timeline, rejilla en desktop)
   8  Proyectos               (4 tarjetas con portada + filas compactas, tilt)
-  9  Habilidades             (5 grupos de tags)
+  9  Habilidades             (6 grupos de tags)
   10 Contacto                (redes)
   11 Footer
   12 Scroll progress         (barra superior estilo XP)
@@ -214,8 +217,9 @@ Cómo funciona cada pieza:
     las 7 piezas, añade sway por velocidad y mueve las 2 nubes fijas
     según el progreso de scroll. Todo con translate/opacity.
   - Palette: dialog nativo con búsqueda filtrada de secciones,
-    proyectos y acciones (tema, idioma, CV, correo, GitHub, LinkedIn);
-    atajo Ctrl+K / Cmd+K, navegación con flechas/Enter, cierre con Esc.
+    proyectos y acciones (tema, idioma, CV, correo, WhatsApp, GitHub,
+    LinkedIn); atajo Ctrl+K / Cmd+K, "/" o lupa del header, navegación
+    con flechas/Enter, cierre con Esc.
   - Intro: añade body.is-loaded (el CSS dispara la animación del hero)
     y divide el título palabra por palabra.
   - Cursor: dot + ring sobre el navegador; targets magnéticos.
