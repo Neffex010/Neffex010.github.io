@@ -18,17 +18,17 @@
      3. Utilidades
      4. Header / nav (estado is-scrolled, popover Sobre mí, sin blur)
      5. Hero
-     7. Formación / Experiencia (timeline)
-     8. Proyectos
-     9. Habilidades
-     10. Contacto
-     11. Footer
-     12. Scroll progress
-     13. Text split + scrub
-     14. Revelados (clip-path reveals)
-     15. Cursor personalizado + magnético
-     16. Accesibilidad / reduced motion / responsive gating
-     17. Voxel Hero (isla, fondo reactivo al scroll)
+     6. Formación / Experiencia (timeline)
+     7. Proyectos
+     8. Habilidades
+     9. Contacto
+     10. Footer
+     11. Scroll progress
+     12. Text split + scrub
+     13. Revelados (clip-path reveals)
+     14. Cursor personalizado + magnético
+     15. Accesibilidad / reduced motion / responsive gating
+     16. Voxel Hero (isla, fondo reactivo al scroll)
    ============================================================ */
 
 /* ------------------------------------------------------------
@@ -727,7 +727,7 @@ body.is-loaded .hero__content {
 }
 
 /* ------------------------------------------------------------
-   7. FORMACIÓN — timeline
+   6. FORMACIÓN — timeline
    ------------------------------------------------------------ */
 .timeline {
   position: relative;
@@ -969,7 +969,7 @@ body.is-loaded .hero__content {
 }
 
 /* ------------------------------------------------------------
-   8. PROYECTOS
+   7. PROYECTOS
    ------------------------------------------------------------ */
 .projects__grid {
   display: grid;
@@ -1442,7 +1442,7 @@ details[open] > summary .chevron { transform: rotate(180deg); }
 }
 
 /* ------------------------------------------------------------
-   9. HABILIDADES
+   8. HABILIDADES
    ------------------------------------------------------------ */
 .skills__tags {
   display: flex;
@@ -1528,7 +1528,7 @@ details[open] > summary .chevron { transform: rotate(180deg); }
 }
 
 /* ------------------------------------------------------------
-   10. CONTACTO
+   9. CONTACTO
    ------------------------------------------------------------ */
 .contact__intro {
   text-align: center;
@@ -1627,7 +1627,7 @@ details[open] > summary .chevron { transform: rotate(180deg); }
 }
 
 /* ------------------------------------------------------------
-   11. FOOTER
+   10. FOOTER
    ------------------------------------------------------------ */
 .footer {
   padding: 1.2rem 1rem 1rem;
@@ -1655,7 +1655,7 @@ details[open] > summary .chevron { transform: rotate(180deg); }
 }
 
 /* ============================================================
-   12. SCROLL PROGRESS
+   11. SCROLL PROGRESS
    ============================================================ */
 .scroll-progress {
   position: fixed;
@@ -1672,7 +1672,7 @@ details[open] > summary .chevron { transform: rotate(180deg); }
 }
 
 /* ============================================================
-   13. TEXT SPLIT + SCRUB — palabras con máscara + stagger
+   12. TEXT SPLIT + SCRUB — palabras con máscara + stagger
    ------------------------------------------------------------
    JS envuelve cada palabra: <span.split-word><span.split-word-i>
    El wrapper es la máscara; el inner entra con translateY.
@@ -1707,7 +1707,7 @@ details[open] > summary .chevron { transform: rotate(180deg); }
 /* scrub eliminado (sin animación de scroll en títulos) */
 
 /* ============================================================
-   14. REVELS CON CLIP-PATH (en vez de fade de opacidad)
+   13. REVELS CON CLIP-PATH (en vez de fade de opacidad)
    ------------------------------------------------------------
    body.js-anim lo activa JS (progressive enhancement).
    Entran de abajo-arriba con clip-path inset + translateY.
@@ -1725,7 +1725,7 @@ body.js-anim [data-reveal].is-in {
 }
 
 /* ============================================================
-   15. CURSOR PERSONALIZADO + MAGNÉTICO
+   14. CURSOR PERSONALIZADO + MAGNÉTICO
    ------------------------------------------------------------
    JS inyecta .cursor-dot y .cursor-ring (pointer-events:none).
    Solo con puntero fino (desktop). Sin glassmorphism: relleno
@@ -1830,7 +1830,7 @@ body.has-cursor .footer__top.is-unmagnetizing {
 }
 
 /* ============================================================
-   16. ACCESIBILIDAD / REDUCED MOTION / RESPONSIVE
+   15. ACCESIBILIDAD / REDUCED MOTION / RESPONSIVE
    ============================================================ */
 .skip-link {
   position: fixed;
@@ -1942,7 +1942,7 @@ body.has-cursor .footer__top.is-unmagnetizing {
 }
 
 /* ============================================================
-   17. VOXEL HERO - guiños Minecraft sobre el diseño brutalista
+   16. VOXEL HERO - guiños Minecraft sobre el diseño brutalista
    ------------------------------------------------------------ */
 .hero__voxel {
   position: absolute;

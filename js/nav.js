@@ -144,6 +144,8 @@ Portfolio.Nav = class {
   /* Anclas: scroll nativo con compensación de header. */
   setupAnchors() {
     this.utils.$$('a[href^="#"]').forEach((link) => {
+      // El skip link usa la navegación nativa para mover el foco al destino.
+      if (link.classList.contains("skip-link")) return;
       link.addEventListener("click", (event) => {
         if (!link.hash || link.hash === "#") {
           event.preventDefault();

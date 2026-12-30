@@ -80,7 +80,7 @@ portfolio/
                       "Ver mi CV" según idioma). Se cierra con Escape,
                       clic fuera, salida del puntero o scroll.
                       Acciones: idioma ES/EN, tema y hamburguesa (móvil).
-                      Sin CTA ni buscador en la nav.
+                      Sin CTA en la nav.
 1. HERO (#inicio)    -> disponibilidad, título (se divide palabra por
                       palabra), subtítulo, CTA "Ver mis proyectos" y
                       "Hablemos", isla voxel decorativa + sombra.
@@ -124,17 +124,17 @@ Bloques del archivo (comentarios numerados en styles.css):
   4  Header / nav            (estado is-scrolled, popover Sobre mí,
                               menú móvil desplegable; sin blur)
   5  Hero                    (+ animación hero-in gateada por body.is-loaded)
-  7  Experiencia / Formación (timeline, rejilla en desktop)
-  8  Proyectos               (4 tarjetas con portada + filas compactas, tilt)
-  9  Habilidades             (6 grupos de tags)
-  10 Contacto                (redes)
-  11 Footer
-  12 Scroll progress         (barra superior estilo XP)
-  13 Text split + scrub
-  14 Revelados (clip-path reveals)
-  15 Cursor personalizado + magnético
-  16 Accesibilidad / reduced motion / responsive (breakpoints 767/899/900)
-  17 Voxel Hero              (isla, favicon visual, fondo reactivo al scroll)
+  6  Experiencia / Formación (timeline, rejilla en desktop)
+  7  Proyectos               (4 tarjetas con portada + filas compactas, tilt)
+  8  Habilidades             (6 grupos de tags)
+  9  Contacto                (redes)
+  10 Footer
+  11 Scroll progress         (barra superior estilo XP)
+  12 Text split + scrub
+  13 Revelados (clip-path reveals)
+  14 Cursor personalizado + magnético
+  15 Accesibilidad / reduced motion / responsive (breakpoints 767/899/900)
+  16 Voxel Hero              (isla, favicon visual, fondo reactivo al scroll)
 
 Tokens de color (edítalos aquí para cambiar toda la identidad):
   --c-bg, --c-bg-alt, --c-surface, --c-text, --c-text-2,
@@ -191,9 +191,9 @@ Cómo funciona cada pieza:
     Escape, clic fuera, salida del puntero o scroll; foco devuelto al
     botón). El overlay móvil tiene scroll propio si no cabe.
   - Language: captura nodos de texto y atributos (aria-label, title,
-    placeholder) y aplica el diccionario ES/EN; guarda preferencia en
-    localStorage; el enlace "Ver mi CV" cambia a la versión EN cuando
-    el idioma es inglés.
+    placeholder, alt) y aplica el diccionario ES/EN; guarda preferencia
+    en localStorage; el enlace "Ver mi CV" cambia a la versión EN
+    cuando el idioma es inglés.
   - Reveal: IntersectionObserver añade [data-reveal] -> .is-in; al
     terminar la transición se quita [data-reveal]. Doble red de
     seguridad: barrido por scroll + todo visible a los 3 segundos.

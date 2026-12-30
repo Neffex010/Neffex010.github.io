@@ -8,40 +8,38 @@ Portfolio.Language = class {
     this.textSplit = textSplit;
     this.button = document.querySelector("#language-toggle");
     this.translations = new Map(Object.entries({
-      "Principal": "Main navigation", "Inicio": "Home", "Proyectos": "Projects", "Sobre mí": "About me", "Formación": "Education", "Formación y certificaciones": "Education & Certifications", "Habilidades": "Skills", "Contacto": "Contact", "Hablemos": "Let's talk",
+      "Principal": "Main navigation", "Proyectos": "Projects", "Sobre mí": "About me", "Formación": "Education", "Formación y certificaciones": "Education & Certifications", "Habilidades": "Skills", "Contacto": "Contact", "Hablemos": "Let's talk",
       "Ver mis proyectos": "View my projects", 
       "Proyectos destacados": "Featured projects",
       "Proyecto para negocio local": "Local business project", 
       "Agente Investigador TIC": "IT Research Agent", 
       "Investiga temas TIC en fuentes web, contrasta hallazgos y genera reportes con referencias.": "Researches ICT topics using web sources, cross-checks findings, and generates reports with references.",
-      "Código": "Code", "Tecnologías utilizadas": "Technologies used", "Abrir la demo de EntrevistaLab": "Open the EntrevistaLab demo", "Abrir la demo de Manualidades Lua": "Open the Manualidades Lua demo", "Abrir la demo de Net Tools Web": "Open the Net Tools Web demo", "Abrir la demo del Agente Investigador TIC": "Open the IT Research Agent demo", "Ver el código del Agente Investigador TIC en GitHub": "View the IT Research Agent source code on GitHub", 
+      "Código": "Code", "Tecnologías utilizadas": "Technologies used", "Abrir la demo de EntrevistaLab": "Open the EntrevistaLab demo", "Abrir la demo de Net Tools Web": "Open the Net Tools Web demo", "Abrir la demo del Agente Investigador TIC": "Open the IT Research Agent demo", "Ver el código del Agente Investigador TIC en GitHub": "View the IT Research Agent source code on GitHub", 
       "Abrir la demo de Galactic Swarm": "Open the Galactic Swarm demo", "Ver el código de Galactic Swarm en GitHub": "View the Galactic Swarm source code on GitHub", "Ver el código de Net Tools Web en GitHub": "View Net Tools Web source code on GitHub",
-      "Galactic Swarm, videojuego arcade hecho con Canvas 2D": "Galactic Swarm, arcade game built with Canvas 2D", "Shooter arcade sin librerías externas, con renderizado propio en Canvas 2D.": "Arcade shooter with no external libraries and custom Canvas 2D rendering.", "Colisiones AABB": "AABB collisions", "Net Tools Web — Herramientas para técnicos de redes": "Net Tools Web — Tools for network technicians", "Panel de Net Tools Web para inventario y diagnóstico de redes": "Net Tools Web panel for network inventory and diagnostics", "PWA para inventario de redes, pruebas de enlace y planos; funciona sin conexión.": "PWA for network inventory, link tests, and floor plans; works offline.", "Abrir la demo de Propina": "Open the Propina demo", "Ver el código de Propina en GitHub": "View the Propina source code on GitHub",
-      "PWA para inventario de redes, pruebas de enlace y planos; funciona sin conexión.": "PWA for network inventory, link tests, and floor plans; works offline.", "Calculadora de propinas PWA con split desigual, redondeo y recibo en PNG; funciona sin conexión.": "PWA tip calculator with uneven split, rounding, and PNG receipt; works offline.",
+      "Galactic Swarm, videojuego arcade hecho con Canvas 2D": "Galactic Swarm, arcade game built with Canvas 2D", "Shooter arcade sin librerías externas, con motor propio y dificultad adaptativa.": "Arcade shooter with no external libraries, custom engine, and adaptive difficulty.", "Colisiones AABB": "AABB collisions", "Net Tools Web — Herramientas para técnicos de redes": "Net Tools Web — Tools for network technicians", "Panel de Net Tools Web para inventario y diagnóstico de redes": "Net Tools Web panel for network inventory and diagnostics", "Inventario de redes, pruebas de enlace y planos; funciona sin conexión.": "Network inventory, link tests, and floor plans; works offline.", "Abrir la demo de Propina": "Open the Propina demo", "Ver el código de Propina en GitHub": "View the Propina source code on GitHub",
+      "Calculadora de propinas PWA con split desigual, redondeo y recibo en PNG; funciona sin conexión.": "PWA tip calculator with uneven split, rounding, and PNG receipt; works offline.",
       "Portada del Agente Investigador que busca y contrasta fuentes sobre temas TIC": "IT Research Agent cover showing its source research interface", 
-      "Egreso estimado · 2027": "Expected graduation · 2027", "Ingeniería en Tecnologías de la Información y Comunicaciones": "Information and Communications Technology Engineering", "Instituto Tecnológico de Pachuca": "Pachuca Institute of Technology", "Insignia de formación": "Training badge", "AWS Academy — Cloud Foundations": "AWS Academy — Cloud Foundations", "17 de junio de 2026 · 26 horas": "June 17, 2026 · 26 hours", "Capacítate para el Empleo · Fundación Carlos Slim": "Capacítate para el Empleo · Carlos Slim Foundation", "Verificar constancia": "Verify certificate", "Técnico en Programación": "Programming Technician", 
-      "Ver insignia AWS": "View AWS badge", "Ver constancia": "View certificate", "Verificar constancia Finder": "Verify Finder certificate",
-      "Dic. de 2026 · Vence jun. de 2027": "Dec 2026 · Expires Jun 2027", "Ver credencial": "View credential", "Ver credencial OpenAI AI Foundations": "View OpenAI AI Foundations credential",
+      "Egreso estimado · 2027": "Expected graduation · 2027", "Ingeniería en Tecnologías de la Información y Comunicaciones": "Information and Communications Technology Engineering", "Instituto Tecnológico de Pachuca": "Pachuca Institute of Technology", "Insignia de formación": "Training badge", "AWS Academy — Cloud Foundations": "AWS Academy — Cloud Foundations", "17 de junio de 2026 · 26 horas": "June 17, 2026 · 26 hours", "Capacítate para el Empleo · Fundación Carlos Slim": "Capacítate para el Empleo · Carlos Slim Foundation", "Técnico en Programación": "Programming Technician", 
+      "Ver insignia AWS": "View AWS badge", "Ver constancia": "View certificate", "Ver constancia (Finder)": "View certificate (Finder)",
+      "Dic. de 2026 · Vence jun. de 2027": "Dec 2026 · Expires Jun 2027", "Ver credencial": "View credential", "Ver credencial (OpenAI AI Foundations)": "View credential (OpenAI AI Foundations)",
       "Fundamentos de programación, datos y desarrollo de aplicaciones.": "Foundations in programming, data, and application development.",
-      "Desarrollo web y software": "Web & Software Development", "Infraestructura y redes": "Infrastructure & Networking", "Subneteo": "Subnetting", "IP · Subneteo · Router · Switch": "IP · Subnetting · Router · Switch", "Soporte y mantenimiento de PC": "Computer support & maintenance", 
-      "Backend, APIs y bases de datos": "Backend, APIs & Databases", "Herramientas": "Tools", "Fundamentos académicos": "Academic foundations", 
+      "Desarrollo web y software": "Web & Software Development", "Infraestructura y redes": "Infrastructure & Networking", "IP · Subneteo · Router · Switch": "IP · Subnetting · Router · Switch", "Soporte y mantenimiento de PC": "Computer support & maintenance", 
+      "Backend, APIs y bases de datos": "Backend, APIs & Databases", "Fundamentos académicos": "Academic foundations", 
       
       "Estudios": "Education", "Certificaciones": "Certifications",
-      "Caso de estudio": "Case study", "Problema": "Problem", "Mi aporte": "My contribution", "Practicar entrevistas técnicas con retroalimentación real es difícil sin un entrevistador; los estudiantes no suelen tener acceso a simulaciones guiadas.": "Practicing technical interviews with real feedback is hard without an interviewer; students rarely have access to guided simulations.",
+      "Caso de estudio": "Case study", "Problema": "Problem", "Mi aporte": "My contribution", "Practicar entrevistas técnicas sin un entrevistador es difícil; pocos estudiantes tienen acceso a simulaciones guiadas.": "Practicing technical interviews without an interviewer is hard; few students have access to guided simulations.",
       "Construí el flujo por etapas y conecté la generación de preguntas, la evaluación y el informe final.": "I built the multi-stage interview flow and connected question generation, evaluation, and the final report.",
       "Los técnicos necesitan consultar inventario y herramientas de diagnóstico durante el trabajo de campo, incluso sin conexión.": "Network technicians need inventory and diagnostic tools in the field, including when they are offline.", "Reuní el inventario de puntos y conexiones, las pruebas de enlace, los planos y las etiquetas QR en una aplicación.": "I brought outlet and connection inventory, link tests, floor plans, and QR labels together in one application.",
       "Investigar un tema TIC requiere consultar varias fuentes y organizar la información con referencias revisables.": "Researching an ICT topic requires consulting multiple sources and organizing information with verifiable references.", "Implementé el flujo que recibe una consulta, realiza búsqueda web y presenta un reporte con fuentes.": "I implemented the flow that accepts a question, searches the web, and presents a source-backed report.", 
-      "Los técnicos necesitan consultar inventario y herramientas de diagnóstico durante el trabajo de campo, incluso sin conexión.": "Network technicians need inventory and diagnostic tools in the field, including when they are offline.",
-      "Investigar un tema TIC requiere consultar varias fuentes y organizar la información con referencias revisables.": "Researching an ICT topic requires consulting multiple sources and organizing information with verifiable references.",
-      "Correo": "Email", "Enviar un correo electrónico": "Send an email", "Contactar por WhatsApp al +52 771 776 1908": "Contact me on WhatsApp at +52 771 776 1908", "Ver perfil de LinkedIn": "View LinkedIn profile", "Todos los derechos reservados.": "All rights reserved.", "Luis Enrique Cabrera García. Todos los derechos reservados.": "Luis Enrique Cabrera García. All rights reserved.", "Volver arriba": "Back to top", "↑ Volver arriba": "↑ Back to top", "Abrir menú": "Open menu", "Cerrar menú": "Close menu", "Cambiar tema": "Toggle theme",
+      "Correo": "Email", "Enviar un correo electrónico": "Send an email", "Contactar por WhatsApp al +52 771 776 1908": "Contact me on WhatsApp at +52 771 776 1908", "Ver perfil de LinkedIn": "View LinkedIn profile", "Luis Enrique Cabrera García. Todos los derechos reservados.": "Luis Enrique Cabrera García. All rights reserved.", "↑ Volver arriba": "↑ Back to top", "Abrir menú": "Open menu", "Cerrar menú": "Close menu", "Cambiar tema": "Toggle theme",
       "Saltar al contenido": "Skip to content",
       "Experiencia": "Experience",
       
-      "Disponible para residencia profesional / becario TI · enero – junio 2027 (500 hrs, L–V) · Pachuca o remoto.": "Available for a professional residency / IT internship · January - June 2027 (500 hrs, Mon-Fri) · Pachuca or remote.",
+      "Disponible para residencia profesional o becario TI · enero – junio 2027 (500 hrs, L–V) · Pachuca o remoto.": "Available for a professional residency or IT internship · January – June 2027 (500 hrs, Mon–Fri) · Pachuca or remote.",
       
       "EntrevistaLab — Simulador de entrevistas técnicas": "EntrevistaLab — Technical Interview Simulator",
       "Genera preguntas por puesto, evalúa cada respuesta y exporta un informe PDF.": "Generates role-specific questions, evaluates each answer, and exports a PDF report.",
-      "Ver mi CV": "View my resume", "Ver mi currículum en una pestaña nueva": "Open my resume in a new tab",
+      "Ver mi CV": "View my resume", "Ver mi CV (pestaña nueva)": "View my resume (new tab)",
       "Staff — Robotec y Hackatec": "Staff — Robotec and Hackatec", "2025 – 2026": "2025 - 2026",
       "Enero – junio 2026": "January - June 2026",
       "Servicio social — Soporte técnico": "Social Service - Technical Support",
@@ -50,13 +48,13 @@ Portfolio.Language = class {
       "Remoto · 2026": "Remote · 2026",
       "Desarrollador frontend — Manualidades Lua": "Frontend Developer - Manualidades Lua",
       "Catálogo de crochet con React, Vite y Tailwind CSS; filtros por categoría y cotización por WhatsApp. Desplegado en Netlify.": "Crochet catalog built with React, Vite, and Tailwind CSS; category filters and WhatsApp quotes. Deployed on Netlify.",
-      "Ver sitio": "View site",
-      "¿Tienes una vacante o un proyecto en mente? Hablemos.": "Have a vacancy or a project in mind? Let's talk.",
+      "Ver sitio": "View site", "Ver sitio (Manualidades Lua, pestaña nueva)": "View site (Manualidades Lua, new tab)",
+      "¿Tienes una vacante o un proyecto en mente? Escríbeme por correo o WhatsApp.": "Have a vacancy or a project in mind? Email me or message me on WhatsApp.",
       "Interfaz de EntrevistaLab, simulador de entrevistas técnicas": "EntrevistaLab interface, technical interview simulator",
-      "Ver insignia AWS Academy Cloud Foundations": "View AWS Academy Cloud Foundations badge",
+      "Ver insignia AWS (AWS Academy Cloud Foundations)": "View AWS badge (AWS Academy Cloud Foundations)",
       "Habilidades y herramientas": "Skills & Tools", "Herramientas y despliegue": "Tools & Deployment", "Docker (uso personal)": "Docker (personal use)", "Español nativo": "Native Spanish", "Inglés B2": "English B2",
-      "MySQL (formación)": "MySQL (coursework)", "PostgreSQL (formación)": "PostgreSQL (coursework)", "n8n (formación)": "n8n (coursework)", "Crear un shooter arcade en el navegador sin librerías externas de juego.": "Building an arcade shooter in the browser without external game libraries.", "Programé el motor del juego, la detección de colisiones AABB propia y una dificultad que se adapta durante la partida.": "I programmed the game engine, custom AABB collision detection, and difficulty that adapts during play.", 
-"Estudiante de Ingeniería en TIC. Construyo aplicaciones web, redes e IA aplicada.": "ICT Engineering student. I build web applications, networking, and applied AI.", "Estudio Ingeniería en TIC en el Instituto Tecnológico de Pachuca (egreso 2027). Trabajo frontend, backend y redes; integro IA cuando aporta.": "I study ICT Engineering at Instituto Tecnológico de Pachuca (class of 2027). I work across frontend, backend, and networking; I integrate AI where it helps.", "IA aplicada · Web": "Applied AI · Web", "Redes · PWA": "Networking · PWA", "Investigación · IA": "Research · AI", "Juego · Canvas": "Game · Canvas", "Título técnico": "Technical degree", "Otro proyecto": "Another project", "Idiomas": "Languages", "Ver el código de EntrevistaLab en GitHub": "View the EntrevistaLab source code on GitHub", 
+      "MySQL (formación)": "MySQL (coursework)", "PostgreSQL (formación)": "PostgreSQL (coursework)", "n8n (formación)": "n8n (coursework)", "Programar un juego completo en el navegador sin motores ni librerías externas que resuelvan el bucle, las colisiones o la dificultad.": "Building a complete browser game without external engines or libraries handling the loop, collisions, or difficulty.", "Programé el motor del juego, la detección de colisiones AABB propia y una dificultad que se adapta durante la partida.": "I programmed the game engine, custom AABB collision detection, and difficulty that adapts during play.", 
+"Estudiante de Ingeniería en TIC. Construyo aplicaciones web, redes e IA aplicada.": "ICT Engineering student. I build web applications, networking, and applied AI.", "Estudio Ingeniería en TIC en el Instituto Tecnológico de Pachuca (egreso 2027). Trabajo frontend, backend y redes; integro IA cuando aporta valor.": "I study ICT Engineering at Instituto Tecnológico de Pachuca (class of 2027). I work across frontend, backend, and networking; I integrate AI where it adds value.", "IA aplicada · Web": "Applied AI · Web", "Redes · PWA": "Networking · PWA", "Investigación · IA": "Research · AI", "Juego · Canvas": "Game · Canvas", "Título técnico": "Technical degree", "Otro proyecto": "Another project", "Idiomas": "Languages", "Ver el código de EntrevistaLab en GitHub": "View the EntrevistaLab source code on GitHub", 
     }));
     this.attributes = ["aria-label", "title", "placeholder", "alt"];
     this.originalNodes = new Map();
@@ -84,7 +82,7 @@ Portfolio.Language = class {
       const original = node.nodeValue;
       if (this.translations.has(original.trim())) this.originalNodes.set(node, original);
     }
-    document.querySelectorAll("[aria-label],[title],[placeholder]").forEach((el) => {
+    document.querySelectorAll("[aria-label],[title],[placeholder],[alt]").forEach((el) => {
       const saved = {};
       this.attributes.forEach((attr) => { if (el.hasAttribute(attr)) saved[attr] = el.getAttribute(attr); });
       this.originalAttrs.set(el, saved);
@@ -115,7 +113,7 @@ Portfolio.Language = class {
       if (heading.dataset.split) this.textSplit.refresh(heading, translated);
       else heading.textContent = translated;
     });
-    document.querySelectorAll("[aria-label],[title],[placeholder]").forEach((el) => {
+    document.querySelectorAll("[aria-label],[title],[placeholder],[alt]").forEach((el) => {
       const saved = this.originalAttrs.get(el);
       if (!saved) return;
       this.attributes.forEach((attr) => { if (saved[attr]) el.setAttribute(attr, this.t(saved[attr])); });
@@ -140,7 +138,7 @@ Portfolio.Language = class {
     if (this.button) {
       this.button.textContent = this.current === "es" ? "EN" : "ES";
       this.button.lang = this.current === "es" ? "en" : "es";
-      const label = this.current === "es" ? "Cambiar idioma a inglés" : "Switch language to Spanish";
+      const label = this.current === "es" ? "Cambiar idioma a inglés (EN)" : "Switch language to Spanish (ES)";
       this.button.setAttribute("aria-label", label);
       this.button.title = label;
     }
