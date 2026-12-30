@@ -81,7 +81,7 @@ portfolio/
                       clic fuera, salida del puntero o scroll.
                       Acciones: idioma ES/EN, tema y hamburguesa (móvil).
                       Sin CTA en la nav.
-1. HERO (#inicio)    -> disponibilidad, título (se divide palabra por
+1. HERO (#inicio)    -> título (se divide palabra por
                       palabra), subtítulo, CTA "Ver mis proyectos" y
                       "Hablemos", isla voxel decorativa + sombra.
 2. PROYECTOS         -> 4 tarjetas principales con portada y caso de
