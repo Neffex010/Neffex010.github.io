@@ -29,7 +29,6 @@
      15. Cursor personalizado + magnético
      16. Accesibilidad / reduced motion / responsive gating
      17. Voxel Hero (isla, fondo reactivo al scroll)
-     18. Command Palette (Ctrl+K)
    ============================================================ */
 
 /* ------------------------------------------------------------
@@ -2085,56 +2084,4 @@ html[data-theme="dark"] .voxel-sky__cloud { opacity: 0.32; }
 
 @media (max-width: 560px) {
   .voxel-sky__cloud--b { display: none; }
-}
-
-/* ============================================================
-   18. COMMAND PALETTE (Ctrl+K) - brutalista, sin blur
-   ------------------------------------------------------------ */
-.palette-trigger{
-  display:inline-flex; align-items:center; justify-content:center;
-  width:40px; height:40px; padding:0; margin-left:.15rem;
-  background:var(--c-surface); color:var(--c-text);
-  border:2px solid var(--c-text); box-shadow:var(--shadow-brutal-sm);
-  cursor:pointer; transition:transform var(--t), background-color var(--t), color var(--t);
-}
-.palette-trigger svg{ width:18px; height:18px; }
-.has-hover .palette-trigger:hover{ transform:translate(-2px,-2px); background:var(--c-accent); color:var(--c-on-accent); }
-.palette-trigger:active{ transform:translate(2px,2px); box-shadow:1px 1px 0 var(--c-shadow); }
-
-html.is-palette-open{ overflow:hidden; padding-right:var(--palette-gutter,0px); }
-.palette{
-  width:min(720px, calc(100vw - 2rem)); max-width:720px; padding:0; margin:8vh auto auto;
-  border:2px solid var(--c-text); background:var(--c-surface); color:var(--c-text);
-  box-shadow:10px 10px 0 var(--c-shadow);
-}
-.palette::backdrop{ background:rgba(0,0,0,.45); }
-.palette__panel{ display:flex; flex-direction:column; }
-.palette__search{
-  display:flex; align-items:center; gap:.75rem; padding:1rem 1rem;
-  border-bottom:2px solid var(--c-text);
-}
-.palette__search-icon{ width:18px; height:18px; flex:0 0 auto; color:var(--c-text-2); }
-.palette__input{
-  flex:1; min-width:0; border:0; outline:0; background:transparent; color:var(--c-text);
-  font:500 1rem/1.4 var(--font-display);
-}
-.palette__input::placeholder{ color:var(--c-text-2); }
-.palette__key{ font:600 .62rem/1 var(--font-mono); padding:.28rem .4rem; border:1px solid var(--c-line); color:var(--c-text-2); background:var(--c-surface); }
-.palette__list{ list-style:none; margin:0; padding:.5rem; max-height:min(52vh, 420px); overflow:auto; }
-.palette__item{
-  display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:.75rem;
-  padding:.8rem .75rem; cursor:pointer; border:1px solid transparent;
-}
-.palette__item.is-active, .palette__item:hover{ background:color-mix(in srgb, var(--c-accent) 12%, transparent); border-color:var(--c-line); }
-.palette__kind{ font:600 .62rem/1.2 var(--font-mono); letter-spacing:.08em; text-transform:uppercase; color:var(--c-text-2); min-width:4.8rem; }
-.palette__label{ font:500 .95rem/1.3 var(--font-display); }
-.palette__arrow{ color:var(--c-text-2); font-family:var(--font-mono); }
-.palette__empty{ margin:0; padding:1rem 1.1rem; color:var(--c-text-2); font:.9rem/1.5 var(--font-display); border-top:1px solid var(--c-line); }
-.palette__foot{
-  display:flex; flex-wrap:wrap; gap:.9rem 1.2rem; padding:.75rem 1rem;
-  border-top:1px solid var(--c-line); color:var(--c-text-2); font:500 .72rem/1.4 var(--font-mono);
-}
-.palette__foot kbd{ font:600 .62rem/1 var(--font-mono); padding:.18rem .35rem; border:1px solid var(--c-line); margin-right:.2rem; }
-@media (prefers-reduced-motion: reduce){
-  .palette-trigger{ transition:none; }
 }

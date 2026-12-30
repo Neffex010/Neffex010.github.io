@@ -16,7 +16,7 @@ Funciona abriendo index.html con doble clic (file://) o en cualquier
 hosting estático (GitHub Pages, Netlify, Vercel).
 Incluye dirección visual "Voxel Hero" (isla pixel-art, favicon y
 fondo reactivo al scroll), toggle de idioma ES/EN (localStorage),
-tema claro/oscuro, buscador (Ctrl+K) y CV en HTML/PDF.
+tema claro/oscuro y CV en HTML/PDF.
 
 Reglas de diseño (NO las rompas):
   - Un solo easing: cubic-bezier(0.16, 1, 0.3, 1)  (var: --ease)
@@ -63,7 +63,6 @@ portfolio/
 │  ├─ timeline.js      Línea que se dibuja en Experiencia y Formación
 │  ├─ intro.js         Entrada del hero (divide título + is-loaded)
 │  ├─ i18n.js          Toggle de idioma ES/EN con diccionario y CV por idioma
-│  ├─ palette.js       Buscador Command Palette (Ctrl+K, lupa o "/")
 │  └─ app.js           Bootstrap: instancia todo (App.init)
 ├─ sitemap.xml         URLs públicas del sitio y los CV
 ├─ robots.txt
@@ -80,9 +79,8 @@ portfolio/
                       (+) con popover alineado a la derecha (bio breve +
                       "Ver mi CV" según idioma). Se cierra con Escape,
                       clic fuera, salida del puntero o scroll.
-                      Acciones: buscador (lupa, visible también en móvil),
-                      idioma ES/EN, tema y hamburguesa (móvil).
-                      Sin CTA en la nav. En móvil el menú no duplica "Buscar".
+                      Acciones: idioma ES/EN, tema y hamburguesa (móvil).
+                      Sin CTA ni buscador en la nav.
 1. HERO (#inicio)    -> disponibilidad, título (se divide palabra por
                       palabra), subtítulo, CTA "Ver mis proyectos" y
                       "Hablemos", isla voxel decorativa + sombra.
@@ -113,9 +111,6 @@ portfolio/
 Nuevas secciones se agregan dentro de <main>, con <section id="...">
 y un <li><a href="#..."> en la nav. El scroll-spy y los reveals se
 encargan solos siempre que el id exista y exista el enlace.
-El buscador se construye en js/palette.js: si añades una sección o
-proyecto, agrégalo también en buildItems() para que sea localizable.
-
 Página 404: 404.html es independiente (estilos propios y la isla
 voxel); no carga los módulos de index.html.
 
@@ -140,7 +135,6 @@ Bloques del archivo (comentarios numerados en styles.css):
   15 Cursor personalizado + magnético
   16 Accesibilidad / reduced motion / responsive (breakpoints 767/899/900)
   17 Voxel Hero              (isla, favicon visual, fondo reactivo al scroll)
-  18 Command Palette         (Ctrl+K, sin blur)
 
 Tokens de color (edítalos aquí para cambiar toda la identidad):
   --c-bg, --c-bg-alt, --c-surface, --c-text, --c-text-2,
@@ -183,8 +177,8 @@ Bootstrap (app.js -> Portfolio.App.init) crea las instancias en un
 orden pensado para sus dependencias:
   Theme -> Nav -> TextSplit -> Language -> Reveal -> Motion
   -> Cursor -> Tilt -> Voxel -> ScrollProgress -> Timeline
-  -> Intro -> Palette.
-Nav y Palette quedan expuestos como Portfolio.nav / Portfolio.palette.
+  -> Intro.
+Nav queda expuesto como Portfolio.nav.
 
 Dependencias que se pasan por constructor (inj. de dependencias):
   - textSplit -> Language (títulos), Reveal (títulos de sección)
@@ -211,10 +205,6 @@ Cómo funciona cada pieza:
     sobrias al clic y setupBackgroundScroll con data-depth: traslada
     las 7 piezas, añade sway por velocidad y mueve las 2 nubes fijas
     según el progreso de scroll. Todo con translate/opacity.
-  - Palette: dialog nativo con búsqueda filtrada de secciones,
-    proyectos (incluido Propina) y acciones (tema, idioma, CV, correo,
-    WhatsApp, GitHub, LinkedIn); atajo Ctrl+K / Cmd+K, "/" o lupa del
-    header, navegación con flechas/Enter, cierre con Esc.
   - Intro: añade body.is-loaded (el CSS dispara la animación del hero)
     y divide el título palabra por palabra.
   - Cursor: dot + ring sobre el navegador; targets magnéticos.
@@ -231,8 +221,8 @@ Cada gate respeta prefers-reduced-motion:
     reducido.
   - El HTML mantiene aria-labels (títulos divididos conservan el texto
     original en aria-label), aria-expanded en el popover "Sobre mí"
-    y en la hamburguesa, aria-pressed en el toggle de tema, roles y
-    foco gestionado en el popover y en el dialog del buscador.
+    y en la hamburguesa, aria-pressed en el toggle de tema, y foco
+    gestionado en el popover "Sobre mí".
 
 --------------------------------------------------------------------
 6) CÓMO CAMBIAR COSAS COMUNES (recetas rápidas)
@@ -253,14 +243,12 @@ Añadir un PROYECTO con portada:
      "Código".
   4) La rejilla .projects__grid es de 2 columnas desde 620px; con 4
      tarjetas queda equilibrada. Añade de 2 en 2 o ajusta styles.css.
-  5) Añadirlo también en js/palette.js -> buildItems() (projects).
 
 Añadir un PROYECTO compacto (sin portada):
   1) index.html -> .projects__more-list -> copiar un
      <li class="mini-project">
   2) Título, descripción de una línea y enlaces Demo/Código con
      aria-label (hay varios "Demo" en la página).
-  3) Añadirlo en js/palette.js -> buildItems() (projects).
 
 Añadir una HABILIDAD:
   - index.html -> .skills__groups -> .skills__tags -> copiar un <span class="skill-tag">
@@ -272,7 +260,6 @@ Añadir una SECCIÓN completa:
   1) index.html: <section id="nueva">
   2) Nav: <li><a href="#nueva">
   3) Estilos en styles.css (usa el patrón de otra sección).
-  4) Buscador: añadirla en js/palette.js -> buildItems() (sections).
   El scroll-spy y los reveals lo detectan automáticamente.
 
 Añadir un MÓDULO JS (nuevo efecto):
@@ -288,7 +275,6 @@ Quitar un efecto (sin romper nada):
 Idioma (ES/EN):
   - Cualquier texto visible nuevo debe tener su par en el diccionario
     de js/i18n.js (clave = texto exacto en español).
-  - El buscador (palette.js) tiene sus propios strings en strings(lang).
 
 --------------------------------------------------------------------
 7) GOTCHAS Y REGLAS QUE EVITAN BUGS
@@ -328,8 +314,8 @@ Consejos:
   - Publicación: push a main dispara GitHub Pages (la rama sirve la raíz).
   - El contacto es directo por correo (mailto:) y WhatsApp; no hay
     formulario ni backend.
-  - El CV se enlaza por idioma desde el popover y el buscador; si
-    renombras archivos en cv/, actualiza js/i18n.js y js/palette.js.
+  - El CV se enlaza por idioma desde el popover; si renombras
+    archivos en cv/, actualiza js/i18n.js.
 
 --------------------------------------------------------------------
 9) HOJA DE RUTA SUGERIDA PARA ESCALAR
@@ -338,7 +324,7 @@ Consejos:
   - [Hecho] Tarjetas destacadas + casos de estudio + SEO/OG.
   - [Hecho] Toggle de idioma ES/EN en el portafolio.
   - [Hecho] Dirección visual Voxel Hero + fondo reactivo al scroll.
-  - [Hecho] Buscador Command Palette (Ctrl+K) y popover "Sobre mí".
+  - [Hecho] Popover "Sobre mí" con acceso al CV bilingüe.
   - Pendiente: testimonios/referencias de clientes o profesores.
   - Pendiente: preview en video/GIF de cada demo al hover.
   - Migrar a ES Modules cuando decidas añadir un bundler.

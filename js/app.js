@@ -5,7 +5,7 @@
    ES para funcionar también vía file://):
 
    core → theme → nav → split → reveal → motion → cursor → tilt →
-   voxel → progress → timeline → intro → i18n → palette → app
+   voxel → progress → timeline → intro → i18n → app
 
    Cada clase define un único init(); esta clase solo las
    instancia en el orden correcto según sus dependencias.
@@ -55,10 +55,6 @@ Portfolio.App = class {
 
     const intro = new Portfolio.Intro({ textSplit });
     intro.init();
-
-    const palette = new Portfolio.Palette();
-    palette.init();
-    Portfolio.palette = palette;
   }
 };
 
