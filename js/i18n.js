@@ -13,7 +13,7 @@ Portfolio.Language = class {
       "Proyecto para negocio local": "Local business project", 
       "Agente Investigador TIC": "IT Research Agent", 
       "Responde consultas TIC con búsqueda web y reportes con fuentes enlazadas.": "Answers ICT questions using web search and reports with linked sources.",
-      "Código": "Code", "Tecnologías utilizadas": "Technologies used", "Abrir la demo de EntrevistaLab": "Open the EntrevistaLab demo", "Abrir la demo de Net Tools Web": "Open the Net Tools Web demo", "Abrir la demo del Agente Investigador TIC": "Open the IT Research Agent demo", "Ver el código del Agente Investigador TIC en GitHub": "View the IT Research Agent source code on GitHub", 
+      "Código": "Code", "Rol y tecnologías": "Role and technologies", "Proyecto individual": "Solo project", "Abrir la demo de EntrevistaLab": "Open the EntrevistaLab demo", "Abrir la demo de Net Tools Web": "Open the Net Tools Web demo", "Abrir la demo del Agente Investigador TIC": "Open the IT Research Agent demo", "Ver el código del Agente Investigador TIC en GitHub": "View the IT Research Agent source code on GitHub", 
       "Abrir la demo de Galactic Swarm": "Open the Galactic Swarm demo", "Ver el código de Galactic Swarm en GitHub": "View the Galactic Swarm source code on GitHub", "Ver el código de Net Tools Web en GitHub": "View Net Tools Web source code on GitHub",
       "Galactic Swarm, videojuego arcade hecho con Canvas 2D": "Galactic Swarm, arcade game built with Canvas 2D", "Shooter arcade con motor propio, 10 niveles y dificultad adaptativa.": "Arcade shooter with a custom engine, 10 levels, and adaptive difficulty.", "Net Tools Web — Herramientas para técnicos de redes": "Net Tools Web — Tools for network technicians", "Panel de Net Tools Web para inventario y diagnóstico de redes": "Net Tools Web panel for network inventory and diagnostics", "Inventario de redes, diagnóstico de enlace y planos; PWA sin conexión con 37 pruebas automatizadas.": "Network inventory, link diagnostics, and floor plans; offline PWA with 37 automated tests.", "Abrir la demo de Propina": "Open the Propina demo", "Ver el código de Propina en GitHub": "View the Propina source code on GitHub",
       "Calculadora de propinas PWA con reparto desigual, redondeo y recibo en PNG; funciona sin conexión.": "PWA tip calculator with uneven split, rounding, and PNG receipt; works offline.",
@@ -31,8 +31,8 @@ Portfolio.Language = class {
       "Experiencia": "Experience",
       
       "EntrevistaLab — Simulador de entrevistas técnicas": "EntrevistaLab — Technical Interview Simulator",
-      "Simula entrevistas para 15 perfiles en 9 sectores, evalúa cada respuesta y exporta un informe PDF.": "Simulates interviews for 15 profiles across 9 sectors, evaluates each answer, and exports a PDF report.",
-      "Ver mi CV": "View my resume", "Ver mi CV (pestaña nueva)": "View my resume (new tab)",
+      "Simula entrevistas para 15 perfiles en 9 sectores sin registro, evalúa cada respuesta y exporta un informe PDF.": "Simulates interviews for 15 profiles across 9 sectors with no sign-up, evaluates each answer, and exports a PDF report.",
+      "Ver mi CV": "View my resume", "Ver mi CV (pestaña nueva)": "View my resume (new tab)", "Descargar mi CV en PDF (pestaña nueva)": "Download my resume as PDF (new tab)",
       "Staff — Robotec y Hackatec": "Staff — Robotec and Hackatec", "2025 – 2026": "2025 - 2026", "Apoyo como parte del staff en Robotec 2026 y Hackatec 2025.": "Supported Robotec 2026 and Hackatec 2025 as part of the staff.",
       "Enero – junio 2026": "January - June 2026",
       "Servicio social — Soporte técnico": "Social Service - Technical Support",
@@ -42,7 +42,7 @@ Portfolio.Language = class {
       "Desarrollador frontend — Manualidades Lua": "Frontend Developer - Manualidades Lua",
       "Catálogo de crochet con React, Vite y Tailwind CSS; filtros por categoría y cotización por WhatsApp. Desplegado en Netlify.": "Crochet catalog built with React, Vite, and Tailwind CSS; category filters and WhatsApp quotes. Deployed on Netlify.",
       "Ver sitio": "View site", "Ver sitio (Manualidades Lua, pestaña nueva)": "View site (Manualidades Lua, new tab)",
-      "¿Tienes una vacante o un proyecto en mente?": "Have a vacancy or a project in mind?",
+      "¿Tienes una vacante o un proyecto en mente?": "Have a vacancy or a project in mind?", "Pachuca, Hidalgo, México · Disponible para prácticas y empleo junior (remoto o híbrido)": "Pachuca, Hidalgo, Mexico · Available for internships and junior roles (remote or hybrid)",
       "Interfaz de EntrevistaLab, simulador de entrevistas técnicas": "EntrevistaLab interface, technical interview simulator",
       "Ver insignia AWS (AWS Academy Cloud Foundations)": "View AWS badge (AWS Academy Cloud Foundations)",
       "Herramientas y despliegue": "Tools & Deployment", "Docker (uso personal)": "Docker (personal use)", "Español nativo": "Native Spanish", "Inglés B2": "English B2",
@@ -111,13 +111,21 @@ Portfolio.Language = class {
       if (!saved) return;
       this.attributes.forEach((attr) => { if (saved[attr]) el.setAttribute(attr, this.t(saved[attr])); });
     });
-    // Los enlaces al CV (popover "Sobre mí" y contacto) abren la versión del idioma activo.
+    // Los enlaces al CV (popover y contacto) abren la versión del idioma activo; el PDF también.
     document.querySelectorAll(".about-pop__link, .social__link--cv").forEach((cvLink) => {
       cvLink.setAttribute(
         "href",
         this.current === "en"
           ? "./cv/Luis-Enrique-Cabrera-Garcia-CV-EN.html"
           : "./cv/Luis-Enrique-Cabrera-Garcia-CV.html"
+      );
+    });
+    document.querySelectorAll(".social__link--cv-pdf").forEach((pdfLink) => {
+      pdfLink.setAttribute(
+        "href",
+        this.current === "en"
+          ? "./cv/Luis-Enrique-Cabrera-Garcia-CV-EN.pdf"
+          : "./cv/Luis-Enrique-Cabrera-Garcia-CV.pdf"
       );
     });
     this.originalMeta.forEach(({ el, value }, key) => {

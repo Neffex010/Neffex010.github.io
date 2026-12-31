@@ -1443,6 +1443,16 @@ img.is-broken { opacity: 0; }
   margin-inline: auto;
 }
 
+.contact__meta {
+  text-align: center;
+  color: var(--c-text-2);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  max-width: 64ch;
+  margin: -0.35rem auto 0.85rem;
+}
+
 .contact__grid {
   display: flex;
   flex-direction: column;
@@ -1513,10 +1523,6 @@ img.is-broken { opacity: 0; }
     gap: 0.1rem 1.6rem;
   }
 
-  .social__link--cv {
-    grid-column: 1 / -1;
-    justify-self: center;
-  }
 }
 
 /* Confort táctil en móvil: área ≥44px en enlaces inline */
