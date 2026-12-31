@@ -27,7 +27,7 @@ Portfolio.Language = class {
       
       "Estudios": "Education", "Certificaciones": "Certifications",
       "Correo": "Email", "Enviar un correo electrónico": "Send an email", "Contactar por WhatsApp al +52 771 776 1908 (pestaña nueva)": "Contact me on WhatsApp at +52 771 776 1908 (new tab)", "Ver perfil de LinkedIn (pestaña nueva)": "View LinkedIn profile (new tab)", "↑ Volver arriba": "↑ Back to top", "Abrir menú": "Open menu", "Cerrar menú": "Close menu", "Cambiar tema": "Toggle theme",
-      "Saltar al contenido": "Skip to content", "GitHub (pestaña nueva)": "GitHub (new tab)", "Ver todos los repositorios en GitHub": "View all repositories on GitHub", "Ver todos los repositorios en GitHub (pestaña nueva)": "View all repositories on GitHub (new tab)",
+      "Saltar al contenido": "Skip to content", "GitHub (pestaña nueva)": "GitHub (new tab)",
       "Experiencia": "Experience",
       
       "EntrevistaLab — Simulador de entrevistas técnicas": "EntrevistaLab — Technical Interview Simulator",

@@ -90,7 +90,7 @@ portfolio/
                       descripción, tags y Demo/Código: EntrevistaLab,
                       Net Tools Web, Agente Investigador TIC y Galactic
                       Swarm + proyectos compactos en "Más proyectos"
-                      (Propina) y enlace a todos los repositorios de GitHub.
+                      (Propina).
 3. EXPERIENCIA       -> timeline "Experiencia": servicio social en
                       Sistemas, desarrollo frontend de Manualidades Lua
                       y staff en Robotec 2026 y Hackatec (rejilla en
