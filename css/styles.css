@@ -31,6 +31,43 @@
      16. Voxel Hero (isla, fondo reactivo al scroll)
    ============================================================ */
 
+/* Tipografías autoalojadas (SIL OFL 1.1) */
+@font-face {
+  font-family: "Inter Tight";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/inter-tight-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Inter Tight";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/inter-tight-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/jetbrains-mono-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/jetbrains-mono-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* ------------------------------------------------------------
    1. TOKENS + TEMAS
    ------------------------------------------------------------ */
@@ -1300,6 +1337,36 @@ img.is-broken { opacity: 0; }
   border-bottom-color: var(--c-accent);
 }
 
+.projects__all {
+  margin-top: 0.85rem;
+  text-align: center;
+}
+
+.projects__all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding-bottom: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-text-2);
+  border-bottom: 2px solid transparent;
+  transition: color 0.3s var(--ease), border-color 0.3s var(--ease);
+}
+
+.projects__all-link svg {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+
+.has-hover .projects__all-link:hover {
+  color: var(--c-accent);
+  border-bottom-color: var(--c-accent);
+}
+
 @media (max-width: 640px) {
   .projects__more-list { grid-template-columns: 1fr; }
   .mini-project {
@@ -1523,11 +1590,16 @@ img.is-broken { opacity: 0; }
     gap: 0.1rem 1.6rem;
   }
 
+  .social__link--cv {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
 }
 
 /* Confort táctil en móvil: área ≥44px en enlaces inline */
 @media (max-width: 768px) {
   .social__link,
+  .projects__all-link,
   .footer__top {
     padding-block: 0.7rem;
     min-height: 44px;

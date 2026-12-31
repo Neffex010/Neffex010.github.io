@@ -13,13 +13,14 @@
   <!-- Recursos críticos del hero: isla voxel (clara/oscura) y fuentes variables -->
   <link rel="preload" href="assets/mc-island.svg" as="image" type="image/svg+xml" fetchpriority="high">
   <link rel="preload" href="assets/mc-island-dark.svg" as="image" type="image/svg+xml" media="(prefers-color-scheme: dark)">
-  <link rel="preload" href="https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsH8ag.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Vista previa al compartir (Open Graph / Twitter) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Portafolio — Luis Enrique Cabrera García">
   <meta property="og:locale" content="es_MX">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:url" content="https://neffex010.github.io/">
   <meta property="og:title" content="Luis Enrique Cabrera García — Ingeniería en TIC y desarrollo de software">
   <meta property="og:description"
@@ -62,6 +63,8 @@
           "@type": "EducationalOccupationalCredential",
           "name": "AI Foundations",
           "credentialCategory": "certificate",
+          "dateCreated": "2026-12",
+          "expires": "2027-06",
           "recognizedBy": { "@type": "Organization", "name": "OpenAI" },
           "url": "https://oaiacademy.credential.net/434bdf95-1fdb-47d8-b024-9da64d7fc105#acc.LXfQeiYW"
         },
@@ -69,6 +72,7 @@
           "@type": "EducationalOccupationalCredential",
           "name": "AWS Academy — Cloud Foundations",
           "credentialCategory": "certificate",
+          "dateCreated": "2024-09-05",
           "recognizedBy": { "@type": "Organization", "name": "Amazon Web Services" },
           "url": "https://www.credly.com/badges/41ce684e-a128-4d86-81a2-b97dbd1663a6/linked_in_profile"
         },
@@ -76,6 +80,7 @@
           "@type": "EducationalOccupationalCredential",
           "name": "Finder",
           "credentialCategory": "certificate",
+          "dateCreated": "2026-06-17",
           "recognizedBy": { "@type": "Organization", "name": "Capacítate para el Empleo · Fundación Carlos Slim" },
           "url": "https://capacitateparaelempleo.org/verifica/9dcaa67b-49fc-4219-bc91-9b83ff80f74e/1ec427d5-b4ac-42ba-a4d5-bb040e28113d"
         }
@@ -114,11 +119,8 @@
     })();
   </script>
   <link rel="icon" type="image/svg+xml" href="assets/mc-grass-block.svg">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <meta name="theme-color" content="#ffffff">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 
@@ -262,7 +264,7 @@
               </div>
               <div class="project-card__links">
                 <a href="https://neffex010.github.io/SimuladorEntrevistas/" class="btn btn--small" target="_blank"
-                  rel="noopener noreferrer" title="Abrir la demo de EntrevistaLab" aria-label="Abrir la demo de EntrevistaLab">Demo<span class="btn__icon"
+                  rel="noopener noreferrer" title="Abrir la demo de EntrevistaLab (pestaña nueva)" aria-label="Abrir la demo de EntrevistaLab (pestaña nueva)">Demo<span class="btn__icon"
                     aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                       stroke-linecap="round" stroke-linejoin="round">
@@ -270,7 +272,7 @@
                     </svg>
                   </span></a>
                 <a href="https://github.com/Neffex010/SimuladorEntrevistas" class="btn btn--small btn--ghost"
-                  target="_blank" rel="noopener noreferrer" title="Ver el código de EntrevistaLab en GitHub" aria-label="Ver el código de EntrevistaLab en GitHub">Código<span class="btn__icon"
+                  target="_blank" rel="noopener noreferrer" title="Ver el código de EntrevistaLab en GitHub (pestaña nueva)" aria-label="Ver el código de EntrevistaLab en GitHub (pestaña nueva)">Código<span class="btn__icon"
                     aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="currentColor">
                       <path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.24 1.15-3.03-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.23 2.7.11 2.98.72.79 1.15 1.8 1.15 3.03 0 4.32-2.63 5.28-5.13 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" />
@@ -295,8 +297,8 @@
                 <span>Proyecto individual</span><span>JavaScript</span><span>Canvas 2D</span>
               </div>
               <div class="project-card__links">
-                <a href="https://neffex010.github.io/net-tools-web/" class="btn btn--small" target="_blank" rel="noopener noreferrer" title="Abrir la demo de Net Tools Web" aria-label="Abrir la demo de Net Tools Web">Demo<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M21 14v7H3V3h7" /></svg></span></a>
-                <a href="https://github.com/Neffex010/net-tools-web" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" title="Ver el código de Net Tools Web en GitHub" aria-label="Ver el código de Net Tools Web en GitHub">Código<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.24 1.15-3.03-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.23 2.7.11 2.98.72.79.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" /></svg></span></a>
+                <a href="https://neffex010.github.io/net-tools-web/" class="btn btn--small" target="_blank" rel="noopener noreferrer" title="Abrir la demo de Net Tools Web (pestaña nueva)" aria-label="Abrir la demo de Net Tools Web (pestaña nueva)">Demo<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M21 14v7H3V3h7" /></svg></span></a>
+                <a href="https://github.com/Neffex010/net-tools-web" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" title="Ver el código de Net Tools Web en GitHub (pestaña nueva)" aria-label="Ver el código de Net Tools Web en GitHub (pestaña nueva)">Código<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.24 1.15-3.03-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.23 2.7.11 2.98.72.79.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" /></svg></span></a>
               </div>
 
             </div>
@@ -307,19 +309,19 @@
               <picture>
                 <source srcset="./assets/agente-buscador.webp" type="image/webp">
                 <img src="./assets/agente-buscador.jpg"
-                alt="Portada del Agente Investigador que busca y contrasta fuentes sobre temas TIC"
+                alt="Portada del Agente Investigador con búsqueda web y fuentes enlazadas"
                 width="1280" height="800" loading="lazy" decoding="async">
               </picture>
             </div>
             <div class="project-card__body">
               <h3 class="project-card__title">Agente Investigador TIC</h3>
-              <p class="project-card__desc">Responde consultas TIC con búsqueda web y reportes con fuentes enlazadas.</p>
+              <p class="project-card__desc">Investiga cualquier tema académico con búsqueda web en vivo: reportes en streaming y fuentes reales enlazadas.</p>
               <div class="project-card__tech" role="group" aria-label="Rol y tecnologías">
                 <span>Proyecto individual</span><span>Python</span><span>Flask</span><span>OpenAI API</span><span>Vercel</span>
               </div>
               <div class="project-card__links">
                 <a href="https://agente-investigador-tic-gules.vercel.app/" class="btn btn--small" target="_blank"
-                  rel="noopener noreferrer" title="Abrir la demo del Agente Investigador TIC" aria-label="Abrir la demo del Agente Investigador TIC">Demo<span
+                  rel="noopener noreferrer" title="Abrir la demo del Agente Investigador TIC (pestaña nueva)" aria-label="Abrir la demo del Agente Investigador TIC (pestaña nueva)">Demo<span
                     class="btn__icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                       stroke-linecap="round" stroke-linejoin="round">
@@ -328,7 +330,7 @@
                   </span></a>
                 <a href="https://github.com/Neffex010/agente-investigador-tic"
                   class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer"
-                  title="Ver el código del Agente Investigador TIC en GitHub" aria-label="Ver el código del Agente Investigador TIC en GitHub">Código<span class="btn__icon"
+                  title="Ver el código del Agente Investigador TIC en GitHub (pestaña nueva)" aria-label="Ver el código del Agente Investigador TIC en GitHub (pestaña nueva)">Código<span class="btn__icon"
                     aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="currentColor">
                       <path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.24 1.15-3.03-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.23 2.7.11 2.98.72.79 1.15 1.8 1.15 3.03 0 4.32-2.63 5.28-5.13 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" />
@@ -348,13 +350,13 @@
             </div>
             <div class="project-card__body">
               <h3 class="project-card__title">Galactic Swarm</h3>
-              <p class="project-card__desc">Shooter arcade con motor propio, 10 niveles y dificultad adaptativa.</p>
+              <p class="project-card__desc">Shooter arcade con motor propio sin librerías externas, 10 niveles, jefe de 3 fases y audio procedural; dificultad adaptativa.</p>
               <div class="project-card__tech" role="group" aria-label="Rol y tecnologías">
                 <span>Proyecto individual</span><span>JavaScript</span><span>Canvas 2D</span>
               </div>
               <div class="project-card__links">
-                <a href="https://neffex010.github.io/Galactic-Swarm/" class="btn btn--small" target="_blank" rel="noopener noreferrer" title="Abrir la demo de Galactic Swarm" aria-label="Abrir la demo de Galactic Swarm">Demo<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M21 14v7H3V3h7" /></svg></span></a>
-                <a href="https://github.com/Neffex010/Galactic-Swarm" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" title="Ver el código de Galactic Swarm en GitHub" aria-label="Ver el código de Galactic Swarm en GitHub">Código<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.24 1.15-3.03-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.23 2.7.11 2.98.72.79.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" /></svg></span></a>
+                <a href="https://neffex010.github.io/Galactic-Swarm/" class="btn btn--small" target="_blank" rel="noopener noreferrer" title="Abrir la demo de Galactic Swarm (pestaña nueva)" aria-label="Abrir la demo de Galactic Swarm (pestaña nueva)">Demo<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M21 14v7H3V3h7" /></svg></span></a>
+                <a href="https://github.com/Neffex010/Galactic-Swarm" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer" title="Ver el código de Galactic Swarm en GitHub (pestaña nueva)" aria-label="Ver el código de Galactic Swarm en GitHub (pestaña nueva)">Código<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.24 1.15-3.03-.12-.28-.51-1.43.11-2.98 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.62 1.55.23 2.7.11 2.98.72.79.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" /></svg></span></a>
               </div>
 
             </div>
@@ -363,7 +365,7 @@
         </div>
 
         <div class="projects__more">
-          <h3 class="projects__more-title">Otro proyecto</h3>
+          <h3 class="projects__more-title">Más proyectos</h3>
           <ul class="projects__more-list">
             <li class="mini-project">
               <div>
@@ -372,7 +374,7 @@
               </div>
               <div class="mini-project__links">
                 <a class="mini-project__link" href="https://neffex010.github.io/propina/" target="_blank"
-                  rel="noopener noreferrer" aria-label="Abrir la demo de Propina">
+                  rel="noopener noreferrer" aria-label="Abrir la demo de Propina (pestaña nueva)">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M14 3h7v7M10 14 21 3M21 14v7H3V3h7" />
@@ -380,7 +382,7 @@
                   Demo
                 </a>
                 <a class="mini-project__link" href="https://github.com/Neffex010/propina" target="_blank"
-                  rel="noopener noreferrer" aria-label="Ver el código de Propina en GitHub">
+                  rel="noopener noreferrer" aria-label="Ver el código de Propina en GitHub (pestaña nueva)">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="m8 8-4 4 4 4m8-8 4 4-4 4m-2-11-4 14" />
@@ -391,6 +393,17 @@
             </li>
           </ul>
         </div>
+
+        <p class="projects__all">
+          <a class="projects__all-link" href="https://github.com/Neffex010?tab=repositories" target="_blank"
+            rel="noopener noreferrer" aria-label="Ver todos los repositorios en GitHub (pestaña nueva)">
+            Ver todos los repositorios en GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 3h7v7M10 14 21 3M21 14v7H3V3h7" />
+            </svg>
+          </a>
+        </p>
       </div>
     </section>
 
@@ -436,7 +449,8 @@
                   <p class="timeline__period">2025 – 2026
                   </p>
                   <h3 class="timeline__title">Staff — Robotec y Hackatec</h3>
-                  <p class="timeline__desc">Apoyo como parte del staff en Robotec 2026 y Hackatec 2025.</p>
+                  <p class="timeline__place">Instituto Tecnológico de Pachuca</p>
+                  <p class="timeline__desc">Logística, registro y apoyo a participantes como parte del staff en Robotec 2026 y Hackatec 2025.</p>
                 </div>
               </li>
             </ol>
@@ -492,7 +506,7 @@
                     </p>
                   </div>
                   <a class="btn btn--small btn--ghost" href="https://oaiacademy.credential.net/434bdf95-1fdb-47d8-b024-9da64d7fc105#acc.LXfQeiYW"
-                    target="_blank" rel="noopener noreferrer" aria-label="Ver credencial (OpenAI AI Foundations)">Ver credencial</a>
+                    target="_blank" rel="noopener noreferrer" aria-label="Ver credencial (OpenAI AI Foundations, pestaña nueva)">Ver credencial</a>
                 </div>
               </li>
               <li class="timeline__item cert-item">
@@ -502,10 +516,11 @@
                     <h4 class="cert-card__title">AWS Academy — Cloud Foundations</h4>
                     <p class="cert-card__meta">
                       <span class="cert-card__issuer">Amazon Web Services</span>
+                      <span class="cert-card__period">5 de septiembre de 2024 · Sin vencimiento</span>
                     </p>
                   </div>
                   <a class="btn btn--small btn--ghost" href="https://www.credly.com/badges/41ce684e-a128-4d86-81a2-b97dbd1663a6/linked_in_profile"
-                    target="_blank" rel="noopener noreferrer" aria-label="Ver insignia AWS (AWS Academy Cloud Foundations)">Ver insignia AWS</a>
+                    target="_blank" rel="noopener noreferrer" aria-label="Ver insignia AWS (AWS Academy Cloud Foundations, pestaña nueva)">Ver insignia AWS</a>
                 </div>
               </li>
               <li class="timeline__item cert-item">
@@ -519,7 +534,7 @@
                     </p>
                   </div>
                   <a class="btn btn--small btn--ghost" href="https://capacitateparaelempleo.org/verifica/9dcaa67b-49fc-4219-bc91-9b83ff80f74e/1ec427d5-b4ac-42ba-a4d5-bb040e28113d"
-                    target="_blank" rel="noopener noreferrer" aria-label="Ver constancia (Finder)">Ver constancia</a>
+                    target="_blank" rel="noopener noreferrer" aria-label="Ver constancia (Finder, pestaña nueva)">Ver constancia</a>
                 </div>
               </li>
             </ol>
@@ -583,7 +598,7 @@
       <div class="container">
         <h2 class="section__title">Contacto</h2>
         <p class="contact__intro">¿Tienes una vacante o un proyecto en mente?</p>
-        <p class="contact__meta">Pachuca, Hidalgo, México · Disponible para prácticas y empleo junior (remoto o híbrido)</p>
+        <p class="contact__meta">Pachuca, Hidalgo, México · Disponible para empleo junior presencial a partir de mi egreso (2027)</p>
 
         <div class="contact__grid">
           <div class="social">
@@ -597,7 +612,7 @@
               <span>Correo</span>
             </a>
             <a href="https://wa.me/527717761908" class="social__link" target="_blank"
-              rel="noopener noreferrer" aria-label="Contactar por WhatsApp al +52 771 776 1908">
+              rel="noopener noreferrer" aria-label="Contactar por WhatsApp al +52 771 776 1908 (pestaña nueva)">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 11.5a8.4 8.4 0 0 1-12.8 7.2L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5Z" />
@@ -605,7 +620,7 @@
               </svg>
               <span>WhatsApp</span>
             </a>
-            <a href="https://github.com/Neffex010" class="social__link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <a href="https://github.com/Neffex010" class="social__link" target="_blank" rel="noopener noreferrer" aria-label="GitHub (pestaña nueva)">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path
@@ -614,7 +629,7 @@
               <span>GitHub</span>
             </a>
             <a href="https://www.linkedin.com/in/luis-enrique-cabrera-garcia-a66113326/" class="social__link" target="_blank"
-              rel="noopener noreferrer" aria-label="Ver perfil de LinkedIn">
+              rel="noopener noreferrer" aria-label="Ver perfil de LinkedIn (pestaña nueva)">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="3" y="3" width="18" height="18" rx="2" />
@@ -630,16 +645,6 @@
                 <path d="M14 2v6h6M9 13h6M9 17h6" />
               </svg>
               <span>CV</span>
-            </a>
-            <a href="./cv/Luis-Enrique-Cabrera-Garcia-CV.pdf" class="social__link social__link--cv-pdf" target="_blank"
-              rel="noopener noreferrer" aria-label="Descargar mi CV en PDF (pestaña nueva)">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 3v12" />
-                <path d="m7 10 5 5 5-5" />
-                <path d="M5 21h14" />
-              </svg>
-              <span>PDF</span>
             </a>
           </div>
         </div>

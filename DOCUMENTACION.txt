@@ -36,8 +36,10 @@ portfolio/
 ├─ 404.html            Página 404 brutalista con la isla voxel
 ├─ assets/             Portadas optimizadas (.webp/.jpg): entrevistalab,
 │                      net-tools, agente-buscador, galactic-swarm,
-│                      og-cover.jpg (1200x630) y luis-enrique.jpg
-│                      (retrato, sin usar). Piezas voxel: mc-island*.svg,
+│                      og-cover.jpg (1200x630), luis-enrique.jpg
+│                      (retrato, sin usar), apple-touch-icon.png (180x180)
+│                      y fuentes autoalojadas en assets/fonts/. Piezas
+│                      voxel: mc-island*.svg,
 │                      mc-grass-block.svg, mc-bg-blocks*.svg,
 │                      mc-bg-cloud*.svg, mc-bg-islet*.svg.
 │                      Si falta una portada, el placeholder animado
@@ -87,8 +89,8 @@ portfolio/
 2. PROYECTOS         -> 4 tarjetas principales con portada,
                       descripción, tags y Demo/Código: EntrevistaLab,
                       Net Tools Web, Agente Investigador TIC y Galactic
-                      Swarm + proyectos compactos en "Otro proyecto"
-                      (Propina).
+                      Swarm + proyectos compactos en "Más proyectos"
+                      (Propina) y enlace a todos los repositorios de GitHub.
 3. EXPERIENCIA       -> timeline "Experiencia": servicio social en
                       Sistemas, desarrollo frontend de Manualidades Lua
                       y staff en Robotec 2026 y Hackatec (rejilla en
@@ -105,9 +107,8 @@ portfolio/
                       "PostgreSQL (formación)", "n8n (formación)",
                       "Docker (uso personal)".
 6. CONTACTO          -> ubicación/disponibilidad, redes (Correo,
-                      WhatsApp, GitHub, LinkedIn) y enlaces "CV" (HTML) y
-                      "PDF" a la versión del idioma activo. No hay
-                      formulario.
+                      WhatsApp, GitHub, LinkedIn) y enlace "CV" a la
+                      versión del idioma activo. No hay formulario.
 7. FOOTER            -> copyright dinámico + "Volver arriba".
 
 Nuevas secciones se agregan dentro de <main>, con <section id="...">
@@ -143,7 +144,8 @@ Tokens de color (edítalos aquí para cambiar toda la identidad):
   --c-accent (verde turquesa), --c-accent-2, --c-line.
   Hay versiones para claro (por defecto) y oscuro (html[data-theme="dark"]).
 
-Fuentes: Inter Tight (display) + JetBrains Mono (etiquetas) vía Google Fonts.
+Fuentes: Inter Tight (display) + JetBrains Mono (etiquetas), autoalojadas
+en assets/fonts/ (@font-face, SIL OFL 1.1).
 Fondo: resplandores radiales (body::before) + rejilla (body::after) y
 piezas voxel (SVG) con paralaje por scroll. Nada de glassmorphism.
 
@@ -194,8 +196,8 @@ Cómo funciona cada pieza:
     botón). El overlay móvil tiene scroll propio si no cabe.
   - Language: captura nodos de texto y atributos (aria-label, title,
     placeholder, alt) y aplica el diccionario ES/EN; guarda preferencia
-    en localStorage; los enlaces al CV (popover "Sobre mí", y "CV"/"PDF"
-    en Contacto) cambian a la versión EN cuando el idioma es inglés.
+    en localStorage; los enlaces al CV (popover "Sobre mí" y "CV" en
+    Contacto) cambian a la versión EN cuando el idioma es inglés.
   - Reveal: IntersectionObserver añade [data-reveal] -> .is-in; al
     terminar la transición se quita [data-reveal]. Doble red de
     seguridad: barrido por scroll + todo visible a los 3 segundos.
@@ -317,8 +319,7 @@ Consejos:
   - El contacto es directo por correo (mailto:) y WhatsApp; no hay
     formulario ni backend.
   - El CV se enlaza por idioma desde el popover "Sobre mí" y desde
-    Contacto (HTML y PDF); si renombras archivos en cv/, actualiza
-    js/i18n.js.
+    Contacto; si renombras archivos en cv/, actualiza js/i18n.js.
 
 --------------------------------------------------------------------
 9) HOJA DE RUTA SUGERIDA PARA ESCALAR

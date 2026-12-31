@@ -12,28 +12,28 @@ Portfolio.Language = class {
       "Ver mis proyectos": "View my projects", 
       "Proyecto para negocio local": "Local business project", 
       "Agente Investigador TIC": "IT Research Agent", 
-      "Responde consultas TIC con búsqueda web y reportes con fuentes enlazadas.": "Answers ICT questions using web search and reports with linked sources.",
-      "Código": "Code", "Rol y tecnologías": "Role and technologies", "Proyecto individual": "Solo project", "Abrir la demo de EntrevistaLab": "Open the EntrevistaLab demo", "Abrir la demo de Net Tools Web": "Open the Net Tools Web demo", "Abrir la demo del Agente Investigador TIC": "Open the IT Research Agent demo", "Ver el código del Agente Investigador TIC en GitHub": "View the IT Research Agent source code on GitHub", 
-      "Abrir la demo de Galactic Swarm": "Open the Galactic Swarm demo", "Ver el código de Galactic Swarm en GitHub": "View the Galactic Swarm source code on GitHub", "Ver el código de Net Tools Web en GitHub": "View Net Tools Web source code on GitHub",
-      "Galactic Swarm, videojuego arcade hecho con Canvas 2D": "Galactic Swarm, arcade game built with Canvas 2D", "Shooter arcade con motor propio, 10 niveles y dificultad adaptativa.": "Arcade shooter with a custom engine, 10 levels, and adaptive difficulty.", "Net Tools Web — Herramientas para técnicos de redes": "Net Tools Web — Tools for network technicians", "Panel de Net Tools Web para inventario y diagnóstico de redes": "Net Tools Web panel for network inventory and diagnostics", "Inventario de redes, diagnóstico de enlace y planos; PWA sin conexión con 37 pruebas automatizadas.": "Network inventory, link diagnostics, and floor plans; offline PWA with 37 automated tests.", "Abrir la demo de Propina": "Open the Propina demo", "Ver el código de Propina en GitHub": "View the Propina source code on GitHub",
+      "Investiga cualquier tema académico con búsqueda web en vivo: reportes en streaming y fuentes reales enlazadas.": "Researches any academic topic with live web search: streamed reports with real linked sources.",
+      "Código": "Code", "Rol y tecnologías": "Role and technologies", "Proyecto individual": "Solo project", "Abrir la demo de EntrevistaLab (pestaña nueva)": "Open the EntrevistaLab demo (new tab)", "Abrir la demo de Net Tools Web (pestaña nueva)": "Open the Net Tools Web demo (new tab)", "Abrir la demo del Agente Investigador TIC (pestaña nueva)": "Open the IT Research Agent demo (new tab)", "Ver el código del Agente Investigador TIC en GitHub (pestaña nueva)": "View the IT Research Agent source code on GitHub (new tab)", 
+      "Abrir la demo de Galactic Swarm (pestaña nueva)": "Open the Galactic Swarm demo (new tab)", "Ver el código de Galactic Swarm en GitHub (pestaña nueva)": "View the Galactic Swarm source code on GitHub (new tab)", "Ver el código de Net Tools Web en GitHub (pestaña nueva)": "View Net Tools Web source code on GitHub (new tab)",
+      "Galactic Swarm, videojuego arcade hecho con Canvas 2D": "Galactic Swarm, arcade game built with Canvas 2D", "Shooter arcade con motor propio sin librerías externas, 10 niveles, jefe de 3 fases y audio procedural; dificultad adaptativa.": "Arcade shooter with a custom engine and no external libraries, 10 levels, a 3-phase boss, and procedural audio; adaptive difficulty.", "Net Tools Web — Herramientas para técnicos de redes": "Net Tools Web — Tools for network technicians", "Panel de Net Tools Web para inventario y diagnóstico de redes": "Net Tools Web panel for network inventory and diagnostics", "Inventario de redes, diagnóstico de enlace y planos; PWA sin conexión con 37 pruebas automatizadas.": "Network inventory, link diagnostics, and floor plans; offline PWA with 37 automated tests.", "Abrir la demo de Propina (pestaña nueva)": "Open the Propina demo (new tab)", "Ver el código de Propina en GitHub (pestaña nueva)": "View the Propina source code on GitHub (new tab)",
       "Calculadora de propinas PWA con reparto desigual, redondeo y recibo en PNG; funciona sin conexión.": "PWA tip calculator with uneven split, rounding, and PNG receipt; works offline.",
-      "Portada del Agente Investigador que busca y contrasta fuentes sobre temas TIC": "IT Research Agent cover showing its source research interface", 
+      "Portada del Agente Investigador con búsqueda web y fuentes enlazadas": "IT Research Agent cover with web search and linked sources", 
       "Egreso estimado · 2027": "Expected graduation · 2027", "Ingeniería en Tecnologías de la Información y Comunicaciones": "Information and Communications Technology Engineering", "Instituto Tecnológico de Pachuca": "Pachuca Institute of Technology", "AWS Academy — Cloud Foundations": "AWS Academy — Cloud Foundations", "17 de junio de 2026": "June 17, 2026", "Capacítate para el Empleo · Fundación Carlos Slim": "Capacítate para el Empleo · Carlos Slim Foundation", "Técnico en Programación": "Programming Technician", 
-      "Ver insignia AWS": "View AWS badge", "Ver constancia": "View certificate", "Ver constancia (Finder)": "View certificate (Finder)",
-      "Dic. de 2026 · Vence jun. de 2027": "Dec 2026 · Expires Jun 2027", "Ver credencial": "View credential", "Ver credencial (OpenAI AI Foundations)": "View credential (OpenAI AI Foundations)",
+      "Ver insignia AWS": "View AWS badge", "Ver constancia": "View certificate", "Ver constancia (Finder, pestaña nueva)": "View certificate (Finder, new tab)",
+      "Dic. de 2026 · Vence jun. de 2027": "Dec 2026 · Expires Jun 2027", "5 de septiembre de 2024 · Sin vencimiento": "September 5, 2024 · No expiration", "Ver credencial": "View credential", "Ver credencial (OpenAI AI Foundations, pestaña nueva)": "View credential (OpenAI AI Foundations, new tab)",
       "Fundamentos de programación, datos y desarrollo de aplicaciones.": "Foundations in programming, data, and application development.",
       "Desarrollo web y software": "Web & Software Development", "Infraestructura y redes": "Infrastructure & Networking", "IP · Subneteo · Router · Switch": "IP · Subnetting · Router · Switch", 
       "Backend, APIs y bases de datos": "Backend, APIs & Databases", "Fundamentos académicos": "Academic foundations", 
       
       "Estudios": "Education", "Certificaciones": "Certifications",
-      "Correo": "Email", "Enviar un correo electrónico": "Send an email", "Contactar por WhatsApp al +52 771 776 1908": "Contact me on WhatsApp at +52 771 776 1908", "Ver perfil de LinkedIn": "View LinkedIn profile", "↑ Volver arriba": "↑ Back to top", "Abrir menú": "Open menu", "Cerrar menú": "Close menu", "Cambiar tema": "Toggle theme",
-      "Saltar al contenido": "Skip to content",
+      "Correo": "Email", "Enviar un correo electrónico": "Send an email", "Contactar por WhatsApp al +52 771 776 1908 (pestaña nueva)": "Contact me on WhatsApp at +52 771 776 1908 (new tab)", "Ver perfil de LinkedIn (pestaña nueva)": "View LinkedIn profile (new tab)", "↑ Volver arriba": "↑ Back to top", "Abrir menú": "Open menu", "Cerrar menú": "Close menu", "Cambiar tema": "Toggle theme",
+      "Saltar al contenido": "Skip to content", "GitHub (pestaña nueva)": "GitHub (new tab)", "Ver todos los repositorios en GitHub": "View all repositories on GitHub", "Ver todos los repositorios en GitHub (pestaña nueva)": "View all repositories on GitHub (new tab)",
       "Experiencia": "Experience",
       
       "EntrevistaLab — Simulador de entrevistas técnicas": "EntrevistaLab — Technical Interview Simulator",
       "Simula entrevistas para 15 perfiles en 9 sectores sin registro, evalúa cada respuesta y exporta un informe PDF.": "Simulates interviews for 15 profiles across 9 sectors with no sign-up, evaluates each answer, and exports a PDF report.",
-      "Ver mi CV": "View my resume", "Ver mi CV (pestaña nueva)": "View my resume (new tab)", "Descargar mi CV en PDF (pestaña nueva)": "Download my resume as PDF (new tab)",
-      "Staff — Robotec y Hackatec": "Staff — Robotec and Hackatec", "2025 – 2026": "2025 - 2026", "Apoyo como parte del staff en Robotec 2026 y Hackatec 2025.": "Supported Robotec 2026 and Hackatec 2025 as part of the staff.",
+      "Ver mi CV": "View my resume", "Ver mi CV (pestaña nueva)": "View my resume (new tab)",
+      "Staff — Robotec y Hackatec": "Staff — Robotec and Hackatec", "2025 – 2026": "2025 - 2026", "Logística, registro y apoyo a participantes como parte del staff en Robotec 2026 y Hackatec 2025.": "Logistics, registration, and participant support as part of the staff at Robotec 2026 and Hackatec 2025.",
       "Enero – junio 2026": "January - June 2026",
       "Servicio social — Soporte técnico": "Social Service - Technical Support",
       "Instituto Tecnológico de Pachuca · Departamento de Sistemas": "Instituto Tecnológico de Pachuca · Systems Department",
@@ -42,12 +42,12 @@ Portfolio.Language = class {
       "Desarrollador frontend — Manualidades Lua": "Frontend Developer - Manualidades Lua",
       "Catálogo de crochet con React, Vite y Tailwind CSS; filtros por categoría y cotización por WhatsApp. Desplegado en Netlify.": "Crochet catalog built with React, Vite, and Tailwind CSS; category filters and WhatsApp quotes. Deployed on Netlify.",
       "Ver sitio": "View site", "Ver sitio (Manualidades Lua, pestaña nueva)": "View site (Manualidades Lua, new tab)",
-      "¿Tienes una vacante o un proyecto en mente?": "Have a vacancy or a project in mind?", "Pachuca, Hidalgo, México · Disponible para prácticas y empleo junior (remoto o híbrido)": "Pachuca, Hidalgo, Mexico · Available for internships and junior roles (remote or hybrid)",
+      "¿Tienes una vacante o un proyecto en mente?": "Have a vacancy or a project in mind?", "Pachuca, Hidalgo, México · Disponible para empleo junior presencial a partir de mi egreso (2027)": "Pachuca, Hidalgo, Mexico · Available for on-site junior roles starting after graduation (2027)",
       "Interfaz de EntrevistaLab, simulador de entrevistas técnicas": "EntrevistaLab interface, technical interview simulator",
-      "Ver insignia AWS (AWS Academy Cloud Foundations)": "View AWS badge (AWS Academy Cloud Foundations)",
+      "Ver insignia AWS (AWS Academy Cloud Foundations, pestaña nueva)": "View AWS badge (AWS Academy Cloud Foundations, new tab)",
       "Herramientas y despliegue": "Tools & Deployment", "Docker (uso personal)": "Docker (personal use)", "Español nativo": "Native Spanish", "Inglés B2": "English B2",
       "MySQL (formación)": "MySQL (coursework)", "PostgreSQL (formación)": "PostgreSQL (coursework)", "n8n (formación)": "n8n (coursework)", 
-"Estudiante de Ingeniería en TIC. Construyo aplicaciones web, redes e IA aplicada.": "ICT Engineering student. I build web applications, networking, and applied AI.", "Desarrollo aplicaciones web completas: interfaz, API y despliegue.": "I build complete web applications: interface, API, and deployment.", "Título técnico": "Technical degree", "Otro proyecto": "Another project", "Idiomas": "Languages", "Ver el código de EntrevistaLab en GitHub": "View the EntrevistaLab source code on GitHub", 
+"Estudiante de Ingeniería en TIC. Construyo aplicaciones web, redes e IA aplicada.": "ICT Engineering student. I build web applications, networking, and applied AI.", "Desarrollo aplicaciones web completas: interfaz, API y despliegue.": "I build complete web applications: interface, API, and deployment.", "Título técnico": "Technical degree", "Más proyectos": "More projects", "Idiomas": "Languages", "Ver el código de EntrevistaLab en GitHub (pestaña nueva)": "View the EntrevistaLab source code on GitHub (new tab)", 
     }));
     this.attributes = ["aria-label", "title", "placeholder", "alt"];
     this.originalNodes = new Map();
@@ -111,21 +111,13 @@ Portfolio.Language = class {
       if (!saved) return;
       this.attributes.forEach((attr) => { if (saved[attr]) el.setAttribute(attr, this.t(saved[attr])); });
     });
-    // Los enlaces al CV (popover y contacto) abren la versión del idioma activo; el PDF también.
+    // Los enlaces al CV (popover y contacto) abren la versión del idioma activo.
     document.querySelectorAll(".about-pop__link, .social__link--cv").forEach((cvLink) => {
       cvLink.setAttribute(
         "href",
         this.current === "en"
           ? "./cv/Luis-Enrique-Cabrera-Garcia-CV-EN.html"
           : "./cv/Luis-Enrique-Cabrera-Garcia-CV.html"
-      );
-    });
-    document.querySelectorAll(".social__link--cv-pdf").forEach((pdfLink) => {
-      pdfLink.setAttribute(
-        "href",
-        this.current === "en"
-          ? "./cv/Luis-Enrique-Cabrera-Garcia-CV-EN.pdf"
-          : "./cv/Luis-Enrique-Cabrera-Garcia-CV.pdf"
       );
     });
     this.originalMeta.forEach(({ el, value }, key) => {
