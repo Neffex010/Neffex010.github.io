@@ -104,7 +104,8 @@ portfolio/
                       personal se aclaran en el tag: "MySQL (formación)",
                       "PostgreSQL (formación)", "n8n (formación)",
                       "Docker (uso personal)".
-6. CONTACTO          -> redes (Correo, WhatsApp, GitHub, LinkedIn).
+6. CONTACTO          -> redes (Correo, WhatsApp, GitHub, LinkedIn) y
+                      enlace "CV" a la versión del idioma activo.
                       No hay formulario.
 7. FOOTER            -> copyright dinámico + "Volver arriba".
 
@@ -192,8 +193,8 @@ Cómo funciona cada pieza:
     botón). El overlay móvil tiene scroll propio si no cabe.
   - Language: captura nodos de texto y atributos (aria-label, title,
     placeholder, alt) y aplica el diccionario ES/EN; guarda preferencia
-    en localStorage; el enlace "Ver mi CV" cambia a la versión EN
-    cuando el idioma es inglés.
+    en localStorage; los enlaces al CV (popover "Sobre mí" y Contacto)
+    cambian a la versión EN cuando el idioma es inglés.
   - Reveal: IntersectionObserver añade [data-reveal] -> .is-in; al
     terminar la transición se quita [data-reveal]. Doble red de
     seguridad: barrido por scroll + todo visible a los 3 segundos.
@@ -314,8 +315,8 @@ Consejos:
   - Publicación: push a main dispara GitHub Pages (la rama sirve la raíz).
   - El contacto es directo por correo (mailto:) y WhatsApp; no hay
     formulario ni backend.
-  - El CV se enlaza por idioma desde el popover; si renombras
-    archivos en cv/, actualiza js/i18n.js.
+  - El CV se enlaza por idioma desde el popover "Sobre mí" y desde
+    Contacto; si renombras archivos en cv/, actualiza js/i18n.js.
 
 --------------------------------------------------------------------
 9) HOJA DE RUTA SUGERIDA PARA ESCALAR

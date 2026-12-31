@@ -15,7 +15,7 @@ Portfolio.Language = class {
       "Responde consultas TIC con búsqueda web y reportes con fuentes enlazadas.": "Answers ICT questions using web search and reports with linked sources.",
       "Código": "Code", "Tecnologías utilizadas": "Technologies used", "Abrir la demo de EntrevistaLab": "Open the EntrevistaLab demo", "Abrir la demo de Net Tools Web": "Open the Net Tools Web demo", "Abrir la demo del Agente Investigador TIC": "Open the IT Research Agent demo", "Ver el código del Agente Investigador TIC en GitHub": "View the IT Research Agent source code on GitHub", 
       "Abrir la demo de Galactic Swarm": "Open the Galactic Swarm demo", "Ver el código de Galactic Swarm en GitHub": "View the Galactic Swarm source code on GitHub", "Ver el código de Net Tools Web en GitHub": "View Net Tools Web source code on GitHub",
-      "Galactic Swarm, videojuego arcade hecho con Canvas 2D": "Galactic Swarm, arcade game built with Canvas 2D", "Shooter arcade con motor propio y dificultad adaptativa.": "Arcade shooter with a custom engine and adaptive difficulty.", "Net Tools Web — Herramientas para técnicos de redes": "Net Tools Web — Tools for network technicians", "Panel de Net Tools Web para inventario y diagnóstico de redes": "Net Tools Web panel for network inventory and diagnostics", "Inventario de redes, pruebas de enlace y planos; funciona sin conexión.": "Network inventory, link tests, and floor plans; works offline.", "Abrir la demo de Propina": "Open the Propina demo", "Ver el código de Propina en GitHub": "View the Propina source code on GitHub",
+      "Galactic Swarm, videojuego arcade hecho con Canvas 2D": "Galactic Swarm, arcade game built with Canvas 2D", "Shooter arcade con motor propio, 10 niveles y dificultad adaptativa.": "Arcade shooter with a custom engine, 10 levels, and adaptive difficulty.", "Net Tools Web — Herramientas para técnicos de redes": "Net Tools Web — Tools for network technicians", "Panel de Net Tools Web para inventario y diagnóstico de redes": "Net Tools Web panel for network inventory and diagnostics", "Inventario de redes, diagnóstico de enlace y planos; PWA sin conexión con 37 pruebas automatizadas.": "Network inventory, link diagnostics, and floor plans; offline PWA with 37 automated tests.", "Abrir la demo de Propina": "Open the Propina demo", "Ver el código de Propina en GitHub": "View the Propina source code on GitHub",
       "Calculadora de propinas PWA con reparto desigual, redondeo y recibo en PNG; funciona sin conexión.": "PWA tip calculator with uneven split, rounding, and PNG receipt; works offline.",
       "Portada del Agente Investigador que busca y contrasta fuentes sobre temas TIC": "IT Research Agent cover showing its source research interface", 
       "Egreso estimado · 2027": "Expected graduation · 2027", "Ingeniería en Tecnologías de la Información y Comunicaciones": "Information and Communications Technology Engineering", "Instituto Tecnológico de Pachuca": "Pachuca Institute of Technology", "AWS Academy — Cloud Foundations": "AWS Academy — Cloud Foundations", "17 de junio de 2026": "June 17, 2026", "Capacítate para el Empleo · Fundación Carlos Slim": "Capacítate para el Empleo · Carlos Slim Foundation", "Técnico en Programación": "Programming Technician", 
@@ -31,9 +31,9 @@ Portfolio.Language = class {
       "Experiencia": "Experience",
       
       "EntrevistaLab — Simulador de entrevistas técnicas": "EntrevistaLab — Technical Interview Simulator",
-      "Genera preguntas por puesto, evalúa cada respuesta y exporta un informe PDF.": "Generates role-specific questions, evaluates each answer, and exports a PDF report.",
+      "Simula entrevistas para 15 perfiles en 9 sectores, evalúa cada respuesta y exporta un informe PDF.": "Simulates interviews for 15 profiles across 9 sectors, evaluates each answer, and exports a PDF report.",
       "Ver mi CV": "View my resume", "Ver mi CV (pestaña nueva)": "View my resume (new tab)",
-      "Staff — Robotec y Hackatec": "Staff — Robotec and Hackatec", "2025 – 2026": "2025 - 2026",
+      "Staff — Robotec y Hackatec": "Staff — Robotec and Hackatec", "2025 – 2026": "2025 - 2026", "Apoyo como parte del staff en Robotec 2026 y Hackatec 2025.": "Supported Robotec 2026 and Hackatec 2025 as part of the staff.",
       "Enero – junio 2026": "January - June 2026",
       "Servicio social — Soporte técnico": "Social Service - Technical Support",
       "Instituto Tecnológico de Pachuca · Departamento de Sistemas": "Instituto Tecnológico de Pachuca · Systems Department",
@@ -111,16 +111,15 @@ Portfolio.Language = class {
       if (!saved) return;
       this.attributes.forEach((attr) => { if (saved[attr]) el.setAttribute(attr, this.t(saved[attr])); });
     });
-    // El CV del popover "Sobre mí" abre la versión del idioma activo.
-    const cvLink = document.querySelector(".about-pop__link");
-    if (cvLink) {
+    // Los enlaces al CV (popover "Sobre mí" y contacto) abren la versión del idioma activo.
+    document.querySelectorAll(".about-pop__link, .social__link--cv").forEach((cvLink) => {
       cvLink.setAttribute(
         "href",
         this.current === "en"
           ? "./cv/Luis-Enrique-Cabrera-Garcia-CV-EN.html"
           : "./cv/Luis-Enrique-Cabrera-Garcia-CV.html"
       );
-    }
+    });
     this.originalMeta.forEach(({ el, value }, key) => {
       if (key === "og:locale") el.content = this.current === "en" ? "en_US" : value;
       else if (key === "title") el.textContent = this.current === "en" ? "Luis Enrique Cabrera García — ICT Engineering & Software Development" : value;
