@@ -38,9 +38,10 @@ npx serve .
 
 - El portafolio incluye las secciones: Inicio (hero), Proyectos, Experiencia,
   Formación y certificaciones, Habilidades, y Contacto.
-- «Sobre mí» vive en la navegación como popover con una bio breve y el botón
-  «Ver mi CV»; en Contacto hay además un enlace «CV». Ambos abren la versión
-  ES o EN según el idioma activo. Contacto muestra ubicación y disponibilidad.
+- «Sobre mí» vive en la navegación como popover con bio breve, enfoque,
+  intereses y el botón «Ver mi CV»; en Contacto hay además un enlace «CV».
+  Ambos abren la versión ES o EN según el idioma activo. Contacto muestra
+  ubicación y disponibilidad.
 - Los CV están en `cv/`: `Luis-Enrique-Cabrera-Garcia-CV.html` (ES),
   `Luis-Enrique-Cabrera-Garcia-CV-EN.html` (EN) y sus PDF equivalentes.
   El PDF de Harvard es la misma versión imprimible del CV en español.

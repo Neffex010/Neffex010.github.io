@@ -78,9 +78,10 @@ portfolio/
                       con data-depth) decorativos, aria-hidden.
    HEADER / NAV      -> logo, enlaces (Proyectos, Experiencia, Formación,
                       Habilidades, Contacto) y al final el botón "Sobre mí"
-                      (+) con popover alineado a la derecha (bio breve +
-                      "Ver mi CV" según idioma). Se cierra con Escape,
-                      clic fuera, salida del puntero o scroll.
+                      (+) con popover alineado a la derecha (bio breve,
+                      enfoque, intereses y "Ver mi CV" según idioma). Se
+                      cierra con Escape, clic fuera, salida del puntero o
+                      scroll.
                       Acciones: idioma ES/EN, tema y hamburguesa (móvil).
                       Sin CTA en la nav.
 1. HERO (#inicio)    -> título (se divide palabra por
