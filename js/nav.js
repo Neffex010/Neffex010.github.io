@@ -117,13 +117,17 @@ Portfolio.Nav = class {
     }
 
     if (this.desktopNav.addEventListener) {
-      this.desktopNav.addEventListener("change", () => this.closeAbout());
+      this.desktopNav.addEventListener("change", () => {
+        this.closeAbout();
+        this.closeMenu();
+      });
     }
   }
 
   closeMenu() {
     this.closeAbout();
     if (this.navMenu) this.navMenu.classList.remove("is-open");
+    this.body.classList.remove("menu-open");
     if (this.navToggle) {
       this.navToggle.setAttribute("aria-expanded", "false");
       this.navToggle.setAttribute("aria-label", Portfolio.language ? Portfolio.language.t("Abrir menú") : "Abrir menú");
@@ -180,6 +184,7 @@ Portfolio.Nav = class {
     this.navToggle.addEventListener("click", () => {
       const open = !this.navMenu.classList.contains("is-open");
       this.navMenu.classList.toggle("is-open", open);
+      this.body.classList.toggle("menu-open", open);
       this.navToggle.setAttribute("aria-expanded", String(open));
       this.navToggle.setAttribute(
         "aria-label",
